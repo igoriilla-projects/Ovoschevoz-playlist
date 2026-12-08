@@ -1,0 +1,16 @@
+# Browser profile & temporary session credentials
+spotify_chrome_profile/
+*_tokens.json
+*_cookies.json
+*.env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

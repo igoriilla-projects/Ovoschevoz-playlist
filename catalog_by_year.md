@@ -1,0 +1,2806 @@
+# ОВОЩЕВОЗ — все треки по годам выхода
+
+Всего уникальных названных треков: **2619** (из них определён год выхода: **2281** / 87.1%).
+По всем 3505 появлениям с названием песни метаданные найдены для **3119** (89.0%).
+
+## Распределение по десятилетиям
+- **1940-е:** 4 уникальных треков (5 появлений в выпусках)
+- **1950-е:** 18 уникальных треков (20 появлений в выпусках)
+- **1960-е:** 35 уникальных треков (40 появлений в выпусках)
+- **1970-е:** 105 уникальных треков (161 появлений в выпусках)
+- **1980-е:** 198 уникальных треков (314 появлений в выпусках)
+- **1990-е:** 371 уникальных треков (560 появлений в выпусках)
+- **2000-е:** 650 уникальных треков (880 появлений в выпусках)
+- **2010-е:** 695 уникальных треков (899 появлений в выпусках)
+- **2020-е:** 205 уникальных треков (240 появлений в выпусках)
+
+## Топ-15 самых популярных годов выпуска (по уникальным трекам)
+1. **2013** — 118 уникальных треков (147 появлений)
+2. **2005** — 79 уникальных треков (101 появлений)
+3. **2003** — 78 уникальных треков (111 появлений)
+4. **2017** — 77 уникальных треков (100 появлений)
+5. **2016** — 76 уникальных треков (98 появлений)
+6. **2000** — 74 уникальных треков (111 появлений)
+7. **2011** — 73 уникальных треков (93 появлений)
+8. **2006** — 69 уникальных треков (98 появлений)
+9. **2007** — 69 уникальных треков (95 появлений)
+10. **2015** — 67 уникальных треков (96 появлений)
+11. **2014** — 65 уникальных треков (83 появлений)
+12. **2002** — 62 уникальных треков (74 появлений)
+13. **2008** — 61 уникальных треков (88 появлений)
+14. **2018** — 58 уникальных треков (70 появлений)
+15. **2019** — 57 уникальных треков (68 появлений)
+
+## Все треки по годам (от старых к новым)
+### 1943 (1 уник. треков / 2 появлений)
+- **Jefferson Airplane** — Somebody to Love — *«Cleared For Take-Off»* (2×)
+
+### 1945 (1 уник. треков / 1 появлений)
+- **Bing Crosby** — Santa Claus Is Comin' to Town — *«Christmas With The Andrews Sisters»*
+
+### 1946 (1 уник. треков / 1 появлений)
+- **Frank Sinatra** — Let It Snow! Let It Snow! Let It Snow! — *«The Classic Christmas Album»*
+
+### 1948 (1 уник. треков / 1 появлений)
+- **Frank Sinatra** — Have Yourself a Merry Little Christmas — *«Christmas»*
+
+### 1950 (1 уник. треков / 1 появлений)
+- **Marilyn Monroe** — I Wanna Be Loved by You (OST В джазе только девушки) — *«Marilyn Monroe / I Wanna Be Loved by You»*
+
+### 1953 (1 уник. треков / 1 появлений)
+- **Dean Martin** — Mambo Italiano — *«Dino: The Essential Dean Martin»*
+
+### 1954 (1 уник. треков / 1 появлений)
+- **Nat King Cole** — L-O-V-E — *«Unforgettable»*
+
+### 1956 (2 уник. треков / 3 появлений)
+- **Elvis Presley** — Love Me Tender — *«Elv1s: 30 #1 Hits»* (2×)
+- **Elvis Presley** — Blue Suede Shoes — *«Elvis 30 #1 Hits»*
+
+### 1957 (4 уник. треков / 5 появлений)
+- **Bobby Helms** — Jingle Bell Rock — *«The Classic Years: 1956-1962»* (2×)
+- **Ella Fitzgerald & Louis Armstrong** — Summertime — *«Porgy and Bess»*
+- **Elvis Presley** — Blue Christmas — *«Elvis' Christmas Album»*
+- **Louis Armstrong & Ella Fitzgerald** — Summertime — *«100 Songs For a Centennial»*
+
+### 1958 (5 уник. треков / 5 появлений)
+- **Brenda Lee** — Rockin' Around the Christmas Tree — *«Merry Christmas from Brenda Lee»*
+- **Brenda Lee** — Rockin' Around the Christmas Tree (OST Один дома) — *«Merry Christmas from Brenda Lee»*
+- **Chuck Berry** — Run Rudolph Run — *«Rock 'n Roll Rarities»*
+- **Louis Armstrong** — Go Down Moses — *«Louis And The Good Book [feat. Sy Oliver Choir & The All Stars]»*
+- **The Champs** — Tequila — *«Greatest Hits»*
+
+### 1959 (4 уник. треков / 4 появлений)
+- **Carlos Gardel** — Por una Cabeza — *«Antologia 60 Aniversario»*
+- **Dean Martin** — Let It Snow! — *«A Winter Romance»*
+- **Dean Martin** — Let It Snow! Let It Snow! Let It Snow! — *«A Winter Romance»*
+- **Dean Martin** — Let It Snow! Let It Snow! Let It Snow! (реклама Jacobs Monarch) — *«A Winter Romance»*
+
+### 1961 (4 уник. треков / 4 появлений)
+- **Audrey Hepburn** — Moon River (OST Завтрак у Тиффани) — *«Moon River (From "Colazione da Tiffany")»*
+- **Chubby Checker** — Let's Twist Again — *«It's Pony Time / Let's Twist Again»*
+- **Elvis Presley** — Can't Help Falling in Love — *«Blue Hawaii»*
+- **Joe Cocker** — Unchain My Heart — *«Unchain My Heart»*
+
+### 1962 (1 уник. треков / 1 появлений)
+- **Dick Dale** — Misirlou (OST Pulp Fiction) — *«Wanna Surf?»*
+
+### 1963 (2 уник. треков / 2 появлений)
+- **Andy Williams** — It's the Most Wonderful Time of the Year — *«40 Christmas Classics»*
+- **Henry Mancini** — The Pink Panther Theme (OST The Pink Panther) — *«The Essential Henry Mancini»*
+
+### 1964 (5 уник. треков / 7 появлений)
+- **Chuck Berry** — You Never Can Tell — *«St. Louis to Liverpool»* (2×)
+- **James Brown** — I Got You (I Feel Good) — *«Number 1's»* (2×)
+- **Burl Ives** — A Holly Jolly Christmas (OST Плохой Санта) — *«Have a Holly Jolly Christmas»*
+- **Frank Sinatra** — Fly Me to the Moon — *«A Man and His Music»*
+- **Frank Sinatra** — My Way — *«Duets»*
+
+### 1966 (9 уник. треков / 12 появлений)
+- **Simon & Garfunkel** — The Sound of Silence — *«Sounds Of Silence»* (3×)
+- **Nancy Sinatra & Lee Hazlewood** — Summer Wine — *«Nancy In London»* (2×)
+- **Bobby Hebb** — Sunny — *«That's All I Wanna Know»*
+- **Boston** — More Than a Feeling — *«Boston»*
+- **Ennio Morricone** — The Good, the Bad and the Ugly — *«Spaghetti Western (The Original Masters)»*
+- **Frank Sinatra** — Strangers in the Night — *«Strangers In the Night»*
+- **James Brown** — It's a Man's Man's Man's World — *«Greatest Breakbeats»*
+- **Nancy Sinatra** — Bang Bang (My Baby Shot Me Down) — *«How Does That Grab You?»*
+- **Nancy Sinatra** — Bang Bang (My Baby Shot Me Down) (OST Убить Билла) — *«How Does That Grab You?»*
+
+### 1967 (6 уник. треков / 6 появлений)
+- **Aretha Franklin** — Respect — *«ARETHA»*
+- **Frank Sinatra & Nancy Sinatra** — Somethin' Stupid — *«The World We Knew»*
+- **Louis Armstrong** — What a Wonderful World — *«Louis Armstrong Sings : Back Through the Years»*
+- **Marvin Gaye & Tammi Terrell** — Ain't No Mountain High Enough — *«15 Favorites»*
+- **The Doors** — Alabama Song (Whisky Bar) — *«The Doors»*
+- **The Doors** — Light My Fire — *«The Doors»*
+
+### 1968 (3 уник. треков / 3 появлений)
+- **Creedence Clearwater Revival** — Fortunate Son — *«Willy and the Poor Boys»*
+- **Creedence Clearwater Revival** — Have You Ever Seen the Rain? — *«Pendulum»*
+- **Elvis Presley vs. JXL** — A Little Less Conversation (OST Одиннадцать друзей Оушена) — *«The Essential Elvis Presley»*
+
+### 1969 (5 уник. треков / 5 появлений)
+- **Arash** — Boro Boro — *«چای و چلم»*
+- **Joe Dassin** — Les Champs-Élysées — *«Grandes Exitos»*
+- **Led Zeppelin** — Whole Lotta Love — *«Led Zeppelin II»*
+- **The Stooges** — I Wanna Be Your Dog — *«The Stooges»*
+- **ВИА Весёлые ребята** — Алёшкина любовь — *«13 лет спустя»*
+
+### 1970 (13 уник. треков / 18 появлений)
+- **Black Sabbath** — Iron Man — *«Paranoid»* (3×)
+- **Black Sabbath** — Paranoid — *«We Sold Our Soul for Rock 'N' Roll»* (3×)
+- **Led Zeppelin** — Immigrant Song — *«Led Zeppelin III»* (2×)
+- **Black Sabbath** — Black Sabbath — *«We Sold Our Soul for Rock 'N' Roll»*
+- **Black Sabbath** — Iron Man (OST Железный человек) — *«Paranoid»*
+- **Black Sabbath** — War Pigs — *«Paranoid»*
+- **Bob Marley** — Sun Is Shining — *«Kaya»*
+- **Cat Stevens** — Wild World — *«Tea for the Tillerman»*
+- **Christie** — Yellow River — *«Christie»*
+- **Deep Purple** — Child in Time — *«Deep Purple In Rock»*
+- **Eric Clapton** — Layla — *«The Cream of Clapton»*
+- **Joe Cocker** — Cry Me a River — *«Mad Dogs & Englishmen»*
+- **José Feliciano** — Feliz Navidad — *«Feliz Navidad»*
+
+### 1971 (6 уник. треков / 12 появлений)
+- **Led Zeppelin** — Stairway to Heaven — *«Led Zeppelin IV»* (5×)
+- **The Doors** — Riders on the Storm — *«L.A. Woman»* (3×)
+- **Ennio Morricone** — Chi Mai — *«100 Original Movie Themes»*
+- **John Lennon** — Imagine — *«Signature Box»*
+- **John Lennon & Yoko Ono** — Happy Xmas (War Is Over) — *«Imagine»*
+- **Весёлые ребята** — Люди встречаются — *«Нет тебя прекрасней (Записи 1970-71 г.)»*
+
+### 1972 (8 уник. треков / 10 появлений)
+- **Deep Purple** — Smoke on the Water — *«Machine Head»* (3×)
+- **Chris Rea** — Josephine — *«Shamrock Diaries»*
+- **Elton John** — Rocket Man — *«Diamonds»*
+- **Joe Cocker** — You Can Leave Your Hat On — *«Cocker»*
+- **Joe Cocker** — You Can Leave Your Hat On (OST Девять с половиной недель) — *«Cocker»*
+- **Joe Dassin** — Salut — *«Joe»*
+- **John Williams** — Main Title (OST Star Wars) — *«Star Wars: A New Hope (Original Motion Picture Score)»*
+- **Liza Minnelli & Joel Grey** — Money, Money (OST Cabaret) — *«Cabaret (Original 1972 Movie Soundtrack)»*
+
+### 1973 (9 уник. треков / 13 появлений)
+- **Aerosmith** — Dream On — *«Aerosmith»* (3×)
+- **Barry White** — Never, Never Gonna Give Ya Up — *«Stone Gon'»* (2×)
+- **Bob Dylan** — Knockin' on Heaven's Door — *«Biograph»* (2×)
+- **Chris Norman & Suzi Quatro** — Stumblin' In — *«Stumblin' In»*
+- **Dalida & Alain Delon** — Paroles, paroles — *«40 Succès en or»*
+- **Demis Roussos** — Forever and Ever — *«Collected»*
+- **Demis Roussos** — Goodbye My Love, Goodbye — *«Collected»*
+- **Elton John** — Step into Christmas — *«Caribou»*
+- **Pink Floyd** — Money — *«The Dark Side Of The Moon»*
+
+### 1974 (4 уник. треков / 4 появлений)
+- **ABBA** — Waterloo — *«Thank You For The Music»*
+- **Bob Marley** — No Woman, No Cry — *«Natty Dread»*
+- **Bob Marley & The Wailers** — No Woman, No Cry — *«Natty Dread»*
+- **Carl Douglas** — Kung Fu Fighting — *«Kung Fu Fighter»*
+
+### 1975 (12 уник. треков / 20 появлений)
+- **Queen** — Bohemian Rhapsody — *«A Night At The Opera»* (5×)
+- **ABBA** — Mamma Mia — *«ABBA»* (3×)
+- **ABBA** — SOS — *«ABBA»* (2×)
+- **Bonnie Tyler** — Holding Out for a Hero — *«Secret Dreams and Forbidden Fire»* (2×)
+- **ABBA** — Mamma Mia (OST Mamma Mia!) — *«ABBA»*
+- **ABBA** — Mamma Mia (OST Мамма MIA!) — *«ABBA»*
+- **AC/DC** — T.N.T. — *«High Voltage»*
+- **Jamie O'Neal** — All by Myself (OST Bridget Jones's Diary) — *«Bridget Jones's Diary: The Mixtape»*
+- **Joe Dassin** — Et si tu n'existais pas — *«Intégrale»*
+- **Led Zeppelin** — Kashmir — *«Mothership»*
+- **Leonard Cohen** — Hallelujah — *«The Essential Leonard Cohen»*
+- **Teach-In** — Ding-A-Dong — *«Festival»*
+
+### 1976 (13 уник. треков / 21 появлений)
+- **Eagles** — Hotel California — *«Selected Works 1972-1999»* (5×)
+- **Boney M.** — Sunny — *«Boney M.»* (3×)
+- **ABBA** — Dancing Queen — *«Arrival»* (2×)
+- **ABBA** — Money, Money, Money — *«Arrival»* (2×)
+- **ABBA** — Take a Chance on Me — *«Thank You For The Music»*
+- **Bee Gees** — You Should Be Dancing (OST Saturday Night Fever) — *«Children of the World»*
+- **Blue Öyster Cult** — (Don't Fear) The Reaper — *«Agents of Fortune»*
+- **Boney M.** — Daddy Cool — *«Diamonds»*
+- **Demis Roussos** — From Souvenirs to Souvenirs — *«Collected»*
+- **Elton John** — Sorry Seems to Be the Hardest Word — *«Blue Moves»*
+- **Kansas** — Carry On Wayward Son (OST Сверхъестественное) — *«Leftoverture»*
+- **Max Romeo** — Chase the Devil — *«War Ina Babylon»*
+- **Queen** — Somebody to Love — *«A Day At The Races»*
+
+### 1977 (14 уник. треков / 19 появлений)
+- **Bee Gees** — Stayin' Alive — *«Greatest»* (3×)
+- **Bee Gees** — How Deep Is Your Love — *«Greatest»* (2×)
+- **Fleetwood Mac** — The Chain — *«Rumours»* (2×)
+- **Talking Heads** — Psycho Killer — *«Talking Heads '77»* (2×)
+- **Baccara** — Yes Sir, I Can Boogie — *«70's los Años Jovenes: Dias de Disco»*
+- **Bee Gees** — More Than a Woman — *«Greatest»*
+- **Bee Gees** — OST Saturday Night Fever (Лихорадка субботнего вечера) — *«Greatest»*
+- **Bill Conti** — Gonna Fly Now (OST Rocky) — *«Rocky (Original Motion Picture Score)»*
+- **Frank Sinatra** — New York, New York — *«Trilogy: Past, Present & Future»*
+- **Iggy Pop** — The Passenger — *«Essential: Iggy Pop»*
+- **John Paul Young** — Love Is in the Air — *«I Hate the Music»*
+- **Space** — Magic Fly — *«Magic Fly»*
+- **Алла Пугачёва** — Женщина, которая поёт — *«P.S.»*
+- **Алла Пугачёва** — Не отрекаются любя — *«Зеркало души»*
+
+### 1978 (9 уник. треков / 16 появлений)
+- **Blondie** — Heart of Glass — *«Blonde and Beyond»* (3×)
+- **Earth, Wind & Fire** — September — *«The Essential Earth, Wind & Fire»* (3×)
+- **Queen** — Don't Stop Me Now — *«Jazz»* (3×)
+- **Blondie** — One Way or Another — *«Parallel Lines»* (2×)
+- **Boney M.** — Rasputin — *«Boney M.»*
+- **Chaka Khan** — I'm Every Woman — *«Chaka»*
+- **Eruption** — One Way Ticket — *«4 Hits: Eruption»*
+- **Gloria Gaynor** — I Will Survive — *«Love Tracks»*
+- **Rod Stewart** — Da Ya Think I'm Sexy? — *«Blondes Have More Fun»*
+
+### 1979 (17 уник. треков / 28 появлений)
+- **AC/DC** — Highway to Hell — *«Iron Man 2»* (5×)
+- **KISS** — I Was Made for Lovin' You — *«Dynasty»* (3×)
+- **ABBA** — Gimme! Gimme! Gimme! (A Man After Midnight) — *«Thank You For The Music»* (2×)
+- **Donna Summer** — Hot Stuff — *«Bad Girls»* (2×)
+- **Dschinghis Khan** — Dschinghis Khan — *«Here We Go»* (2×)
+- **Pink Floyd** — Another Brick in the Wall, Pt. 2 — *«The Wall»* (2×)
+- **Pink Floyd** — Comfortably Numb — *«The Wall»* (2×)
+- **ABBA** — Gimme! Gimme! Gimme! — *«Thank You For The Music»*
+- **Adriano Celentano** — Amore No — *«Soli»*
+- **Bee Gees** — Tragedy — *«Greatest»*
+- **Chic** — Good Times — *«Definitive Groove: Chic»*
+- **Dschinghis Khan** — Moskau — *«Die großen Erfolge»*
+- **Earth, Wind & Fire** — Boogie Wonderland — *«I Am»*
+- **Earth, Wind & Fire** — Boogie Wonderland (OST 1+1) — *«I Am»*
+- **Marvin Gaye** — Sexual Healing — *«Midnight Love & The Sexual Healing Sessions»*
+- **Pink Floyd** — Another Brick in the Wall — *«The Wall»*
+- **Алла Пугачёва** — По улице моей (OST Ирония судьбы, или С лёгким паром!) — *«Арлекино и другие»*
+
+### 1980 (19 уник. треков / 31 появлений)
+- **Aerosmith** — Crazy — *«Big Ones»* (4×)
+- **ABBA** — Happy New Year — *«Super Trouper»* (3×)
+- **Ottawan** — D.I.S.C.O. — *«D.I.S.C.O.»* (3×)
+- **AC/DC** — Hells Bells — *«Back In Black»* (2×)
+- **Arabesque** — Midnight Dancer — *«The Best of Arabesque, Vol. 2»* (2×)
+- **Barbra Streisand** — Woman in Love — *«Guilty»* (2×)
+- **Blondie** — Call Me — *«Autoamerican»* (2×)
+- **Николай Гнатюк** — Птица счастья — *«Птица счастья»* (2×)
+- **ABBA** — Super Trouper — *«Thank You For The Music»*
+- **ABBA** — The Winner Takes It All — *«Super Trouper»*
+- **AC/DC** — Back in Black — *«Bonfire»*
+- **Desireless** — Voyage, voyage — *«François»*
+- **Grover Washington, Jr. & Bill Withers** — Just the Two of Us — *«Love Songs»*
+- **Grover Washington, Jr. feat. Bill Withers** — Just the Two of Us — *«Love Songs»*
+- **Murray Head** — One Night in Bangkok — *«Emotions (My Favourite Songs)»*
+- **Ottawan** — Hands Up — *«Hands Up»*
+- **Алла Пугачёва** — Звёздное лето — *«Поднимись над суетой»*
+- **Алла Пугачёва** — Песенка первоклассника — *«То ли ещё будет...»*
+- **Алла Пугачёва** — Этот мир — *«Песни из кинофильма "Женщина, которая поёт" (Из к/ф "Женщина, которая поёт")»*
+
+### 1981 (13 уник. треков / 18 появлений)
+- **Joan Jett & the Blackhearts** — I Love Rock 'n' Roll — *«Flashback»* (3×)
+- **Europe** — Carrie — *«Super Hits»* (2×)
+- **Journey** — Don't Stop Believin' — *«Escape»* (2×)
+- **ВИА Пламя** — Снег кружится — *«Не покидает нас весна»* (2×)
+- **Andrew Lloyd Webber** — Memory (OST Cats) — *«Highlights from Cats (Original London Cast Recording)»*
+- **Duran Duran** — Ordinary World — *«Greatest»*
+- **Electric Light Orchestra** — Ticket to the Moon — *«The Essential: Electric Light Orchestra»*
+- **Grace Jones** — I've Seen That Face Before (Libertango) — *«Nightclubbing»*
+- **Joe Cocker** — Summer in the City — *«Have a Little Faith»*
+- **John Williams** — Raiders March — *«John Williams Legacy»*
+- **Kim Wilde** — You Keep Me Hangin' On — *«Never Say Never»*
+- **Men at Work** — Down Under — *«Business As Usual»*
+- **Men at Work** — Who Can It Be Now? — *«Business As Usual»*
+
+### 1982 (12 уник. треков / 20 появлений)
+- **Eurythmics** — Sweet Dreams (Are Made of This) — *«Boxed»* (4×)
+- **Michael Jackson** — Thriller — *«HIStory - PAST, PRESENT AND FUTURE - BOOK I»* (4×)
+- **Michael Jackson** — Beat It — *«HIStory - PAST, PRESENT AND FUTURE - BOOK I»* (2×)
+- **Michael Jackson** — Billie Jean — *«HIStory - PAST, PRESENT AND FUTURE - BOOK I»* (2×)
+- **Al Bano & Romina Power** — Felicità — *«Al Bano & Romina Power»*
+- **F.R. David** — Words — *«Words (Original Single 1982)»*
+- **Grandmaster Flash and the Furious Five** — The Message — *«The Showdown: The Sugarhill Gang Vs. Grandmaster Flash & the Furious Five»*
+- **Julio Iglesias** — Nathalie — *«Momenti»*
+- **KC and the Sunshine Band** — Give It Up — *«All In a Night's Work»*
+- **Michael Jackson** — P.Y.T. (Pretty Young Thing) — *«The Essential Michael Jackson»*
+- **Michael Jackson** — Wanna Be Startin' Somethin' — *«HIStory - PAST, PRESENT AND FUTURE - BOOK I»*
+- **The Clash** — Should I Stay or Should I Go — *«Combat Rock»*
+
+### 1983 (20 уник. треков / 27 появлений)
+- **Cyndi Lauper** — Girls Just Want to Have Fun — *«Let The Canary Sing»* (2×)
+- **David Bowie** — Let's Dance — *«Let's Dance»* (2×)
+- **Dead or Alive** — You Spin Me Round (Like a Record) — *«Evolution»* (2×)
+- **Iron Maiden** — The Trooper — *«Piece of Mind»* (2×)
+- **Laura Branigan** — Self Control — *«Self Control»* (2×)
+- **Lionel Richie** — Hello — *«Back to Front»* (2×)
+- **Michael Sembello** — Maniac — *«The Lost Years»* (2×)
+- **Billy Idol** — Rebel Yell — *«Rebel Yell»*
+- **Billy Joel** — Uptown Girl — *«An Innocent Man»*
+- **Chaka Khan** — Ain't Nobody — *«Epiphany: The Best of Chaka Khan, Vol. 1»*
+- **Cyndi Lauper** — Time After Time — *«She's So Unusual»*
+- **Elton John** — I'm Still Standing — *«Diamonds»*
+- **Eurythmics** — Here Comes the Rain Again — *«Boxed»*
+- **Katrina and the Waves** — Walking on Sunshine (OST American Psycho) — *«Katrina and the Waves»*
+- **Metallica** — Seek & Destroy — *«Kill 'Em All»*
+- **Paul McCartney & Michael Jackson** — Say Say Say — *«Pipes Of Peace»*
+- **Toto Cutugno** — L'italiano — *«Il treno va...»*
+- **Yes** — Owner of a Lonely Heart — *«90125»*
+- **Земляне** — Каскадёры — *«ВИА "Земляне"»*
+- **Клара Румянова** — Облака (OST Трям! Здравствуйте!) — *«В мире много сказок»*
+
+### 1984 (21 уник. треков / 38 появлений)
+- **Alphaville** — Forever Young — *«First Harvest 1984-1992»* (4×)
+- **George Michael** — Careless Whisper — *«Ladies & Gentlemen»* (4×)
+- **Sade** — Smooth Operator — *«Diamond Life»* (3×)
+- **Scorpions** — Still Loving You — *«Love At First Sting»* (3×)
+- **Alphaville** — Big in Japan — *«First Harvest 1984-1992»* (2×)
+- **Foreigner** — I Want to Know What Love Is — *«40»* (2×)
+- **Nena** — 99 Luftballons — *«Nena»* (2×)
+- **Stevie Wonder** — I Just Called to Say I Love You — *«At The Close Of A Century»* (2×)
+- **Van Halen** — Jump — *«1984»* (2×)
+- **Браво** — Жёлтые ботинки — *«Браво 1984-1985»* (2×)
+- **Валерий Леонтьев** — Зелёный свет — *«Диалог»* (2×)
+- **Adriano Celentano** — Susanna — *«I Miei Americani Tre Puntini»*
+- **Brad Fiedel** — Main Title (OST Terminator 2: Judgment Day) — *«The Terminator (Original Soundtrack Album)»*
+- **Harold Faltermeyer** — Axel F — *«Harold F»*
+- **Modern Talking** — You're My Heart, You're My Soul — *«25 Years of Disco-Pop»*
+- **Modern Talking** — You're My Heart, You're My Soul (OST Возвращение блудного попугая) — *«25 Years of Disco-Pop»*
+- **Nena** — 99 Red Balloons — *«99 Luftballons»*
+- **Twisted Sister** — I Wanna Rock — *«Stay Hungry»*
+- **Браво** — Кошки — *«Браво 1984-1985»*
+- **Браво** — Ленинградский рок-н-ролл — *«Браво 1984-1985»*
+- **Кино** — Троллейбус — *«Начальник Камчатки»*
+
+### 1985 (21 уник. треков / 35 появлений)
+- **Dire Straits** — Money for Nothing — *«Brothers In Arms»* (4×)
+- **a-ha** — Take On Me — *«Hunting High and Low»* (3×)
+- **Modern Talking** — Cheri, Cheri Lady — *«25 Years of Disco-Pop»* (3×)
+- **Форум** — Белая ночь — *«Белая ночь»* (3×)
+- **Bad Boys Blue** — You're a Woman — *«Bad Boys Best»* (2×)
+- **Bryan Ferry** — Don't Stop the Dance — *«Boys and Girls»* (2×)
+- **Kate Bush** — Running Up That Hill — *«Hounds of Love»* (2×)
+- **Кино** — Видели ночь — *«Ночь»* (2×)
+- **Кино** — Мы хотим танцевать — *«Ночь»* (2×)
+- **Dire Straits** — Brothers in Arms — *«Money For Nothing»*
+- **Dire Straits** — Walk of Life — *«Brothers In Arms»*
+- **Dire Straits** — Your Latest Trick — *«Brothers In Arms»*
+- **Eurythmics** — There Must Be an Angel (Playing with My Heart) — *«Be Yourself Tonight»*
+- **Freddie Mercury** — Living on My Own — *«Mr. Bad Guy»*
+- **George Benson** — Nothing's Gonna Change My Love for You — *«20/20»*
+- **Kate Bush** — Running Up That Hill (OST Stranger Things) — *«Hounds of Love»*
+- **Phil Collins** — One More Night — *«No Jacket Required»*
+- **Sandra** — (I'll Never Be) Maria Magdalena — *«The Long Play»*
+- **Wham!** — Wake Me Up Before You Go-Go — *«Make It Big»*
+- **Кино** — Звёзды останутся здесь — *«Ночь»*
+- **Кино** — Проснись — *«Это не любовь»*
+
+### 1986 (27 уник. треков / 48 появлений)
+- **Metallica** — Master of Puppets — *«Master of Puppets»* (5×)
+- **Bon Jovi** — Livin' on a Prayer — *«Cross Road»* (4×)
+- **Europe** — The Final Countdown — *«1982-1992»* (4×)
+- **Bon Jovi** — You Give Love a Bad Name — *«Cross Road»* (3×)
+- **Chris de Burgh** — The Lady in Red — *«Into the Light»* (3×)
+- **Madonna** — La Isla Bonita — *«Celebration»* (3×)
+- **Black** — Wonderful Life — *«Any Colour You Like»* (2×)
+- **Chris Rea** — Driving Home for Christmas — *«Dancing with Strangers»* (2×)
+- **Cutting Crew** — (I Just) Died in Your Arms — *«Broadcast»* (2×)
+- **Joy** — Touch by Touch — *«Hello»* (2×)
+- **Александр Розенбаум** — Вальс-бостон — *«Мои дворы»* (2×)
+- **Andrew Lloyd Webber** — The Phantom of the Opera (OST The Phantom of the Opera) — *«Highlights from the Phantom of the Opera (Original 1986 London Cast)»*
+- **Bananarama** — Venus — *«True Confessions»*
+- **Beastie Boys** — (You Gotta) Fight for Your Right (To Party!) — *«Beastie Boys Music»*
+- **Berlin** — Take My Breath Away — *«Count Three & Pray»*
+- **Berlin** — Take My Breath Away (OST Топ Ган) — *«Strings Attached»*
+- **C. C. Catch** — 'Cause You Are Young — *«Catch the Hits»*
+- **Crowded House** — Don't Dream It's Over — *«Crowded House»*
+- **Genesis** — Land of Confusion — *«Archive #2 (1976 - 1992)»*
+- **Joy** — Valerie — *«Hello»*
+- **Madonna** — Papa Don't Preach — *«True Blue»*
+- **Mecano** — Hijo de la Luna — *«Ana, José, Nacho»*
+- **Metallica** — Battery — *«Master of Puppets»*
+- **Алла Пугачёва** — Балет — *«Избранное»*
+- **Алла Пугачёва** — Паромщик — *«Счастья в личной жизни!»*
+- **Алла Пугачёва** — Сто друзей — *«Счастья в личной жизни!»*
+- **Алла Пугачёва и Владимир Кузьмин** — Две звезды — *«Счастья в личной жизни!»*
+
+### 1987 (29 уник. треков / 45 появлений)
+- **Альянс** — На заре — *«На заре (Part 1)»* (4×)
+- **Depeche Mode** — Personal Jesus — *«DMBX4»* (3×)
+- **Depeche Mode** — Strangelove — *«Music For The Masses  The 12" Singles»* (2×)
+- **Freddie Mercury & Montserrat Caballé** — Barcelona — *«Never Boring»* (2×)
+- **George Michael** — Faith — *«Ladies & Gentlemen»* (2×)
+- **Guns N' Roses** — Welcome to the Jungle — *«Appetite For Destruction»* (2×)
+- **Inner Circle** — Bad Boys — *«Bad to the Bone»* (2×)
+- **Michael Jackson** — Bad — *«Bad 25th Anniversary»* (2×)
+- **Rick Astley** — Never Gonna Give You Up — *«Whenever You Need Somebody»* (2×)
+- **Sabrina** — Boys (Summertime Love) — *«Boys (Summertime Love)»* (2×)
+- **Sting** — Englishman in New York — *«...Nothing Like The Sun»* (2×)
+- **Александр Барыкин** — Букет — *«Букет»* (2×)
+- **Секрет** — Привет — *«Секрет»* (2×)
+- **Bill Medley & Jennifer Warnes** — (I've Had) The Time of My Life (OST Грязные танцы) — *«Platinum & Gold Collection: Jennifer Warnes»*
+- **Def Leppard** — Pour Some Sugar on Me — *«Hysteria»*
+- **Eros Ramazzotti & Tina Turner** — Cose della vita (Can't Stop Thinking of You) — *«Eros»*
+- **George Harrison** — Got My Mind Set on You — *«Cloud Nine»*
+- **INXS** — Need You Tonight — *«Kick»*
+- **Johnny Hates Jazz** — Shattered Dreams — *«Turn Back the Clock»*
+- **Los Lobos** — La Bamba — *«Papa's Dream (feat. Lalo Guerrero)»*
+- **Michael Jackson** — Smooth Criminal — *«Bad»*
+- **Michael Jackson** — The Way You Make Me Feel — *«Bad»*
+- **New Order** — Blue Monday — *«Substance»*
+- **Pet Shop Boys** — Always on My Mind — *«Actually: Further Listening 1987 - 1988»*
+- **Styx** — Boat on the River — *«Cornerstone»*
+- **Whitney Houston** — I Wanna Dance with Somebody (Who Loves Me) — *«Whitney»*
+- **Ария** — Улица роз — *«Герой асфальта»*
+- **Владимир Кузьмин и Алла Пугачёва** — Две звезды — *«Поёт Алла Пугачёва»*
+- **Секрет** — Моя любовь на пятом этаже — *«Секрет»*
+
+### 1988 (13 уник. треков / 19 появлений)
+- **Metallica** — One — *«...And Justice for All»* (3×)
+- **Bobby McFerrin** — Don't Worry, Be Happy — *«Simple Pleasures»* (2×)
+- **Roxette** — The Look — *«Look Sharp!»* (2×)
+- **Sam Brown** — Stop! — *«Stop!»* (2×)
+- **Аркадий Хоралов** — Новогодние игрушки — *«Странный мир»* (2×)
+- **Milli Vanilli** — Baby Don't Forget My Number — *«All or Nothing»*
+- **Patricia Kaas** — Mademoiselle chante le blues — *«Mademoiselle Chante»*
+- **Pixies** — Where Is My Mind? — *«Surfer Rosa»*
+- **Pixies** — Where Is My Mind? (OST Бойцовский клуб) — *«Surfer Rosa»*
+- **Sam Brown** — Stop — *«Stop!»*
+- **Tanita Tikaram** — Twist in My Sobriety — *«Ancient Heart»*
+- **Vanessa Paradis** — Joe le taxi — *«M & J»*
+- **ДДТ** — Не стреляй! — *«Я получил эту роль»*
+
+### 1989 (23 уник. треков / 33 появлений)
+- **Kaoma** — Lambada — *«Lambada»* (4×)
+- **Chris Isaak** — Wicked Game — *«Heart Shaped World»* (3×)
+- **Madonna** — Like a Prayer — *«Like a Prayer»* (2×)
+- **Кино** — Звезда по имени Солнце — *«Звезда по имени Солнце»* (2×)
+- **Кино** — Пачка сигарет — *«Звезда по имени Солнце»* (2×)
+- **Кино** — Перемен — *«Последний герой»* (2×)
+- **Наутилус Помпилиус** — Я хочу быть с тобой — *«Князь тишины»* (2×)
+- **Alan Menken** — Under the Sea (OST Русалочка) — *«The Little Mermaid (Motion Picture Soundtrack) [Walt Disney Records: The Legacy Collection]»*
+- **Alannah Myles** — Black Velvet — *«Alannah Myles»*
+- **Chris Rea** — The Road to Hell — *«The Road to Hell»*
+- **Elton John** — Sacrifice — *«Diamonds»*
+- **Felix Mendelssohn** — Wedding March — *«Classical Lines»*
+- **Nirvana** — School — *«Bleach»*
+- **Phil Collins** — Another Day in Paradise — *«...But Seriously»*
+- **Pixies** — Monkey Gone to Heaven — *«Doolittle»*
+- **The Pointer Sisters** — Jump (For My Love) (OST Реальная любовь) — *«Hits!»*
+- **Tina Turner** — The Best — *«Foreign Affair»*
+- **Кино** — Группа крови — *«Последний герой»*
+- **Кино** — Последний герой — *«Последний герой»*
+- **Кино** — Спокойная ночь — *«Последний герой»*
+- **Лариса Долина** — Льдинка — *«Новый день»*
+- **Любэ** — Атас — *«Любэ в России, Ч. 1»*
+- **Манго-Манго** — Таких не берут в космонавты — *«Концерт в Олимпийской деревне (Live)»*
+
+### 1990 (26 уник. треков / 43 появлений)
+- **Кино** — Кукушка — *«Чёрный альбом»* (4×)
+- **Depeche Mode** — Enjoy the Silence — *«Violator»* (3×)
+- **Guns N' Roses** — Knockin' on Heaven's Door — *«Use Your Illusion»* (3×)
+- **Survivor** — Eye of the Tiger — *«The Rocky Story»* (3×)
+- **AC/DC** — Thunderstruck — *«Iron Man 2»* (2×)
+- **Aerosmith** — I Don't Want to Miss a Thing — *«I Don't Want To Miss A Thing EP»* (2×)
+- **Extreme** — More Than Words — *«Extreme II: Pornograffitti»* (2×)
+- **Londonbeat** — I've Been Thinking About You — *«Back in the Hi-Life»* (2×)
+- **Madonna** — Vogue — *«Celebration»* (2×)
+- **Smokie** — What Can I Do — *«Midnight Cafe»* (2×)
+- **The Righteous Brothers** — Unchained Melody — *«Just Once In My Life»* (2×)
+- **Warrant** — Cherry Pie — *«Cherry Pie»* (2×)
+- **Aerosmith** — I Don't Want to Miss a Thing (OST Армагеддон) — *«I Don't Want To Miss A Thing EP»*
+- **Angelo Badalamenti** — Twin Peaks Theme (OST Твин Пикс) — *«Twin Peaks (Soundtrack From)»*
+- **C+C Music Factory** — Gonna Make You Sweat (Everybody Dance Now) — *«Super Hits»*
+- **Enigma** — Sadeness — *«MCMXC a.D.»*
+- **Gary Moore** — Still Got the Blues — *«Ballads & Blues 1982-1994»*
+- **INXS** — Suicide Blonde — *«X»*
+- **John Williams** — Theme from Jurassic Park (OST Jurassic Park) — *«Jurassic Park»*
+- **Judas Priest** — Painkiller — *«Metal Works '73-'93»*
+- **Spandau Ballet** — True — *«The Twelve Inch Mixes»*
+- **Spandau Ballet** — True (OST Duplex) — *«The Twelve Inch Mixes»*
+- **Survivor** — Eye of the Tiger (OST Рокки 3) — *«The Rocky Story»*
+- **Александр Лаэртский** — Дети хоронят коня — *«Неброские носки»*
+- **Кино** — Когда твоя девушка больна — *«Чёрный альбом»*
+- **Кино** — Следи за собой — *«Чёрный альбом»*
+
+### 1991 (23 уник. треков / 42 появлений)
+- **Metallica** — Nothing Else Matters — *«Metallica»* (4×)
+- **Michael Jackson** — Black or White — *«Dangerous»* (4×)
+- **Scorpions** — Wind of Change — *«Crazy World»* (4×)
+- **Guns N' Roses** — November Rain — *«Use Your Illusion»* (3×)
+- **R.E.M.** — Losing My Religion — *«Out Of Time»* (3×)
+- **Bryan Adams** — (Everything I Do) I Do It for You — *«Waking Up the Neighbours»* (2×)
+- **Guns N' Roses** — Don't Cry — *«Use Your Illusion»* (2×)
+- **Metallica** — Enter Sandman — *«Metallica»* (2×)
+- **Metallica** — The Unforgiven — *«Metallica»* (2×)
+- **Red Hot Chili Peppers** — Under the Bridge — *«Blood Sugar Sex Magik»* (2×)
+- **Браво** — Вася — *«Стиляги из Москвы»* (2×)
+- **Chris Rea** — Looking for the Summer — *«Auberge»*
+- **Erreway** — Rebelde Way (OST Мятежный дух) — *«Grandes Éxitos»*
+- **Michael Jackson** — Give In to Me — *«Dangerous»*
+- **Michael Jackson** — Remember the Time — *«Dangerous»*
+- **Red Hot Chili Peppers** — Give It Away — *«Blood Sugar Sex Magik»*
+- **Scorpions** — Send Me an Angel — *«Crazy World»*
+- **Браво** — Я — то, что надо — *«Стиляги из Москвы»*
+- **Дюна** — Мечта — *«Большая коллекция»*
+- **Дюна** — Привет с большого бодуна — *«Большая коллекция»*
+- **Кар-Мэн** — Лондон, гуд-бай — *«Вокруг света»*
+- **Маша Распутина** — Отпустите меня в Гималаи — *«Городская сумасшедшая»*
+- **Наутилус Помпилиус** — Прогулки по воде — *«Чужая земля»*
+
+### 1992 (29 уник. треков / 48 появлений)
+- **ДДТ** — Что такое осень — *«Актриса весна»* (5×)
+- **Haddaway** — What Is Love — *«The Album 2nd Edition»* (3×)
+- **Radiohead** — Creep — *«Pablo Honey»* (3×)
+- **Мальчишник** — Последний раз — *«Мальчишник представляет DJ Грув: Поговорим о сексе»* (3×)
+- **4 Non Blondes** — What's Up? — *«Bigger, Better, Faster, More !»* (2×)
+- **Ace of Base** — All That She Wants — *«Happy Nation»* (2×)
+- **Iron Maiden** — Fear of the Dark — *«Fear of the Dark»* (2×)
+- **Kris Kross** — Jump — *«Totally Krossed Out»* (2×)
+- **The Animals** — The House of the Rising Sun — *«Most of the Animals»* (2×)
+- **The Cure** — Friday I'm in Love — *«Wish»* (2×)
+- **The Police** — Every Breath You Take — *«The Police»* (2×)
+- **ДДТ** — Дождь — *«Актриса весна»* (2×)
+- **Мальчишник** — Секс без перерыва — *«Поговорим о sex»* (2×)
+- **2 Unlimited** — No Limit — *«No Limits»*
+- **Eric Clapton** — Tears in Heaven — *«Clapton Chronicles: The Best of Eric Clapton»*
+- **George Michael** — Too Funky — *«Ladies & Gentlemen»*
+- **House of Pain** — Jump Around — *«House of Pain (Fine Malt Lyrics)»*
+- **Hélène Rollès** — Pour l'amour d'un garçon (OST Элен и ребята) — *«Hélène»*
+- **Inner Circle** — Sweat (A La La La La Long) — *«Bad to the Bone»*
+- **Pearl Jam** — Alive — *«Ten»*
+- **Snap!** — Rhythm Is a Dancer — *«The Madman's Return»*
+- **Stevie Wonder** — Part-Time Lover — *«In Square Circle»*
+- **The Police** — Message in a Bottle — *«The Police»*
+- **Urge Overkill** — Girl, You'll Be a Woman Soon — *«Stull»*
+- **Алёна Апина** — Ксюша — *«Улица любви»*
+- **Богдан Титомир** — Делай как я — *«Высокая энергия»*
+- **ДДТ** — В последнюю осень — *«Актриса весна»*
+- **Кар-Мэн** — Сан-Франциско — *«Car-Mania»*
+- **Колибри** — Жёлтый лист осенний — *«Маленькие трагедии»*
+
+### 1993 (25 уник. треков / 32 появлений)
+- **Los del Río** — Macarena — *«Fiesta Macarena»* (3×)
+- **Ace of Base** — Happy Nation — *«The Sign»* (2×)
+- **Mr. Big** — Wild World — *«Bump Ahead»* (2×)
+- **Reel 2 Real** — I Like to Move It — *«Move It!»* (2×)
+- **Машина времени** — Поворот — *«Десять Лет Спустя»* (2×)
+- **Светлана Владимирская** — Мальчик мой — *«Мальчик мой»* (2×)
+- **Ace of Base** — The Sign — *«Ace of Base: Singles of the 90s»*
+- **Bryan Adams** — Please Forgive Me — *«Classic»*
+- **Bryan Adams, Rod Stewart & Sting** — All for Love — *«Pavarotti & Friends 2»*
+- **Corona** — The Rhythm of the Night — *«The Rhythm of the Night»*
+- **Duran Duran** — Come Undone — *«Duran Duran (The Wedding Album)»*
+- **Enigma** — Return to Innocence — *«The Cross Of Changes»*
+- **Lauren Christy** — The Color of the Night — *«Lauren Christy»*
+- **Lenny Kravitz** — Are You Gonna Go My Way — *«5 Album Set: Let Love Rule / Mama Said / Are You Gonna Go My Way / Circus / 5»*
+- **Mariah Carey** — Without You — *«Greatest Hits»*
+- **Prince** — Purple Rain — *«The Hits / The B-Sides»*
+- **Robin S.** — Show Me Love — *«Show Me Love»*
+- **Браво** — Как жаль — *«Московский бит»*
+- **Браво** — Оранжевый галстук — *«Московский бит»*
+- **Женя Белоусов** — Девчонка-девчоночка — *«Девчонка-девчоночка»*
+- **Кар-Мэн** — Чао, бамбино — *«Car-Mania»*
+- **Машина времени** — За тех, кто в море — *«В Добрый Час»*
+- **Машина времени** — Синяя птица — *«Маленький Принц»*
+- **На-На** — Упала шляпа — *«Красивая»*
+- **Олег Газманов** — Морячка — *«Перезагрузка»*
+
+### 1994 (28 уник. треков / 40 появлений)
+- **Mariah Carey** — All I Want for Christmas Is You — *«Merry Christmas»* (3×)
+- **Scatman John** — Scatman (Ski-Ba-Bop-Ba-Dop-Bop) — *«Scatman's World»* (3×)
+- **Агата Кристи** — Сказочная тайга — *«Для никого»* (3×)
+- **Bon Jovi** — Always — *«Cross Road»* (2×)
+- **Green Day** — Basket Case — *«Dookie»* (2×)
+- **Santana** — Black Magic Woman — *«Abraxas»* (2×)
+- **The Prodigy** — Voodoo People — *«Music for the Jilted Generation»* (2×)
+- **Алексей Глызин** — Зимний сад — *«Пепел любви»* (2×)
+- **Мираж** — Музыка нас связала — *«Снова вместе»* (2×)
+- **Beastie Boys** — Sabotage — *«Ill Communication»*
+- **E-Type** — Set the World on Fire — *«Set the World On Fire, Version 1»*
+- **Elton John** — Can You Feel the Love Tonight — *«Diamonds»*
+- **Elton John** — Circle of Life — *«Diamonds»*
+- **Nine Inch Nails** — Closer — *«The Downward Spiral»*
+- **Nine Inch Nails** — Hurt — *«The Downward Spiral»*
+- **Nirvana** — The Man Who Sold the World — *«MTV Unplugged In New York»*
+- **Opus III** — It's a Fine Day — *«Mind Fruit»*
+- **Ray Charles** — Hallelujah I Love Her So — *«The Best of Ray Charles: The Atlantic Years»*
+- **The Pretenders** — I'll Stand by You — *«Last of the Independents»*
+- **Youssou N'Dour & Neneh Cherry** — 7 Seconds — *«The Guide (Wommat)»*
+- **Youssou N'Dour feat. Neneh Cherry** — 7 Seconds — *«The Guide (Wommat)»*
+- **Владимир Пресняков** — Замок из дождя — *«Открытая дверь»*
+- **Дмитрий Маликов** — Нет, ты не для меня — *«Иди ко мне»*
+- **Линда** — Мало огня — *«Танцы тибетских лам»*
+- **Любэ** — Конь — *«Зона ЛЮБЭ»*
+- **Михаил Шуфутинский** — 3 сентября — *«Гуляй, душа»*
+- **Наталья Ветлицкая** — Лунный кот — *«Плейбой»*
+- **Чайф** — Оранжевое настроение — *«Оранжевое настроение»*
+
+### 1995 (49 уник. треков / 72 появлений)
+- **Oasis** — Wonderwall — *«(What's The Story) Morning Glory?»* (4×)
+- **Ace of Base** — Beautiful Life — *«Ace of Base: Singles of the 90s»* (3×)
+- **Coolio** — Gangsta's Paradise — *«Gangsta's Paradise»* (3×)
+- **Las Ketchup** — The Ketchup Song (Aserejé) — *«Aserejé (The Ketchup Song)»* (3×)
+- **Rednex** — Cotton Eye Joe — *«Sex & Violins»* (3×)
+- **Roxette** — It Must Have Been Love — *«The Ballad Hits»* (3×)
+- **Фристайл** — Ах, какая женщина! — *«Люблю тебя очень»* (3×)
+- **Fools Garden** — Lemon Tree — *«Dish of the Day»* (2×)
+- **Joan Osborne** — One of Us — *«Relish»* (2×)
+- **Michael Jackson** — Earth Song — *«HIStory - PAST, PRESENT AND FUTURE - BOOK I»* (2×)
+- **The Who** — Baba O'Riley — *«Who's Next»* (2×)
+- **The Who** — Behind Blue Eyes — *«Who's Next»* (2×)
+- **Алла Пугачёва** — Любовь, похожая на сон — *«P.S.»* (2×)
+- **Анжелика Варум** — Городок — *«Осенний джаз»* (2×)
+- **Татьяна Овсиенко** — Женское счастье — *«Надо влюбиться»* (2×)
+- **2Pac & Dr. Dre** — California Love — *«Greatest Hits»*
+- **Ace of Base** — Cruel Summer — *«Flowers»*
+- **Alanis Morissette** — Ironic — *«Jagged Little Pill»*
+- **Antonio Banderas** — Canción del Mariachi — *«Canción Del Mariachi»*
+- **Chicago Cast** — Cell Block Tango (OST Chicago) — *«Chicago»*
+- **Coolio** — Gangsta's Paradise (OST Dangerous Minds) — *«Gangsta's Paradise»*
+- **E-Rotic** — Help Me Dr. Dick — *«The Hits»*
+- **Elton John** — Believe — *«Diamonds»*
+- **Etta James** — My Funny Valentine — *«Love Songs»*
+- **Lori Lieberman** — Killing Me Softly with His Song — *«A Thousand Dreams»*
+- **Mariah Carey** — Fantasy — *«#1 to Infinity»*
+- **Michael Jackson** — They Don't Care About Us — *«HIStory - PAST, PRESENT AND FUTURE - BOOK I»*
+- **Moloko** — Sing It Back — *«I Am Not a Doctor»*
+- **Mylène Farmer** — California — *«Anamorphosee»*
+- **No Doubt** — Don't Speak — *«Tragic Kingdom»*
+- **No Doubt** — Just a Girl — *«Tragic Kingdom»*
+- **Ozzy Osbourne** — I Just Want You — *«Ozzmosis»*
+- **Radiorama** — Yeti — *«The 2nd Album»*
+- **Rednex** — Wish You Were Here — *«Sex & Violins»*
+- **The Rembrandts** — I'll Be There for You — *«L.P.»*
+- **The Rembrandts** — I'll Be There for You (OST Друзья) — *«L.P.»*
+- **Wet Wet Wet** — Love Is All Around — *«Picture This»*
+- **Алла Пугачёва** — Сильная женщина — *«Не делайте мне больно, господа»*
+- **Андрей Губин** — Лиза — *«Мальчик бродяга»*
+- **Андрей Губин** — Мальчик-бродяга — *«Время романтиков»*
+- **Андрей Губин** — Ночь — *«Мальчик бродяга»*
+- **Анжелика Варум** — Городок (OST Городок) — *«Осенний джаз»*
+- **Анжелика Варум** — Осенний джаз — *«Осенний джаз»*
+- **Аркадий Укупник** — Сим-Сим — *«Сим-сим, откройся»*
+- **Ирина Салтыкова** — Серые глаза — *«Была не была»*
+- **Петлюра** — Платье белое — *«Малолетка»*
+- **Татьяна Овсиенко** — Дальнобойщик — *«Надо влюбиться»*
+- **Татьяна Овсиенко** — Школьная пора — *«Надо влюбиться»*
+- **Чиж & Co** — О любви — *«Лучшие блюзы и баллады»*
+
+### 1996 (44 уник. треков / 64 появлений)
+- **Людмила Гурченко** — Пять минут — *«Пять минут»* (4×)
+- **Spice Girls** — Wannabe — *«Spice»* (3×)
+- **Валерий Меладзе** — Актриса — *«Последний романтик»* (3×)
+- **Гражданская оборона** — Всё идёт по плану — *«Русский прорыв в Ленинграде»* (3×)
+- **Лицей** — Осень — *«Открытый занавес»* (3×)
+- **Aventura** — Obsesión — *«Todavía Me Amas: Lo Mejor de Aventura»* (2×)
+- **Jamiroquai** — Virtual Insanity — *«High Times: Singles 1992-2006»* (2×)
+- **MC Hammer** — U Can't Touch This — *«Greatest Hits»* (2×)
+- **Mr. President** — Coco Jamboo — *«Coco Jamboo»* (2×)
+- **Toni Braxton** — Un-Break My Heart — *«Secrets»* (2×)
+- **Алла Пугачёва** — Арлекино — *«Золотые песни»* (2×)
+- **Алла Пугачёва** — Миллион алых роз — *«Золотые песни»* (2×)
+- **Король и Шут** — Дурак и молния — *«Камнем по голове»* (2×)
+- **Король и Шут** — Камнем по голове — *«Ели мясо мужики»* (2×)
+- **Backstreet Boys** — Quit Playing Games (With My Heart) — *«Backstreet Boys»*
+- **Celine Dion** — All by Myself — *«Falling Into You»*
+- **Era** — Ameno — *«The 7th Sword»*
+- **Faithless** — Insomnia — *«Reverence»*
+- **Fugees** — Killing Me Softly with His Song — *«The Score»*
+- **Heath Hunter** — Revolution in Paradise — *«Love Is the Answer»*
+- **Jamiroquai** — Cosmic Girl — *«High Times: Singles 1992-2006»*
+- **Khaled** — Aïcha — *«Sahra»*
+- **Korn** — A.D.I.D.A.S. — *«Greatest Hits, Vol. 1»*
+- **Mark Snow** — The X-Files Theme (OST Секретные материалы) — *«The Truth and the Light: Music from The X-Files»*
+- **No Mercy** — Where Do You Go — *«My Promise»*
+- **Salt-N-Pepa** — Shoop — *«Very Necessary»*
+- **The Prodigy** — Breathe — *«The Fat of the Land»*
+- **The Prodigy** — Firestarter — *«The Fat of the Land»*
+- **Алла Пугачёва** — Без меня — *«Золотые песни»*
+- **Алла Пугачёва** — На Тихорецкую — *«Коллекция. Только в кино»*
+- **Алла Пугачёва** — Надо же — *«Избранное 3»*
+- **Алла Пугачёва** — Старинные часы — *«Коллекция. По острым иглам яркого огня»*
+- **Алла Пугачёва** — Три счастливых дня — *«Коллекция. Встречи в пути»*
+- **Борис Моисеев** — Дитя порока — *«Дитя порока»*
+- **Браво** — Этот город — *«На перекрёстках весны»*
+- **Валерий Меладзе** — Девушки из высшего общества — *«Последний романтик»*
+- **Валерий Меладзе** — Как ты красива сегодня — *«Последний романтик»*
+- **Владимир Пресняков** — Стюардесса по имени Жанна — *«Жанка»*
+- **Восток** — Миражи — *«Всё небо»*
+- **Вячеслав Быков** — Любимая моя — *«Любимая моя»*
+- **Король и Шут** — Два вора и монета — *«Камнем по голове»*
+- **Лариса Голубкина** — Давным-давно — *«Моей душе покоя нет»*
+- **Любэ** — Комбат — *«Любэ в России, Ч. 2»*
+- **Людмила Гурченко** — Пять минут (OST Карнавальная ночь) — *«Пять минут»*
+
+### 1997 (47 уник. треков / 67 появлений)
+- **Backstreet Boys** — Everybody (Backstreet's Back) — *«Backstreet Boys»* (4×)
+- **Aqua** — Barbie Girl — *«Aquarium»* (3×)
+- **Blur** — Song 2 — *«Blur»* (3×)
+- **Celine Dion** — My Heart Will Go On — *«All the Way...A Decade of Song»* (3×)
+- **Алёна Апина** — Электричка — *«Объяснение в любви»* (3×)
+- **Владимир Кузьмин** — Когда меня ты позовёшь — *«Антология 19: Ромео и Джульетта»* (3×)
+- **Lara Fabian** — Je t'aime — *«Pure»* (2×)
+- **Ricchi e Poveri** — Mamma Maria — *«Grandi Successi»* (2×)
+- **Ricchi e Poveri** — Sarà perché ti amo — *«Grandi Successi»* (2×)
+- **Максим Леонидов** — Видение — *«Проплывая над городом»* (2×)
+- **Рок-Острова** — Ничего не говори — *«Взлети же к небу»* (2×)
+- **Татьяна Овсиенко** — Колечко — *«За розовым морем»* (2×)
+- **Эдита Пьеха** — Наш сосед — *«Это здорово»* (2×)
+- **Bellini** — Samba de Janeiro — *«Samba de Janeiro»*
+- **Daft Punk** — Around the World — *«Homework»*
+- **Eagle-Eye Cherry** — Save Tonight — *«Desireless»*
+- **Foo Fighters** — Everlong — *«The Colour And The Shape»*
+- **Hanson** — MMMBop — *«Middle of Nowhere»*
+- **Lynyrd Skynyrd** — Sweet Home Alabama — *«Second Helping»*
+- **Meja** — All 'Bout the Money — *«My Best...»*
+- **Nana** — Lonely — *«Nana»*
+- **Natalie Imbruglia** — Torn — *«Left of the Middle»*
+- **Radiohead** — Karma Police — *«OK Computer»*
+- **Radiohead** — Paranoid Android — *«OK Computer»*
+- **Sash!** — Ecuador — *«It's My Life»*
+- **Savage Garden** — To the Moon & Back — *«Savage Garden»*
+- **Savage Garden** — To the Moon and Back — *«Savage Garden»*
+- **Spice Girls** — Viva Forever — *«Spiceworld»*
+- **Will Smith** — Gettin' Jiggy Wit It — *«Big Willie Style»*
+- **Will Smith** — Men in Black (OST Люди в чёрном) — *«Big Willie Style»*
+- **Алиса** — Трасса Е-95 — *«Дурень»*
+- **Алиса Мон** — Алмаз — *«Алмаз»*
+- **Владимир Кузьмин** — Моя любовь — *«Антология 19: Моя любовь»*
+- **Воплі Відоплясова** — Танці — *«Країна Мрій»*
+- **Король и Шут** — Валет и дама — *«Будь как дома, Путник...»*
+- **Король и Шут** — Весёлые тролли — *«Будь как дома, Путник...»*
+- **Король и Шут** — Отец и маски — *«Будь как дома, Путник...»*
+- **Лариса Долина** — Погода в доме — *«Погода в доме»*
+- **Леонид Агутин** — Летний дождь — *«TOP 30»*
+- **Леонид Агутин и Анжелика Варум** — Королева — *«Летний дождь»*
+- **Леонид Агутин и Анжелика Варум** — Февраль — *«Летний дождь»*
+- **Любовь Успенская** — Пропадаю я — *«Пропадаю я»*
+- **Марина Хлебникова** — Чашка кофию — *«Чашка кофию»*
+- **Татьяна Буланова** — Мой ненаглядный — *«Стерпится-слюбится»*
+- **Шура** — Отшумели летние дожди — *«Shura»*
+- **Шура** — Холодная луна — *«Shura»*
+- **Эдита Пьеха** — Хорошо — *«Это здорово»*
+
+### 1998 (49 уник. треков / 78 появлений)
+- **Король и Шут** — Кукла колдуна — *«Акустический альбом»* (4×)
+- **Шура** — Ты не верь слезам — *«Shura 2»* (4×)
+- **Afric Simone** — Hafanana — *«Afric Simone»* (3×)
+- **Korn** — Freak on a Leash — *«Greatest Hits, Vol. 1»* (3×)
+- **Андрей Губин** — Зима-холода — *«Только ты»* (3×)
+- **Анжелика Варум** — Зимняя вишня — *«Варум А. Сумасшедшая (CD+DVD)»* (3×)
+- **Ляпис Трубецкой** — В платье белом — *«Ты кинула»* (3×)
+- **Сплин** — Выхода нет — *«Гранатовый альбом»* (3×)
+- **ATB** — 9 PM (Till I Come) — *«9 PM (Till I Come)»* (2×)
+- **Britney Spears** — ...Baby One More Time — *«The Essential Britney Spears»* (2×)
+- **Cher** — Believe — *«Forever»* (2×)
+- **Dana International** — Diva — *«Free»* (2×)
+- **Eiffel 65** — Blue (Da Ba Dee) — *«Europop»* (2×)
+- **Madonna** — Frozen — *«Celebration»* (2×)
+- **Sting** — Shape of My Heart — *«Ten Summoner's Tales»* (2×)
+- **The Cardigans** — My Favourite Game — *«Gran Turismo»* (2×)
+- **Король и Шут** — Ели мясо мужики — *«Акустический альбом»* (2×)
+- **Король и Шут** — Прыгну со скалы — *«Акустический альбом»* (2×)
+- **Ноль** — Человек и кошка — *«Что так сердце растревожено»* (2×)
+- **Bryan Adams** — Cloud Number Nine — *«On a Day Like Today»*
+- **Cher** — Strong Enough — *«Believe»*
+- **David Arnold & Michael Price** — Opening Titles (OST Sherlock) — *«The Chronicles of Narnia: The Voyage of the Dawn Treader (Original Motion Picture Soundtrack)»*
+- **Dido** — Thank You — *«Life for Rent / No Angel»*
+- **Eiffel 65** — Move Your Body — *«Move Your Body»*
+- **Emilia** — Big Big World — *«Big Big World»*
+- **Enrique Iglesias** — Bailando — *«SEX and LOVE»*
+- **Goo Goo Dolls** — Iris — *«Dizzy Up the Girl»*
+- **Jennifer Paige** — Crush — *«Jennifer Paige»*
+- **Lenny Kravitz** — Fly Away — *«5»*
+- **Liquido** — Narcotic — *«Liquido»*
+- **Massive Attack** — Angel — *«Collected»*
+- **Massive Attack** — Teardrop (OST Доктор Хаус) — *«Collected»*
+- **Natalia Oreiro** — Cambio Dolor — *«Natalia Oreiro»*
+- **Natalia Oreiro** — Cambio Dolor (OST Дикий ангел) — *«Natalia Oreiro»*
+- **Placebo** — Every You Every Me — *«Without You I'm Nothing»*
+- **Propellerheads** — Spybreak! (OST Матрица) — *«Decksandrumsandrockandroll»*
+- **Sixpence None the Richer** — Kiss Me — *«Sixpence None The Richer»*
+- **Soft Cell** — Tainted Love — *«Non Stop Ecstatic Dancing»*
+- **Sting** — Shape of My Heart (OST Леон) — *«Ten Summoner's Tales»*
+- **Анжелика Варум** — Танец вилки — *«Зимняя вишня»*
+- **Звуки Му** — Бумажные цветы — *«Звуки му»*
+- **Король и Шут** — Ведьма и осёл — *«Акустический альбом»*
+- **Кристина Орбакайте** — Музыкант — *«Ты»*
+- **Ляпис Трубецкой** — Ау — *«Ты кинула»*
+- **Михаил Шуфутинский** — Пальма-де-Майорка — *«Однажды в Америке»*
+- **Николай Носков** — Я тебя люблю — *«Блажь»*
+- **Отпетые мошенники** — Всяко-разно — *«Всяко-разно»*
+- **Руки Вверх!** — Крошка моя — *«Сделай погромче!»*
+- **Светлана Разина** — Каменный лев — *«Позвони сама»*
+
+### 1999 (51 уник. треков / 74 появлений)
+- **Отпетые мошенники** — Люби меня, люби — *«Люби меня, люби»* (5×)
+- **Валерий Меладзе** — Красиво — *«Все так и было»* (4×)
+- **Bloodhound Gang** — The Bad Touch — *«Gamer (Original Motion Picture Soundtrack)»* (3×)
+- **Lou Bega** — Mambo No. 5 — *«A Little Bit of Mambo»* (3×)
+- **Melanie C** — I Turn to You — *«Northern Star»* (3×)
+- **Алсу** — Зимний сон — *«Алсу»* (3×)
+- **Жуки** — Батарейка — *«Батарейка»* (3×)
+- **Backstreet Boys** — I Want It That Way — *«Millennium»* (2×)
+- **Bomfunk MC's** — Freestyler — *«In Stereo»* (2×)
+- **Dr. Dre feat. Snoop Dogg** — The Next Episode — *«2001»* (2×)
+- **Smash Mouth** — All Star — *«Astro Lounge»* (2×)
+- **Земфира** — Ромашки — *«земфира»* (2×)
+- **Земфира** — Снег — *«земфира»* (2×)
+- **Backstreet Boys** — I Want It That Way (OST Brooklyn Nine-Nine) — *«Millennium»*
+- **Backstreet Boys** — Show Me the Meaning of Being Lonely — *«Millennium»*
+- **Blink-182** — All the Small Things — *«Enema of the State»*
+- **Blink-182** — What's My Age Again? — *«Enema of the State»*
+- **Blondie** — Maria — *«No Exit»*
+- **Blur** — Coffee & TV — *«13»*
+- **Britney Spears** — (You Drive Me) Crazy — *«...Baby One More Time»*
+- **C. C. Catch** — I Can Lose My Heart Tonight — *«I Can Lose My Heart Tonight '99»*
+- **Christina Aguilera** — Genie in a Bottle — *«Christina Aguilera»*
+- **Enrique Iglesias** — Bailamos — *«Enrique»*
+- **Five** — We Will Rock You — *«Invincible»*
+- **Garbage** — The World Is Not Enough — *«Absolute Garbage»*
+- **Hi-Fi** — Беспризорник — *«Первый контакт»*
+- **Hi-Fi** — Про лето — *«REпродукция»*
+- **Hi-Fi** — Про лето (Бумеранг) — *«REпродукция»*
+- **Hi-Fi** — Чёрный ворон — *«REпродукция»*
+- **HIM** — Join Me in Death — *«Razorblade Romance»*
+- **Lenny Kravitz** — American Woman — *«5»*
+- **Moby** — Why Does My Heart Feel So Bad? — *«Play & Play: B Sides»*
+- **Red Hot Chili Peppers** — Otherside — *«Californication»*
+- **Red Hot Chili Peppers** — Scar Tissue — *«Californication»*
+- **Santana feat. Rob Thomas** — Smooth — *«Supernatural»*
+- **Sting feat. Cheb Mami** — Desert Rose — *«Brand New Day»*
+- **Toto** — Africa — *«Toto IV»*
+- **Toto** — Africa (OST Scrubs) — *«Toto IV»*
+- **Vengaboys** — Boom, Boom, Boom, Boom!! — *«The Party Album!»*
+- **Вирус** — Ручки — *«Ты меня не ищи»*
+- **Вирус** — Ты меня не ищи — *«Мой герой»*
+- **ДДТ** — Просвистела — *«Просвистела»*
+- **ДДТ** — Это всё — *«Просвистела»*
+- **Дельфин** — Любовь — *«Глубина резкости»*
+- **Запрещённые барабанщики** — Убили негра — *«Клуб Маяк»*
+- **Земфира** — Ариведерчи — *«земфира»*
+- **Земфира** — Почему — *«земфира»*
+- **Земфира** — Румба — *«земфира»*
+- **Иванушки International** — Туман — *«Об этом я буду кричать всю ночь»*
+- **Ляпис Трубецкой** — Снежная королева — *«Красота»*
+- **Филипп Киркоров** — Зайка моя — *«Лучшее, любимое и только для вас! Часть 6»*
+
+### 2000 (74 уник. треков / 111 появлений)
+- **Би-2** — Полковнику никто не пишет — *«Би-2»* (5×)
+- **Britney Spears** — Oops!... I Did It Again — *«The Essential Britney Spears»* (4×)
+- **Алла Пугачёва** — Айсберг — *«Золотые песни»* (4×)
+- **Bon Jovi** — It's My Life — *«Crush»* (3×)
+- **Disturbed** — Down with the Sickness — *«Disturbed»* (3×)
+- **Linkin Park** — My December — *«Hybrid Theory»* (3×)
+- **Ray Parker Jr.** — Ghostbusters — *«Arista Heritage Series: Ray Parker»* (3×)
+- **Secret Service** — Ten O'Clock Postman — *«Top Secret (Greatest Hits)»* (3×)
+- **U2** — Beautiful Day — *«All That You Can't Leave Behind»* (3×)
+- **Coldplay** — Yellow — *«Parachutes»* (2×)
+- **Crazy Frog** — Axel F — *«Crazy Frog Presents Crazy Hits»* (2×)
+- **Fatboy Slim** — Weapon of Choice — *«Halfway Between the Gutter and the Stars»* (2×)
+- **Linkin Park** — In the End — *«Hybrid Theory»* (2×)
+- **Linkin Park** — Papercut — *«Hybrid Theory»* (2×)
+- **Madonna** — Music — *«Celebration»* (2×)
+- **Opus** — Live Is Life — *«Millennium Edition»* (2×)
+- **Shakira** — Whenever, Wherever — *«Laundry Service»* (2×)
+- **Stevie Wonder** — Superstition — *«Original Musiquarium»* (2×)
+- **Алла Пугачёва** — Позови меня с собой — *«Золотые песни»* (2×)
+- **Би-2** — Варвара — *«Би-2»* (2×)
+- **Земфира** — Хочешь? — *«ПРОСТИ МЕНЯ МОЯ ЛЮБОВЬ»* (2×)
+- **Иванушки International** — Тополиный пух — *«Иванушки. Best. Ru»* (2×)
+- **Иванушки International** — Тучи — *«Иванушки. Best. Ru»* (2×)
+- **Игорёк** — Подождём — *«Подождём твою мать»* (2×)
+- ***NSYNC** — Bye Bye Bye — *«No Strings Attached»*
+- **Alessandro Safina** — Luna (OST Клон) — *«Insieme a te»*
+- **Alizée** — Moi... Lolita — *«Gourmandises»*
+- **Bosson** — One in a Million — *«One in a Million»*
+- **Bosson** — One in a Million (OST Мисс Конгениальность) — *«One in a Million»*
+- **Clint Mansell** — Lux Aeterna (OST Реквием по мечте) — *«Requiem for a Dream (Soundtrack from the Motion Picture)»*
+- **Craig David** — 7 Days — *«Born to Do It»*
+- **Daft Punk** — One More Time — *«Discovery»*
+- **Damien Sargue, Philippe d'Avilla & Grégori Baquet** — Les Rois du monde (OST Roméo et Juliette) — *«Roméo et Juliette, de la haine à l'amour : L'intégrale»*
+- **Elton John** — Can You Feel the Love Tonight (OST Король Лев) — *«Elton John - One Night Only (The Greatest Hits) [Live]»*
+- **Eminem & Dido** — Stan — *«Curtain Call: The Hits»*
+- **Eminem feat. Dido** — Stan — *«Curtain Call: The Hits»*
+- **Jennifer Lopez** — Love Don't Cost a Thing — *«Dance Again...The Hits»*
+- **LeAnn Rimes** — Can't Fight the Moonlight (OST Бар «Гадкий койот») — *«I Need You»*
+- **Limp Bizkit** — Take a Look Around — *«Chocolate Starfish And The Hot Dog Flavored Water»*
+- **Linkin Park** — Crawling — *«Hybrid Theory»*
+- **Linkin Park** — One Step Closer — *«Hybrid Theory»*
+- **Madonna** — American Pie — *«Finally Enough Love: 50 Number Ones»*
+- **Metallica** — I Disappear — *«I Disappear»*
+- **Miriam Stockley** — Wishing on a Star (OST Десятое королевство) — *«The 10th Kingdom (Original Television Soundtrack)»*
+- **Moby** — Flower (OST Угнать за 60 секунд) — *«Play - The B Sides»*
+- **Modjo** — Lady (Hear Me Tonight) — *«Modjo»*
+- **Moonbaby** — Here We Go (OST Totally Spies!) — *«Here We Go»*
+- **Nelly Furtado** — I'm Like a Bird — *«Whoa, Nelly!»*
+- **Plazma** — Take My Love — *«Take My Love»*
+- **Ray Parker Jr.** — Ghostbusters (OST Охотники за привидениями) — *«Arista Heritage Series: Ray Parker»*
+- **Revoльvers** — Ты у меня одна — *«Мы станем ближе (Переиздание)»*
+- **Ricky Martin** — She Bangs — *«Sound Loaded»*
+- **Sonique** — Sky — *«Hear My Cry»*
+- **Texas** — Summer Son — *«The Hush»*
+- **The Corrs** — Breathless — *«In Blue»*
+- **Thomas Newman** — OST American Beauty — *«American Beauty (Original Motion Picture Score)»*
+- **UB40** — Kingston Town — *«Labour Of Love II»*
+- **Vengaboys** — Shalala Lala — *«The Platinum Album»*
+- **Westlife** — Uptown Girl — *«Coast To Coast»*
+- **Агата Кристи** — Секрет — *«Убитая Любовь»*
+- **Алла Пугачёва** — Мадам Брошкина — *«Речной трамвайчик»*
+- **Алсу** — Solo — *«Solo»*
+- **Ария** — Потерянный рай — *«Штиль»*
+- **Балаган Лимитед** — Че те надо — *«Не губи любовь»*
+- **Балаган Лимитед** — Чё те надо — *«Не губи любовь»*
+- **Би-2** — Серебро — *«Би-2»*
+- **Земфира** — П.М.М.Л. — *«ПРОСТИ МЕНЯ МОЯ ЛЮБОВЬ»*
+- **Земфира** — Созрела — *«ПРОСТИ МЕНЯ МОЯ ЛЮБОВЬ»*
+- **Кристина Орбакайте** — Май — *«Май»*
+- **Любэ** — Прорвёмся! (OST Убойная сила) — *«Полустаночки»*
+- **Николай Носков** — Это здорово — *«Это здорово»*
+- **Паскаль** — Шёлковое сердце — *«Шёлковое сердце»*
+- **Руки Вверх!** — Алёшка — *«Здравствуй, это я»*
+- **Чичерина** — Жара — *«Сны»*
+
+### 2001 (54 уник. треков / 69 появлений)
+- **Nickelback** — How You Remind Me — *«Silver Side Up»* (3×)
+- **Гости из будущего** — Зима в сердце — *«Best»* (3×)
+- **Руки Вверх!** — 18 мне уже — *«Маленькие девочки»* (3×)
+- **Enrique Iglesias** — Hero — *«Escape»* (2×)
+- **Gorillaz** — Clint Eastwood — *«G Sides»* (2×)
+- **Kylie Minogue** — Can't Get You Out of My Head — *«Boombox»* (2×)
+- **Sarah Connor** — From Sarah with Love — *«Green Eyed Soul»* (2×)
+- **System of a Down** — Chop Suey! — *«Toxicity»* (2×)
+- **System of a Down** — Toxicity — *«Toxicity»* (2×)
+- **Би-2** — Последний герой (OST Последний герой) — *«Мяу кисс ми»* (2×)
+- **Владимир Пресняков** — Зурбаган — *«Открытая дверь»* (2×)
+- **Наталья Власова** — Я у твоих ног — *«20. Юбилейный альбом»* (2×)
+- **7Б** — Молодые ветра — *«Я умираю, но не сдаюсь!»*
+- **Britney Spears** — I'm a Slave 4 U — *«Britney»*
+- **Britney Spears** — I'm Not a Girl, Not Yet a Woman — *«Britney»*
+- **Christina Aguilera, Lil' Kim, Mýa & P!nk** — Lady Marmalade — *«Lady Marmalade»*
+- **Christina Aguilera, Lil' Kim, Mýa & P!nk** — Lady Marmalade (OST Moulin Rouge!) — *«Lady Marmalade»*
+- **Daft Punk** — Harder, Better, Faster, Stronger — *«Discovery»*
+- **Destiny's Child** — Lose My Breath — *«#1's: Destiny's Child»*
+- **Destiny's Child** — Survivor — *«#1's: Destiny's Child»*
+- **Elton John** — I Want Love — *«Diamonds»*
+- **Geri Halliwell** — It's Raining Men — *«Scream If You Wanna Go Faster»*
+- **Gorillaz** — 19-2000 — *«Gorillaz»*
+- **John Williams** — Hedwig's Theme — *«Across the Stars»*
+- **Marilyn Monroe** — OST Gentlemen Prefer Blondes (Джентльмены предпочитают блондинок) — *«Songs and Music from the Diamond Collection»*
+- **Michael Jackson** — Whatever Happens — *«Invincible»*
+- **Mick Jagger & Lenny Kravitz** — God Gave Me Everything — *«Goddess In The Doorway»*
+- **Muse** — Feeling Good — *«Origin of Symmetry»*
+- **Nicole Kidman & Ewan McGregor** — Come What May — *«Moulin Rouge»*
+- **P!nk** — Family Portrait — *«M!ssundaztood»*
+- **P.O.D.** — Youth of the Nation — *«Satellite»*
+- **Remy Zero** — Save Me (OST Тайны Смолвиля) — *«The Golden Hum (Internet Album)»*
+- **Smash Mouth** — I'm a Believer — *«Smash Mouth»*
+- **Smash Mouth** — I'm a Believer (OST Шрек) — *«Smash Mouth»*
+- **Staind** — It's Been Awhile — *«Break the Cycle»*
+- **The Clash** — London Calling — *«London Calling»*
+- **Titiyo** — Come Along — *«Come Along»*
+- **Toploader** — Dancing in the Moonlight — *«Onka's Big Moka»*
+- **Weezer** — Island in the Sun — *«Weezer (Green Album)»*
+- **Алла Пугачёва** — Белый снег — *«Речной трамвайчик»*
+- **Алла Пугачёва** — Непогода — *«Речной трамвайчик»*
+- **Би-2** — Моя любовь — *«Мяу кисс ми»*
+- **Би-2** — Последний герой — *«Мяу кисс ми»*
+- **Би-2 и Чичерина** — Мой рок-н-ролл — *«Мяу кисс ми»*
+- **Валдай** — Хотеть не вредно... — *«Хотеть не вредно»*
+- **ВИА Гра** — Попытка № 5 — *«Попытка №5»*
+- **ВИА Гра** — Я не вернусь — *«Попытка №5»*
+- **Воровайки** — Хоп, мусорок — *«Воровайки»*
+- **Гости из будущего** — Люби меня по-французски — *«Best»*
+- **Иванушки International** — Беги, беги — *«Подожди меня...»*
+- **Любэ** — Ты неси меня, река — *«Собрание сочинений, Том 2 (1998-2001)»*
+- **Любэ** — Ты неси меня, река (OST Граница. Таёжный роман) — *«Собрание сочинений, Том 2 (1998-2001)»*
+- **Руки Вверх!** — Не бойся, я с тобой! — *«Маленькие девочки»*
+- **Стрелки** — Ты бросил меня — *«MEGAMIX»*
+
+### 2002 (62 уник. треков / 74 появлений)
+- **Benny Benassi** — Satisfaction — *«Hypnotica»* (3×)
+- **Avril Lavigne** — Complicated — *«Let Go»* (2×)
+- **Darren Hayes** — Insatiable — *«Spin»* (2×)
+- **Eminem** — Lose Yourself — *«Curtain Call: The Hits»* (2×)
+- **Hi-Fi** — Седьмой лепесток — *«Седьмой лепесток»* (2×)
+- **Lazlo Bane** — Superman (OST Клиника) — *«All The Time In The World»* (2×)
+- **Outkast** — Hey Ya! — *«Speakerboxxx/The Love Below»* (2×)
+- **Queens of the Stone Age** — No One Knows — *«Songs For The Deaf»* (2×)
+- **Rockwell** — Somebody's Watching Me — *«Somebody's Watching Me»* (2×)
+- **The Police** — Roxanne — *«The Police»* (2×)
+- **Ярослав Евдокимов** — Фантазёр — *«Фантазёр»* (2×)
+- **3 Doors Down** — Here Without You — *«Away From The Sun»*
+- **A1** — Caught in the Middle — *«Make It Good»*
+- **Adriano Celentano** — Confessa — *«Per Sempre»*
+- **Audioslave** — Like a Stone — *«Audioslave»*
+- **Avril Lavigne** — Sk8er Boi — *«Let Go»*
+- **Blue feat. Elton John** — Sorry Seems to Be the Hardest Word — *«One Love»*
+- **Calogero & Passi** — Face à la mer — *«Calogero -En concert»*
+- **Celine Dion** — I'm Alive — *«A New Day Has Come»*
+- **Christina Aguilera** — Beautiful — *«Keeps Gettin' Better: A Decade of Hits»*
+- **Christina Aguilera** — Dirrty — *«Keeps Gettin' Better: A Decade of Hits»*
+- **Christina Aguilera** — Fighter — *«Keeps Gettin' Better: A Decade of Hits»*
+- **Coldplay** — Clocks — *«A Rush of Blood to the Head»*
+- **Craig David feat. Sting** — Rise & Fall — *«Slicker Than Your Average»*
+- **DJ Shadow** — Six Days — *«The Private Press»*
+- **Eminem** — Lose Yourself (OST Восьмая миля) — *«Curtain Call: The Hits»*
+- **Eminem** — Superman — *«The Eminem Show»*
+- **Hi-Fi** — Средняя школа № 7 — *«The Best (Легенды Русского Радио)»*
+- **Justin Timberlake** — Cry Me a River — *«Justified»*
+- **Justin Timberlake** — Rock Your Body — *«Justified»*
+- **Lil Jon & The East Side Boyz** — Get Low — *«Kings of Crunk»*
+- **Madonna** — Die Another Day (OST Умри, но не сейчас) — *«American Life»*
+- **Maroon 5** — She Will Be Loved — *«Songs About Jane»*
+- **Maroon 5** — This Love — *«Songs About Jane»*
+- **Mr. Credo** — Чудная долина — *«Долина»*
+- **Nelly feat. Kelly Rowland** — Dilemma — *«Nellyville»*
+- **Plazma** — You'll Never Meet an Angel — *«607»*
+- **Red Hot Chili Peppers** — Can't Stop — *«By the Way»*
+- **Red Hot Chili Peppers** — The Zephyr Song — *«By the Way»*
+- **Reflex** — Сойти с ума — *«Воспоминания о будущем»*
+- **Roxette** — Listen to Your Heart — *«The Ballad Hits»*
+- **Slayer** — Raining Blood — *«Reign In Blood»*
+- **Sugababes** — Stronger — *«Angels With Dirty Faces»*
+- **Sum 41** — Still Waiting — *«Does This Look Infected?»*
+- **t.A.T.u.** — Нас не догонят — *«200 По встречной»*
+- **Алсу** — Осень — *«Мне приснилась осень»*
+- **Бутырка** — А для вас я никто — *«Второй альбом»*
+- **Бутырка** — Запахло весной — *«Второй альбом»*
+- **Гости из будущего** — Метко — *«Ева»*
+- **Девочки** — Автобус — *«Не надо жу-жу»*
+- **Жасмин** — Головоломка — *«Головоломка»*
+- **Земфира** — Главное — *«четырнадцать недель тишины»*
+- **Земфира** — Мачо — *«четырнадцать недель тишины»*
+- **Земфира** — Трафик — *«четырнадцать недель тишины»*
+- **Иванушки International** — Билетик в кино — *«Олег, Андрей, Кирилл»*
+- **Король и Шут** — Защитник свиней — *«Жаль, нет ружья»*
+- **Король и Шут** — Мёртвый анархист — *«Жаль, нет ружья»*
+- **Ленинград** — WWW — *«Пираты XXI века»*
+- **Ленинград** — Мне бы в небо — *«Пираты XXI века»*
+- **Любэ** — Давай за... — *«Любэ в России, Ч. 2»*
+- **Ночные Снайперы** — Катастрофически — *«цунами»*
+- **Тараканы!** — Я смотрю на них — *«Страх и ненависть»*
+
+### 2003 (78 уник. треков / 111 появлений)
+- **Evanescence** — Bring Me to Life — *«Fallen»* (4×)
+- **The White Stripes** — Seven Nation Army — *«Elephant»* (4×)
+- **Стекловата** — Новый год — *«Осторожно - хрупкое»* (4×)
+- **Britney Spears** — Toxic — *«In the Zone»* (3×)
+- **Linkin Park** — Breaking the Habit — *«Meteora»* (3×)
+- **The Rasmus** — In the Shadows — *«Dead Letters»* (3×)
+- **Валерий Меладзе** — Текила-любовь — *«Нега»* (3×)
+- **ВИА Гра** — Биология — *«Бриллианты»* (3×)
+- **5'nizza** — Весна — *«Пятница»* (2×)
+- **Beyoncé feat. Jay-Z** — Crazy in Love — *«Dangerously in Love»* (2×)
+- **Kelis** — Milkshake — *«Tasty»* (2×)
+- **Linkin Park** — From the Inside — *«Meteora»* (2×)
+- **Linkin Park** — Numb — *«Meteora»* (2×)
+- **Marija Šerifović** — Molitva — *«Molitva»* (2×)
+- **Robbie Williams** — Feel — *«Escapology»* (2×)
+- **Robbie Williams** — Rock DJ — *«Sing When You're Winning»* (2×)
+- **Shaggy** — Boombastic — *«Boombastic Hits»* (2×)
+- **Whitney Houston** — I Will Always Love You — *«I Wish You Love: More From The Bodyguard»* (2×)
+- **Алла Пугачёва и Максим Галкин** — Это любовь — *«Живи cпокойно, cтрана!»* (2×)
+- **Корни** — Ты узнаешь её — *«На века»* (2×)
+- **Михаил Шелег** — Говновоз — *«Миша Ша! "Резиновая Зина"»* (2×)
+- **Непара** — Другая причина — *«Другая семья»* (2×)
+- **5'nizza** — Солдат — *«Пятница»*
+- **5'nizza** — Я солдат — *«Пятница»*
+- **Beyoncé** — Crazy in Love — *«Dangerously in Love»*
+- **Billy Mack** — Christmas Is All Around (OST Реальная любовь) — *«Love Actually (Original Motion Picture Score)»*
+- **Black Eyed Peas feat. Justin Timberlake** — Where Is the Love? — *«Elephunk»*
+- **Britney Spears** — Everytime — *«In the Zone»*
+- **Britney Spears feat. Madonna** — Me Against the Music — *«In the Zone»*
+- **Caesars** — Jerk It Out — *«39 Minutes of Bliss (In an Otherwise Meaningless World)»*
+- **Erika** — I Don't Know — *«Erika (Essential Tunes)»*
+- **Evanescence** — My Immortal — *«Fallen»*
+- **In-Grid** — In-Tango — *«Rendez-vous : French Version»*
+- **Jennifer Lopez** — Jenny from the Block — *«Apple Music Live: Jennifer Lopez»*
+- **Keane** — Everybody's Changing — *«Hopes and Fears»*
+- **Limp Bizkit** — Behind Blue Eyes — *«Greatest Hitz»*
+- **Linkin Park** — Faint — *«Meteora»*
+- **Linkin Park** — Somewhere I Belong — *«Meteora»*
+- **Londonbeat** — Where Are You — *«Back in the Hi-Life»*
+- **Madonna** — American Life — *«American Life»*
+- **Madonna** — Hollywood — *«American Life»*
+- **Marilyn Manson** — Tainted Love — *«Lest We Forget: The Best of Marilyn Manson»*
+- **No Doubt** — It's My Life — *«It's My Life»*
+- **P!nk** — Try — *«Try This»*
+- **Perry Como** — Magic Moments — *«The Essential Perry Como»*
+- **Redbone** — Come and Get Your Love — *«The Essential Redbone»*
+- **Reflex** — Non Stop — *«Non Stop»*
+- **Robbie Williams** — Angels — *«Life Thru A Lens»*
+- **Robbie Williams** — Road to Mandalay — *«Sing When You're Winning»*
+- **Robbie Williams & Kylie Minogue** — Kids — *«Sing When You're Winning»*
+- **Roxette** — How Do You Do! — *«The Pop Hits»*
+- **Tears for Fears** — Everybody Wants to Rule the World — *«Songs From The Big Chair»*
+- **The Bangles** — Eternal Flame — *«The Essential Bangles»*
+- **The Cat Empire** — The Lost Song — *«The Cat Empire»*
+- **The Cramps** — Goo Goo Muck — *«Off The Bone»*
+- **Three Days Grace** — I Hate Everything About You — *«Three Days Grace»*
+- **Tomas N'evergreen** — Since You've Been Gone — *«Since You've Been Gone»*
+- **Whitney Houston** — I Will Always Love You (OST Телохранитель) — *«I Wish You Love: More From The Bodyguard»*
+- **Валерий Меладзе** — Спрячем слёзы от посторонних — *«Нега»*
+- **Валерий Меладзе** — Я не могу без тебя — *«Нега»*
+- **Валерий Меладзе и ВИА Гра** — Океан и три реки — *«Нега»*
+- **ВИА Гра** — Не оставляй меня, любимый! — *«Стоп! Снято!»*
+- **ВИА Гра** — Убей мою подругу — *«Стоп! Снято!»*
+- **Владимир Кузьмин** — 5 минут от дома твоего — *«Антология 19: Небесное притяжение»*
+- **Владимир Кузьмин** — Симона — *«Антология 19: Пока не пришёл понедельник»*
+- **Глюк'oZa** — Аста ла виста — *«Глюк'oZa Nostra»*
+- **Глюк'oZa** — Невеста — *«Глюк'oZa Nostra»*
+- **Другие правила** — Лети, беги — *«Лети! -»*
+- **Другие правила** — Опера — *«Она тебе нужна»*
+- **Корни** — Плакала берёза — *«На века»*
+- **Корни** — Я теряю корни — *«На века»*
+- **Краски** — Оранжевое солнце — *«Оранжевое Солнце (Оранжевый Альбом)»*
+- **Кристиан Лейних** — Зажигай солнце — *«Фабрика звёзд 2»*
+- **Кристина Орбакайте** — Перелётная птица — *«Перелетная птица»*
+- **Михаил Гребенщиков** — Танцы-обниманцы — *«Попал»*
+- **Ноль** — Иду, курю — *«Песня о безответной любви к родине»*
+- **Сергей и Татьяна Никитины** — Александра (OST Москва слезам не верит) — *«Дорогая моя столица»*
+- **Юлия Савичева** — Высоко — *«Высоко»*
+
+### 2004 (53 уник. треков / 71 появлений)
+- **Green Day** — Wake Me Up When September Ends — *«American Idiot»* (4×)
+- **Usher** — Yeah! — *«Confessions»* (3×)
+- **Danzel** — Pump It Up! — *«Pump It Up»* (2×)
+- **Green Day** — American Idiot — *«American Idiot»* (2×)
+- **Green Day** — Holiday — *«American Idiot»* (2×)
+- **Günther** — Ding Dong Song — *«Pleasure Man»* (2×)
+- **James Blunt** — You're Beautiful — *«Back To Bedlam»* (2×)
+- **Juanes** — La Camisa Negra — *«25 Aniversario»* (2×)
+- **Slipknot** — Before I Forget — *«Vol. 3: The Subliminal Verses»* (2×)
+- **The Killers** — Mr. Brightside — *«Hot Fuss»* (2×)
+- **Дельфин** — Весна — *«Звезда»* (2×)
+- **Ирина Тонева и Павел Артемьев** — Понимаешь — *«Понимаешь»* (2×)
+- **Катя Лель** — Долетай — *«Джага-джага»* (2×)
+- **Краски** — Старший брат — *«Весна (Синий альбом)»* (2×)
+- **Синяя птица** — Клён — *«Нам снова 25...»* (2×)
+- **Anastacia** — Left Outside Alone — *«Anastacia»*
+- **Avril Lavigne** — My Happy Ending — *«Voices»*
+- **Blue** — Curtain Falls — *«Best of Blue»*
+- **Britney Spears** — My Prerogative — *«The Essential Britney Spears»*
+- **Counting Crows** — Accidentally in Love (OST Shrek 2) — *«Accidentally In Love»*
+- **Daddy Yankee** — Gasolina — *«Barrio Fino»*
+- **David Guetta** — The World Is Mine — *«Guetta Blaster»*
+- **Despina Vandi** — Come Along Now — *«Come Along Now»*
+- **Despina Vandi** — Opa Opa — *«Come Along Now»*
+- **Eric Prydz** — Call on Me — *«Call On Me (Remixes)»*
+- **Franz Ferdinand** — Take Me Out — *«Franz Ferdinand»*
+- **Global Deejays** — The Sound of San Francisco — *«The Sound of San Francisco»*
+- **Gwen Stefani** — Hollaback Girl — *«Hollaback Girl»*
+- **In-Grid** — Mama Mia — *«Voilà!»*
+- **Jay-Z & Linkin Park** — Numb/Encore — *«Collision Course»*
+- **Krec** — Нежность — *«По реке»*
+- **Mustafa Sandal** — All My Life — *«İste»*
+- **Natasha Bedingfield** — Unwritten (реклама Pantene Pro-V) — *«Unwritten»*
+- **Samantha Fox** — Touch Me (I Want Your Body) — *«Touch Me»*
+- **Slipknot** — Duality — *«Vol. 3: The Subliminal Verses»*
+- **Sérgio Mendes feat. Black Eyed Peas** — Mas Que Nada — *«Sergio Mendes: The Swinger from Rio»*
+- **The Black Eyed Peas** — Let's Get It Started — *«Elephunk»*
+- **The Dave Brubeck Quartet** — Take Five — *«Jazz Moods: Cool»*
+- **Usher feat. Lil Jon & Ludacris** — Yeah! — *«Confessions»*
+- **Без Билета** — Нарисована — *«Поправка 22»*
+- **Би-2 и BrainStorm** — Скользкие улицы — *«Иномарки»*
+- **Елена Ваенга** — Невеста — *«Флейта»*
+- **Катя Лель** — Мой мармеладный — *«Джага-джага»*
+- **Катя Лель** — Муси-пуси — *«Джага-джага»*
+- **Комбинация** — Бухгалтер — *«Московская прописка»*
+- **Ляпис Трубецкой** — Почтальоны — *«Золотые яйцы»*
+- **Наталья Подольская** — Поздно — *«Поздно»*
+- **Пропаганда** — Яй-я (Яблоки ела) — *«SuperDетка»*
+- **Руслана** — Wild Dances — *«Wild Dances»*
+- **Синяя птица** — Ты мне не снишься — *«Нам снова 25...»*
+- **Чай вдвоём** — День рождения — *«10 тысяч слов о любви»*
+- **Чай вдвоём** — Желанная — *«10 тысяч слов о любви»*
+- **Юлия Савичева** — Believe Me — *«Высоко»*
+
+### 2005 (79 уник. треков / 101 появлений)
+- **Alexandra Stan** — Mr. Saxobeat — *«Saxobeats»* (3×)
+- **Modern Talking** — Brother Louie — *«Dieter - the hits»* (3×)
+- **Ramones** — Blitzkrieg Bop — *«It's Alive»* (3×)
+- **50 Cent** — Candy Shop — *«The Massacre»* (2×)
+- **Akcent** — Kylie — *«Primul Capitol»* (2×)
+- **Daft Punk** — Robot Rock — *«Human After All»* (2×)
+- **Gnarls Barkley** — Crazy — *«St. Elsewhere»* (2×)
+- **Gorillaz** — Feel Good Inc. — *«iTunes Session»* (2×)
+- **Jennifer Lopez** — Get Right — *«Dance Again...The Hits»* (2×)
+- **Korn** — Coming Undone — *«See You On The Other Side»* (2×)
+- **Rihanna** — Unfaithful — *«A Girl Like Me»* (2×)
+- **Shakira** — Hips Don't Lie — *«Oral Fixation, Vol. 2»* (2×)
+- **Snap!** — The Power — *«Cult of SNAP! (1990-2003)»* (2×)
+- **System of a Down** — Lonely Day — *«Hypnotize»* (2×)
+- **The Chemical Brothers** — Galvanize — *«Push The Button»* (2×)
+- **Thirty Seconds to Mars** — The Kill — *«A Beautiful Lie»* (2×)
+- **Tokio Hotel** — Schrei — *«Schrei»* (2×)
+- **Валерия и Стас Пьеха** — Ты грустишь — *«Одна звезда»* (2×)
+- **Зоопарк** — Лето — *«LV (1982)»* (2×)
+- **a-ha** — Celice — *«Analogue»*
+- **Backstreet Boys** — Incomplete — *«Never Gone»*
+- **Benassi Bros.** — Every Single Day — *«Phobia»*
+- **Cascada** — Everytime We Touch — *«3D»*
+- **Chamillionaire** — Ridin' — *«The Sound of Revenge»*
+- **Daniel Powter** — Bad Day — *«Daniel Powter»*
+- **Depeche Mode** — Precious — *«Playing The Angel»*
+- **Disturbed** — Decadence — *«Ten Thousand Fists»*
+- **Disturbed** — Stricken — *«Disturbed»*
+- **Fall Out Boy** — Dance, Dance — *«From Under The Cork Tree»*
+- **Fall Out Boy** — Sugar, We're Goin Down — *«From Under The Cork Tree»*
+- **Fort Minor** — Believe Me — *«The Rising Tied»*
+- **Fort Minor** — Remember the Name — *«The Rising Tied»*
+- **J:Морс** — Апрель — *«Апрель»*
+- **Lustra** — Scotty Doesn't Know (OST Евротур) — *«Left for Dead»*
+- **Madonna** — Hung Up — *«Celebration»*
+- **Madonna** — Sorry — *«Celebration»*
+- **MGMT** — Kids — *«Oracular Spectacular»*
+- **Moby** — Lift Me Up — *«Hotel»*
+- **Panic! at the Disco** — I Write Sins Not Tragedies — *«A Fever You Can't Sweat Out»*
+- **Panjabi MC** — Jogi — *«The Album»*
+- **Quincy Jones** — Soul Bossa Nova (OST Austin Powers) — *«Talkin' Verve: Quincy Jones»*
+- **Rammstein** — Amerika — *«Reise, Reise»*
+- **Rammstein** — Ohne dich — *«Reise, Reise»*
+- **Reflex** — Танцы — *«Пульс»*
+- **Rihanna** — Pon de Replay — *«Music Of The Sun»*
+- **Rihanna** — SOS — *«A Girl Like Me»*
+- **Rob Thomas** — Lonely No More — *«Something to Be»*
+- **Shakira feat. Alejandro Sanz** — La Tortura — *«Fijación Oral Volumen 1»*
+- **Slipknot** — People = Shit — *«Iowa»*
+- **Sonny & Cher** — I Got You Babe (OST Groundhog Day) — *«Look At Us»*
+- **Sonny & Cher** — I Got You Babe (OST День сурка) — *«Look At Us»*
+- **System of a Down** — B.Y.O.B. — *«Mezmerize»*
+- **The Beloved** — Sweet Harmony — *«Conscience»*
+- **The Black Eyed Peas** — My Humps — *«Monkey Business»*
+- **The Rasmus** — No Fear — *«Hide from the Sun»*
+- **Thirty Seconds to Mars** — From Yesterday — *«A Beautiful Lie»*
+- **Timo Maas feat. Brian Molko** — First Day — *«Pictures»*
+- **Валерий Меладзе** — Иностранец — *«Океан»*
+- **Валерий Меладзе** — Сэра — *«Океан»*
+- **ВИА Гра** — Бриллианты — *«Бриллианты»*
+- **ВИА Гра и Валерий Меладзе** — Притяженья больше нет — *«Бриллианты»*
+- **Вячеслав Бутусов** — Девушка по городу — *«Избранное»*
+- **Вячеслав Бутусов** — Песня идущего домой — *«Избранное»*
+- **Вячеслав Бутусов и Ю-Питер** — Девушка по городу — *«Избранное»*
+- **Глюк'oZa** — Снег идёт — *«Москва»*
+- **Земфира** — Прогулка — *«Вендетта»*
+- **Массква** — 7 этаж — *«Массква»*
+- **Михаил Муромов** — Яблоки на снегу — *«Звёзды советской эстрады»*
+- **Пикник** — У шамана три руки — *«Королевство кривых»*
+- **Руки Вверх!** — Наташа — *«Fuc*in' Rock'n'Roll»*
+- **Сектор Газа** — Частушки — *«Запретная зона»*
+- **Сергей Зверев** — Алла — *«Алла»*
+- **Стас Пьеха** — Одна звезда — *«Одна звезда»*
+- **Стас Пьеха & Валерия** — Ты грустишь — *«Одна звезда»*
+- **Тутси** — Самый, самый — *«Самый, самый»*
+- **Чай вдвоём** — Ласковая моя — *«Утреннее чаепитие»*
+- **Юлианна Караулова** — Я попала в сети — *«Я попала в сети»*
+- **Юлия Савичева** — Корабли — *«Высоко»*
+- **Юлия Савичева** — Прости за любовь — *«Высоко»*
+
+### 2006 (69 уник. треков / 98 появлений)
+- **Christina Aguilera** — Hurt — *«Back to Basics»* (3×)
+- **Justin Timberlake** — SexyBack — *«FutureSex/LoveSounds»* (3×)
+- **Muse** — Supermassive Black Hole — *«Black Holes and Revelations»* (3×)
+- **Nelly Furtado** — Say It Right — *«Loose»* (3×)
+- **Red Hot Chili Peppers** — Dani California — *«Stadium Arcadium»* (3×)
+- **Red Hot Chili Peppers** — Snow (Hey Oh) — *«Stadium Arcadium»* (3×)
+- **The Rolling Stones** — Paint It Black — *«Hot Rocks 1964-1971»* (3×)
+- **Akon feat. Eminem** — Smack That — *«Konvicted»* (2×)
+- **Billy Talent** — Fallen Leaves — *«Billy Talent II»* (2×)
+- **Bob Sinclar** — World, Hold On — *«Western Dream»* (2×)
+- **Fergie** — London Bridge — *«The Dutchess»* (2×)
+- **Justin Timberlake** — What Goes Around... Comes Around — *«FutureSex/LoveSounds»* (2×)
+- **Lordi** — Hard Rock Hallelujah — *«The Arockalypse»* (2×)
+- **Mika** — Relax, Take It Easy — *«Life In Cartoon Motion»* (2×)
+- **My Chemical Romance** — Welcome to the Black Parade — *«May Death Never Stop You»* (2×)
+- **P!nk** — Stupid Girls — *«I'm Not Dead»* (2×)
+- **Snow Patrol** — Chasing Cars — *«Eyes Open»* (2×)
+- **Status Quo** — In the Army Now — *«In The Army Now»* (2×)
+- **The Rolling Stones** — (I Can't Get No) Satisfaction — *«Big Hits (High Tide And Green Grass)»* (2×)
+- **Лигалайз** — Будущие мамы — *«XL»* (2×)
+- **Челси** — Чужая невеста — *«Челси»* (2×)
+- **Чи-Ли** — Новый год в постели — *«Преступление»* (2×)
+- **Amy Winehouse** — Rehab — *«Back To Black»*
+- **Beyoncé** — Irreplaceable — *«B'DAY»*
+- **Ciara** — Like a Boy — *«The Evolution»*
+- **Eminem, 50 Cent, Cashis & Lloyd Banks** — You Don't Know — *«Eminem Presents the Re-Up»*
+- **Evanescence** — Call Me When You're Sober — *«The Open Door»*
+- **Fatal Bazooka** — Fous ta cagoule — *«T'as vu»*
+- **Hans Zimmer** — He's a Pirate — *«Pirates of the Caribbean: Dead Man's Chest (Soundtrack from the Motion Picture)»*
+- **Holly Dolly** — Dolly Song (Ieva's Polka) — *«Silly Songs»*
+- **J:Морс** — Не умирай — *«20 лет. Полёт норм!»*
+- **Jerry Martin** — OST The Sims — *«The Sims: Vacation (Original Soundtrack)»*
+- **John Mayer** — I'm Gonna Find Another You — *«Continuum»*
+- **John Mayer** — Slow Dancing in a Burning Room — *«Continuum»*
+- **K-Maro** — Let's Go — *«Demain c'est loin, le Best-Of»*
+- **Muse** — Starlight — *«Black Holes and Revelations»*
+- **My Chemical Romance** — I Don't Love You — *«The Black Parade»*
+- **Nelly Furtado & Timbaland** — Promiscuous — *«Loose»*
+- **Nelly Furtado & Timbaland** — Say It Right — *«Loose»*
+- **P!nk** — U + Ur Hand — *«I'm Not Dead»*
+- **Roy Orbison** — Oh, Pretty Woman — *«The Essential Roy Orbison»*
+- **Roy Orbison** — Oh, Pretty Woman (OST Красотка) — *«The Essential Roy Orbison»*
+- **Roy Orbison** — You Got It — *«The Essential Roy Orbison»*
+- **Stone Sour** — Through Glass — *«Come What(ever) May»*
+- **Sunrise Avenue** — Fairytale Gone Bad — *«Fairytale Gone Bad»*
+- **Supermode** — Tell Me Why — *«Tell Me Why»*
+- **Tarkan** — Şımarık — *«Ölürüm Sana»*
+- **Teriyaki Boyz** — Tokyo Drift — *«Tokyo Drift (Fast & Furious)»*
+- **Teriyaki Boyz** — Tokyo Drift (OST Форсаж: Токийский дрифт) — *«Tokyo Drift (Fast & Furious)»*
+- **The Kooks** — Naive — *«Inside In / Inside Out»*
+- **The Pussycat Dolls** — Beep — *«PCD Forever»*
+- **The Pussycat Dolls** — Buttons — *«Buttons»*
+- **Three Days Grace** — Never Too Late — *«One-X»*
+- **U2** — I Still Haven't Found What I'm Looking For — *«U218 Singles»*
+- **White Lion** — Cry for Freedom — *«Definitive Rock: White Lion»*
+- **Би-2** — Он плохо кончил — *«Молоко»*
+- **Бьянка** — Были танцы — *«Русский Народный R'n'B»*
+- **Воровайки** — Не воровка, не шалава — *«Седьмой альбом»*
+- **Город 312** — Останусь — *«Вне зоны доступа»*
+- **Город 312** — Останусь (OST Дневной дозор) — *«Вне зоны доступа»*
+- **Дима Билан** — Never Let You Go — *«Время-река»*
+- **Дима Билан** — Невозможное возможно — *«Время-река»*
+- **Дыши** — Взгляни на небо — *«Взгляни на небо»*
+- **Лигалайз** — Сволочи (OST Сволочи) — *«XL»*
+- **Непара** — Плачь и смотри — *«Всё сначала»*
+- **Стас Михайлов** — Всё для тебя — *«Берега мечты»*
+- **Чай вдвоём** — Новогодний поцелуй — *«Прости...»*
+- **Челси** — Самая любимая — *«Челси»*
+- **Чи-Ли** — Лето — *«Преступление»*
+
+### 2007 (69 уник. треков / 95 появлений)
+- **Animal ДжаZ** — Три полоски — *«1:0 в пользу осени»* (4×)
+- **The Cranberries** — Zombie — *«No Need To Argue»* (4×)
+- **Avril Lavigne** — Girlfriend — *«12" Masters - The Essential Mixes»* (3×)
+- **OneRepublic** — Apologize — *«Dreaming Out Loud»* (3×)
+- **Stigmata** — Сентябрь — *«Стигмата»* (3×)
+- **Ляпис Трубецкой** — Огоньки — *«Капитал»* (3×)
+- **Basshunter** — Now You're Gone — *«Now You're Gone»* (2×)
+- **Kaiser Chiefs** — Ruby — *«Yours Truly, Angry Mob»* (2×)
+- **MGMT** — Time to Pretend — *«Oracular Spectacular»* (2×)
+- **Rihanna** — Umbrella — *«Good Girl Gone Bad»* (2×)
+- **Rihanna feat. Jay-Z** — Umbrella — *«Good Girl Gone Bad»* (2×)
+- **Soundgarden** — Black Hole Sun — *«Superunknown»* (2×)
+- **The Jackson 5** — I Want You Back — *«Diana Ross Presents The Jackson 5»* (2×)
+- **U2** — One — *«The Joshua Tree»* (2×)
+- **Бьянка** — Про лето — *«Наше поколение»* (2×)
+- **Ляпис Трубецкой** — Капитал — *«Agitpop Live»* (2×)
+- **Николай Караченцов** — Кленовый лист — *«Антология 2. «Что тебе подарить?»»* (2×)
+- **Песняры** — Беловежская пуща — *«ВИА "Песняры"»* (2×)
+- **Arctic Monkeys** — Fluorescent Adolescent — *«Favourite Worst Nightmare»*
+- **Barenaked Ladies** — Big Bang Theory Theme (OST Теория большого взрыва) — *«Hits from Yesterday & the Day Before»*
+- **Beyoncé & Shakira** — Beautiful Liar — *«B'DAY»*
+- **Britney Spears** — Gimme More — *«Blackout»*
+- **Danny Elfman** — The Simpsons Theme (OST Симпсоны) — *«Danny Elfman: Cello Concerto & Film Music»*
+- **Danny Saucedo** — If Only You — *«Heart Beats»*
+- **Danzel** — You Spin Me Round (Like a Record) — *«Unlocked»*
+- **David Guetta** — Love Is Gone — *«One More Love»*
+- **Enrique Iglesias** — Ring My Bells — *«Insomniac»*
+- **Enrique Iglesias** — Tired of Being Sorry — *«Insomniac»*
+- **Eric Prydz** — Proper Education — *«Proper Education»*
+- **Fall Out Boy** — Thnks fr th Mmrs — *«Infinity On High»*
+- **Fly Project** — Musica — *«Musica»*
+- **Foo Fighters** — The Pretender — *«Echoes, Silence, Patience & Grace»*
+- **Kanye West** — Stronger — *«Graduation»*
+- **Leona Lewis** — Bleeding Love — *«Spirit»*
+- **Linkin Park** — Leave Out All the Rest — *«Minutes to Midnight»*
+- **M.I.A.** — Paper Planes — *«Kala»*
+- **Morandi** — Angels — *«N3xt»*
+- **Morandi** — Angels (Love Is the Answer) — *«N3xt»*
+- **Paul McCartney & Wings** — Live and Let Die — *«Pure McCartney»*
+- **Quest Pistols** — Я устал — *«Для тебя»*
+- **Reamonn** — Tonight — *«Eleven»*
+- **Rihanna** — Cry — *«Good Girl Gone Bad»*
+- **Rihanna** — Don't Stop the Music — *«Good Girl Gone Bad: Reloaded»*
+- **Sarah Connor** — Just One Last Dance — *«Just One Last Dance»*
+- **September** — Cry for You — *«Dancing Shoes»*
+- **Soulja Boy** — Crank That (Soulja Boy) — *«souljaboytellem.com»*
+- **Timbaland feat. Keri Hilson & D.O.E.** — The Way I Are — *«Shock Value»*
+- **Tokio Hotel** — Monsoon — *«Scream»*
+- **Tom Jones** — She's a Lady — *«Tom Jones Sings She's A Lady»*
+- **U2** — With or Without You — *«The Joshua Tree»*
+- **Vanessa Carlton** — A Thousand Miles — *«A Thousand Miles»*
+- **Валентина Легкоступова** — Ягода-малина — *«Девчонки, которые ждут»*
+- **ВИА Гра** — Обмани, но останься — *«Поцелуи»*
+- **ВИА Гра** — Поцелуи — *«Поцелуи»*
+- **Високосный год** — Тихий огонёк — *«...Который возвращается»*
+- **Високосный год** — Тихий огонёк (OST Дальнобойщики) — *«...Который возвращается»*
+- **Город 312** — Обернись — *«Новая музыка»*
+- **Лариса Мондрус** — Проснись и пой — *«Проснись и пой (Антология советской песни 1972)»*
+- **Леонид Агутин** — Не уходи далеко — *«Любовь. Дорога. Грусть и радость»*
+- **Леонид Агутин и Владимир Пресняков** — Аэропорты — *«Любовь. Дорога. Грусть и радость»*
+- **Настя Задорожная** — Буду — *«До 17 и старше...»*
+- **Настя Задорожная** — Буду (OST Клуб) — *«До 17 и старше...»*
+- **Нора Бумбиере и Виктор Лапченок** — Листья жёлтые — *«Союз нерушимый. Песни и танцы народов СССР»*
+- **Песняры** — Вологда — *«ВИА "Песняры"»*
+- **Песняры** — Косил Ясь конюшину — *«ВИА "Песняры"»*
+- **Руки Вверх!** — Студент — *«Дышите равномерно (Полная версия)»*
+- **Сергей Зверев** — Ради тебя — *«Ради тебя»*
+- **Смысловые галлюцинации** — Вечно молодой — *«3000»*
+- **Смысловые галлюцинации** — Зачем топтать мою любовь — *«Лёд 9»*
+
+### 2008 (61 уник. треков / 88 появлений)
+- **Kings of Leon** — Sex on Fire — *«Only By the Night»* (4×)
+- **Wham!** — Last Christmas — *«The Final»* (4×)
+- **На-На** — Фаина — *«Не Издано 2014»* (4×)
+- **Katy Perry** — I Kissed a Girl — *«One Of The Boys»* (3×)
+- **Банд'Эрос** — Манхэттен — *«Коламбия Пикчерз не представляет (Новое издание)»* (3×)
+- **Валерий Меладзе** — Салют, Вера — *«Вопреки»* (3×)
+- **Николай Носков** — Снег — *«Паранойя»* (3×)
+- **Arash feat. Helena** — Broken Angel — *«Quantum Beats»* (2×)
+- **Beyoncé** — Single Ladies (Put a Ring on It) — *«I AM...SASHA FIERCE»* (2×)
+- **Duffy** — Mercy — *«Rockferry»* (2×)
+- **Inna** — Hot — *«Hot»* (2×)
+- **Jay Sean** — Ride It — *«My Own Way»* (2×)
+- **Lady Gaga** — Just Dance — *«The Fame»* (2×)
+- **Scorpions** — White Dove — *«Live Bites»* (2×)
+- **The Rolling Stones** — Angie — *«Made In The Shade»* (2×)
+- **Верасы** — Завируха — *«ВИА "Верасы"»* (2×)
+- **Чи-Ли** — Сердце — *«Сделано в Чили»* (2×)
+- **Armin van Buuren** — In and Out of Love — *«Imagine»*
+- **Armin van Buuren feat. Sharon den Adel** — In and Out of Love — *«Imagine»*
+- **Britney Spears** — If U Seek Amy — *«Circus»*
+- **Coldplay** — Viva la Vida — *«Viva La Vida or Death and All His Friends»*
+- **Empire of the Sun** — Walking on a Dream — *«Walking On A Dream (Reimagined)»*
+- **Enrique Iglesias & Ciara** — Takin' Back My Love — *«Greatest Hits (2008)»*
+- **Estelle & Kanye West** — American Boy — *«American Boy (Remixes 2024)»*
+- **Florence + the Machine** — Dog Days Are Over — *«Lungs»*
+- **Jakarta** — One Desire — *«Dance Music Annual 2011»*
+- **Kanye West** — Love Lockdown — *«808s & Heartbreak»*
+- **Kid Cudi** — Day 'n' Nite — *«Man On the Moon: The End of Day»*
+- **Lady Gaga** — LoveGame — *«The Fame»*
+- **Lady Gaga** — Poker Face — *«The Remix»*
+- **Lykke Li** — I Follow Rivers — *«Wounded Rhymes»*
+- **Madonna** — Give It 2 Me — *«Hard Candy»*
+- **Madonna feat. Justin Timberlake & Timbaland** — 4 Minutes — *«Celebration»*
+- **Meshuggah** — Bleed — *«ObZen»*
+- **Morandi** — Save Me — *«N3xt»*
+- **Ne-Yo** — Closer — *«Year Of The Gentleman»*
+- **P!nk** — So What — *«Funhouse»*
+- **Rihanna** — Disturbia — *«Good Girl Gone Bad: Reloaded»*
+- **Rihanna** — Rehab — *«Good Girl Gone Bad: Reloaded»*
+- **Rihanna** — Shut Up and Drive — *«Good Girl Gone Bad: Reloaded»*
+- **Simply Red** — Stars — *«Stars»*
+- **Smokie** — Living Next Door to Alice — *«Collections»*
+- **The Cardigans** — Lovefool — *«First Band On The Moon»*
+- **The Rolling Stones** — Anybody Seen My Baby? — *«Bridges To Babylon»*
+- **Vacuum** — I Breathe — *«I Breathe»*
+- **Whitesnake** — Is This Love — *«Whitesnake»*
+- **Агата Кристи** — Как на войне — *«Избранное»*
+- **Алла Пугачёва & Кристина Орбакайте** — Опять метель — *«Слышишь - это я...»*
+- **Алла Пугачёва и Кристина Орбакайте** — Опять метель — *«Слышишь - это я...»*
+- **Антитіла** — Бери своє — *«Будувуду»*
+- **Банд'Эрос** — Коламбия Пикчерз не представляет — *«Коламбия Пикчерз не представляет (Новое издание)»*
+- **Валерий Меладзе** — Без суеты — *«Вопреки»*
+- **Владимир Маркин** — Я готов целовать песок — *«Мои лучшие сбережения, Выпуск 1»*
+- **Дима Билан** — Зима — *«Против правил»*
+- **Дмитрий Колдун** — Царевна — *«Царевна»*
+- **Земляне** — Трава у дома — *«ВИА "Земляне"»*
+- **Леонид Агутин и Анжелика Варум** — Я буду всегда с тобой — *«Дежа вю»*
+- **Павел Смеян и Татьяна Воронина** — Ветер перемен — *«Актер и песня»*
+- **Потап и Настя** — Не пара — *«Не пара»*
+- **Тамара Миансарова** — Чёрный кот — *«Песни для детей и их родителей»*
+- **Цветы** — Звёздочка моя ясная — *«Назад в СССР»*
+
+### 2009 (51 уник. треков / 62 появлений)
+- **Lady Gaga** — Bad Romance — *«The Fame Monster»* (3×)
+- **The Verve** — Bitter Sweet Symphony — *«Urban Hymns»* (3×)
+- **Валерий Леонтьев** — Дельтаплан — *«Годы странствий»* (3×)
+- **Alexander Rybak** — Fairytale — *«Fairytales»* (2×)
+- **Lady Gaga** — Alejandro — *«The Fame Monster»* (2×)
+- **Technotronic** — Pump Up the Jam — *«Pump Up The Jam»* (2×)
+- **The Jackson 5** — ABC — *«The Stripped Mixes»* (2×)
+- **Потап и Настя** — Новый год — *«Не люби мне мозги»* (2×)
+- **A. R. Rahman** — Jai Ho (OST Миллионер из трущоб) — *«Jai Ho! (You Are My Destiny) [feat. Nicole Scherzinger]»*
+- **David Guetta** — Memories — *«One Love»*
+- **Echosmith** — Cool Kids — *«Talking Dreams»*
+- **Edward Maya & Vika Jigulina** — Stereo Love — *«The Stereo Love Show»*
+- **Freemasons feat. Sophie Ellis-Bextor** — Heartbreak (Make Me a Dancer) — *«Make a Scene»*
+- **Garou, Daniel Lavoie & Patrick Fiori** — Belle (OST Notre-Dame de Paris) — *«Bijoux de famille : Duos Ferland»*
+- **Inna** — Déjà Vu — *«Hot»*
+- **Inna** — Love — *«Hot»*
+- **Joe Harnell** — Santa Barbara Theme (OST Санта-Барбара) — *«Santa Barbara - A Musical Portrait»*
+- **Kesha** — TiK ToK — *«Animal»*
+- **Lady Gaga** — Paparazzi — *«The Remix»*
+- **Lady Gaga feat. Beyoncé** — Telephone — *«The Fame Monster»*
+- **LP** — Lost on You — *«Lost On You»*
+- **Michael Bublé** — All of Me — *«Crazy Love»*
+- **Michael Giacchino** — Married Life (OST Вверх) — *«Exotic Themes for the Silver Screen, Vol. 1»*
+- **Miley Cyrus** — Party in the U.S.A. — *«Party In The U.S.A.»*
+- **Morandi** — Colors — *«Colors»*
+- **Muse** — Uprising — *«The Resistance»*
+- **Noize MC** — Моё море — *«Розыгрыш (Из к/ф «Розыгрыш»)»*
+- **Pitbull** — Hotel Room Service — *«Pitbull Starring In Rebelution»*
+- **Pitbull** — I Know You Want Me (Calle Ocho) — *«Pitbull Starring In Rebelution»*
+- **Pupo** — Gelato al cioccolato — *«Pupo»*
+- **Quest Pistols** — Белая стрекоза любви — *«Superklass»*
+- **Rihanna** — Rude Boy — *«Rated R»*
+- **Ryan Star** — Brand New Day (OST Обмани меня) — *«11:59»*
+- **SEREBRO** — Song #1 — *«Иумroz»*
+- **Shakira** — She Wolf — *«She Wolf»*
+- **Skillet** — Monster — *«Awake»*
+- **The Drifters** — White Christmas (OST Один дома) — *«Clyde McPhatter & The Drifters»*
+- **The Handsome Family** — Far from Any Road (OST True Detective) — *«Singing Bones»*
+- **The Jackson 5** — Who's Lovin' You — *«Diana Ross Presents The Jackson 5»*
+- **The Prodigy** — Warrior's Dance — *«Invaders Must Die»*
+- **The Verve** — Bitter Sweet Symphony (OST Жестокие игры) — *«Urban Hymns»*
+- **The xx** — Crystalised — *«xx»*
+- **БиС** — Катя — *«Двухполярный мир»*
+- **БиС** — Кораблики — *«Двухполярный мир»*
+- **БиС** — Твой или ничей — *«Двухполярный мир»*
+- **Валерий Леонтьев** — Маргарита — *«Годы странствий»*
+- **Елена Ваенга** — Курю — *«Клавиши»*
+- **Кола Бельды** — Увезу тебя я в тундру — *«Поёт Кола Бельды»*
+- **Надежда Кадышева и Антон Зацепин** — Широка река — *«Когда-нибудь…»*
+- **Т9** — Ода нашей любви (Вдох-выдох) — *«Вдох-выдох»*
+- **Фруктовый кефир** — Всего ничего (OST Физрук) — *«Клетчатый альбом»*
+
+### 2010 (50 уник. треков / 72 появлений)
+- **Bruno Mars** — Grenade — *«Doo-Wops & Hooligans»* (3×)
+- **Justin Bieber** — Baby — *«My World 2.0»* (3×)
+- **Rammstein** — Sonne — *«Mutter»* (3×)
+- **Shocking Blue** — Venus — *«At Home»* (3×)
+- **Suzanne Vega** — Tom's Diner — *«Close up, Vol. 2 - People & Places»* (3×)
+- **David Usher** — Black Black Heart — *«The Mile End Sessions»* (2×)
+- **Foster the People** — Pumped Up Kicks — *«Torches»* (2×)
+- **Hurts** — Wonderful Life — *«Happiness»* (2×)
+- **Maroon 5 feat. Christina Aguilera** — Moves Like Jagger — *«Hands All Over»* (2×)
+- **Rihanna** — S&M — *«Loud»* (2×)
+- **Steve Miller Band** — Abracadabra — *«Abracadabra»* (2×)
+- **Stromae** — Alors on danse — *«Alors On Danse»* (2×)
+- **The Mamas & The Papas** — California Dreamin' — *«If You Can Believe Your Eyes & Ears»* (2×)
+- **Вера Брежнева** — Любовь спасёт мир — *«Любовь спасёт мир»* (2×)
+- **Винтаж** — Ева — *«Sex»* (2×)
+- **Игорь Корнелюк** — Город, которого нет — *«Игорь Корнелюк. Песни из кино. Избранное»* (2×)
+- **Никита** — Улетели навсегда — *«Вверх!»* (2×)
+- **5sta Family** — Зачем? — *«Зачем»*
+- **Adele** — Rolling in the Deep — *«21»*
+- **DJ Дождик** — Почему же — *«Почему же (The Best)»*
+- **Dr. Dre feat. Eminem & Skylar Grey** — I Need a Doctor — *«I Need a Doctor (feat. Eminem & Skylar Grey)»*
+- **Duck Sauce** — Barbra Streisand — *«Barbra Streisand»*
+- **Eminem feat. Rihanna** — Love the Way You Lie — *«Curtain Call 2»*
+- **Eric Clapton** — Autumn Leaves — *«Clapton»*
+- **Kato** — Turn the Lights Off — *«Discolized»*
+- **Katy Perry** — California Gurls — *«Teenage Dream»*
+- **Katy Perry** — E.T. — *«Teenage Dream»*
+- **Katy Perry** — Last Friday Night (T.G.I.F.) — *«Teenage Dream»*
+- **Kavinsky** — Nightcall — *«Outrun»*
+- **Kavinsky** — Nightcall (OST Drive) — *«Outrun»*
+- **L'One** — Все танцуют локтями — *«Спутник»*
+- **Lena** — Satellite — *«My Cassette Player»*
+- **Maroon 5 & Christina Aguilera** — Moves Like Jagger — *«Hands All Over»*
+- **Ne-Yo** — Beautiful Monster — *«Libra Scale»*
+- **Paradisio** — Bailando — *«Tarpeia»*
+- **Plan B** — She Said — *«The Defamation of Strickland Banks»*
+- **Rammstein** — Mutter — *«Made In Germany 1995 - 2011»*
+- **Randy Newman** — We Belong Together (OST История игрушек 3) — *«Toy Story 3 (Original Motion Picture Soundtrack)»*
+- **Shakira** — Waka Waka (This Time for Africa) — *«Sale el Sol»*
+- **Tom Boxer feat. Antonia** — Morena — *«Morena (feat. Antonia) [Radio mix]»*
+- **Train** — Shake Up Christmas — *«Save Me, San Francisco»*
+- **Анна Шаркунова** — Сердце красавицы — *«СЕРДЦЕ КРАСАВИЦЫ»*
+- **Баста** — Урбан — *«Баста 3»*
+- **Валерий Меладзе** — Небеса — *«Небеса»*
+- **Винтаж** — Плохая девочка — *«Sex»*
+- **Винтаж & Елена Корикова** — Плохая девочка — *«Sex»*
+- **Григорий Лепс** — Рюмка водки на столе — *«На струнах дождя»*
+- **Земфира** — Не стреляйте — *«Z-SIDES»*
+- **Мария Ржевская** — Когда я стану кошкой — *«Когда я стану кошкой»*
+- **Самоцветы** — Всё, что в жизни есть у меня — *«Инна Маликова и Самоцветы New»*
+
+### 2011 (73 уник. треков / 93 появлений)
+- **Nirvana** — Lithium — *«Nevermind»* (3×)
+- **Rammstein** — Du hast — *«Made In Germany 1995 - 2011»* (3×)
+- **Кино** — Восьмиклассница — *«45»* (3×)
+- **Король и Шут** — Танец злобного гения — *«Театръ демона»* (3×)
+- **Beyoncé** — Run the World (Girls) — *«4»* (2×)
+- **Coldplay** — Paradise — *«Mylo Xyloto»* (2×)
+- **Lana Del Rey** — Born to Die — *«Born to Die: The Paradise Edition»* (2×)
+- **M83** — Midnight City — *«Hurry up, We're Dreaming»* (2×)
+- **Michel Teló** — Ai Se Eu Te Pego — *«Na Balada (Ao Vivo)»* (2×)
+- **Nickelback** — When We Stand Together — *«Here and Now»* (2×)
+- **Nirvana** — Come as You Are — *«Nevermind»* (2×)
+- **Nirvana** — Smells Like Teen Spirit — *«Nevermind»* (2×)
+- **Queen** — We Are the Champions — *«News Of The World»* (2×)
+- **Sex Pistols** — God Save the Queen — *«Never Mind The Bollocks, Here's The Sex Pistols»* (2×)
+- **Фабрика** — Про любовь — *«Девушки фабричные»* (2×)
+- **Ёлка** — Прованс — *«Точки расставлены»* (2×)
+- **Adele** — Someone Like You — *«21»*
+- **Amy Winehouse** — The Girl from Ipanema — *«Lioness: Hidden Treasures»*
+- **Bastille** — Things We Lost in the Fire — *«All This Bad Blood»*
+- **Britney Spears** — Till the World Ends — *«Femme Fatale»*
+- **Carly Rae Jepsen** — Call Me Maybe — *«Kiss»*
+- **David Guetta feat. Sia** — Titanium — *«Nothing But the Beat»*
+- **Ed Sheeran** — Lego House — *«+»*
+- **fun. feat. Janelle Monáe** — We Are Young — *«Some Nights»*
+- **Gotye & Kimbra** — Somebody That I Used to Know — *«Making Mirrors»*
+- **Gotye feat. Kimbra** — Somebody That I Used to Know — *«Making Mirrors»*
+- **Imany** — You Will Never Know — *«The Shape of a Broken Heart»*
+- **Jay-Z & Kanye West** — Niggas in Paris — *«Watch the Throne»*
+- **Jessie J** — Domino — *«Who You Are»*
+- **Jessie J** — Price Tag — *«Who You Are»*
+- **Kelly Clarkson** — Stronger (What Doesn't Kill You) — *«Stronger»*
+- **Lana Del Rey** — Video Games — *«Born To Die»*
+- **LMFAO** — Party Rock Anthem — *«Sorry for Party Rocking»*
+- **LMFAO** — Sexy and I Know It — *«Sorry for Party Rocking»*
+- **Macklemore & Ryan Lewis** — Can't Hold Us — *«The Heist»*
+- **Nick Cave and the Bad Seeds** — Red Right Hand (OST Peaky Blinders) — *«Let Love In»*
+- **Nirvana** — In Bloom — *«Nevermind»*
+- **Nirvana** — Polly — *«Nevermind»*
+- **Paul McCartney** — Temporary Secretary — *«McCartney II»*
+- **Paul McCartney** — Wonderful Christmastime — *«McCartney II»*
+- **Pompeya** — 90 — *«Tropical»*
+- **Queen** — A Kind of Magic — *«A Kind Of Magic»*
+- **Queen** — Another One Bites the Dust — *«The Game»*
+- **Queen** — I Want It All — *«The Miracle»*
+- **Queen** — Killer Queen — *«Sheer Heart Attack»*
+- **Queen** — Princes of the Universe (OST Горец) — *«A Kind Of Magic»*
+- **Queen** — Radio Ga Ga — *«The Works»*
+- **Queen** — Thank God It's Christmas — *«The Works»*
+- **Queen** — The Show Must Go On — *«Innuendo»*
+- **Queen** — We Will Rock You — *«News Of The World»*
+- **Queen & David Bowie** — Under Pressure — *«Hot Space»*
+- **Ramin Djawadi** — Main Title (OST Игра престолов) — *«Game Of Thrones (Music From The HBO Series)»*
+- **Rammstein** — Engel — *«Made In Germany 1995 - 2011»*
+- **Rammstein** — Pussy — *«Made In Germany 1995 - 2011»*
+- **Selena Gomez** — Love You Like a Love Song — *«When The Sun Goes Down»*
+- **Selena Gomez & The Scene** — Love You Like a Love Song — *«When The Sun Goes Down»*
+- **Skrillex** — Bangarang — *«Bangarang EP»*
+- **The High Strung** — The Luck You Got (OST Shameless) — *«Moxie Bravo»*
+- **Антоха МС и Иван Дорн** — Новогодняя — *«От всей души»*
+- **Вася Обломов** — Еду в Магадан — *«Повести и рассказы»*
+- **Весёлые ребята** — Розовые розы — *«Шерше Ля.»*
+- **Винтаж** — Роман — *«Анечка»*
+- **Глюк'oZa** — Танцуй, Россия! — *«Транс-ФОРМА»*
+- **Градусы** — Голая — *«Голая»*
+- **Григорий Лепс** — Вьюга — *«Берега чистого братства»*
+- **Дима Билан** — Я просто люблю тебя — *«Мечтатель»*
+- **Кино** — Алюминиевые огурцы — *«45»*
+- **Король и Шут** — Марионетки — *«Продавец кошмаров»*
+- **Лев Лещенко** — До свиданья, Москва — *«Дуэты разных лет»*
+- **Фабрика** — Лёлик — *«Девушки фабричные»*
+- **Фабрика** — Море зовёт — *«Девушки фабричные»*
+- **Ёлка** — На большом воздушном шаре — *«Точки расставлены»*
+- **Ёлка** — Около тебя — *«Точки расставлены»*
+
+### 2012 (54 уник. треков / 72 появлений)
+- **Imagine Dragons** — Radioactive — *«Night Visions»* (3×)
+- **Loreen** — Euphoria — *«Heal»* (3×)
+- **PSY** — Gangnam Style — *«Gangnam Style (강남스타일)»* (3×)
+- **Bruno Mars** — Locked Out of Heaven — *«Unorthodox Jukebox»* (2×)
+- **Flo Rida** — Whistle — *«Wild Ones»* (2×)
+- **IOWA** — Мама — *«Export»* (2×)
+- **IOWA** — Улыбайся — *«Export»* (2×)
+- **Linkin Park** — Burn It Down — *«LIVING THINGS»* (2×)
+- **Maroon 5** — One More Night — *«Overexposed»* (2×)
+- **Rihanna** — Diamonds — *«Unapologetic»* (2×)
+- **Taylor Swift** — I Knew You Were Trouble — *«Red»* (2×)
+- **The Neighbourhood** — Sweater Weather — *«I Love You.»* (2×)
+- **Édith Piaf** — Padam, padam... — *«Best of Edith Piaf : Hymne à la môme»* (2×)
+- **Валентин Стрыкало** — Наше лето — *«Смирись и расслабься»* (2×)
+- **Нервы** — Кофе мой друг — *«Всё Что Вокруг»* (2×)
+- **23:45 & 5sta Family** — Я буду — *«Зачем»*
+- **Adele** — Skyfall — *«Skyfall»*
+- **Adele** — Skyfall (OST 007: Координаты «Скайфолл») — *«Skyfall»*
+- **alt-J** — Breezeblocks — *«An Awesome Wave»*
+- **Baauer** — Harlem Shake — *«Harlem Shake»*
+- **Dan Balan** — До утра — *«Freedom, Pt. 1»*
+- **Dan Balan** — Лишь до утра — *«Freedom, Pt. 1»*
+- **Die Antwoord** — Baby's on Fire — *«Ten$ion»*
+- **DJ Piligrim** — Ты меня забудь — *«Ещё На Русском 2020, Vol.6»*
+- **Imagine Dragons** — Demons — *«Night Visions»*
+- **Imagine Dragons** — On Top of the World — *«Night Visions»*
+- **Justin Bieber** — Boyfriend — *«Believe»*
+- **Lana Del Rey** — Blue Jeans — *«Born To Die»*
+- **Lana Del Rey** — Summertime Sadness — *«Born To Die»*
+- **Linkin Park** — Lost — *«LIVING THINGS»*
+- **Macklemore & Ryan Lewis** — Thrift Shop — *«The Heist»*
+- **Noize MC** — Вселенная бесконечна? — *«Новый альбом»*
+- **Oceana** — Endless Summer — *«Endless Summer (Official Song EURO 2012)»*
+- **Passenger** — Let Her Go — *«All the Little Lights»*
+- **Ray Charles** — Hit the Road Jack — *«True Genius»*
+- **Robertino Loreti** — Jamaica — *«Mama, the greatest hits»*
+- **Ron Wasserman** — Go Go Power Rangers (OST Могучие рейнджеры) — *«Power Rangers Redux»*
+- **SEREBRO** — Мама Люба — *«Mama Lover»*
+- **Tom Odell** — Another Love — *«Long Way Down»*
+- **Wolfgang Amadeus Mozart** — Rondo Alla Turca — *«Türkischer Marsch , Rondo Alla Turca (feat. Roger Roman)»*
+- **Zaz** — Je veux — *«Zaz»*
+- **Анастасия Приходько** — Мамо — *«Заждалась»*
+- **Банд'Эрос** — Сумасшедшие ночи — *«Сумасшедшие ночи»*
+- **Би-2** — Её глаза — *«OST "О чем говорят мужчины"»*
+- **Би-2** — Молитва — *«Spirit»*
+- **Валентин Стрыкало** — Русский рок — *«Смирись и расслабься»*
+- **Джиган feat. Юлия Савичева** — Отпусти — *«Холодное сердце»*
+- **Дмитрий Колдун** — Корабли — *«Ночной пилот»*
+- **Елена Ваенга** — Желаю — *«Белая птица»*
+- **Иван Дорн** — Бигуди — *«CO'N'DORN»*
+- **Иван Дорн** — Ненавижу — *«CO'N'DORN»*
+- **Иван Дорн** — Северное сияние — *«CO'N'DORN»*
+- **Стас Михайлов** — Без тебя — *«Жизнь-река»*
+- **Эдуард Хиль** — Зима — *«Будет жить любовь на свете»*
+
+### 2013 (118 уник. треков / 147 появлений)
+- **Бумбокс** — Вахтёрам — *«Family бізнес»* (4×)
+- **Леонид Агутин** — Босоногий мальчик — *«Босоногий мальчик»* (4×)
+- **Алёна Свиридова** — Розовый фламинго — *«Город-река»* (3×)
+- **Arctic Monkeys** — Do I Wanna Know? — *«AM»* (2×)
+- **Eminem & Rihanna** — The Monster — *«Curtain Call 2»* (2×)
+- **Hozier** — Take Me to Church — *«Hozier»* (2×)
+- **John Newman** — Love Me Again — *«Love Me Again»* (2×)
+- **Katy Perry** — Dark Horse — *«PRISM»* (2×)
+- **Lana Del Rey** — Young and Beautiful — *«Young and Beautiful [Lana Del Rey vs. Cedric Gervais] (Cedric Gervais Remix Radio Edit)»* (2×)
+- **Lorde** — Royals — *«Pure Heroine»* (2×)
+- **Miley Cyrus** — Wrecking Ball — *«Bangerz»* (2×)
+- **Phil Collins** — In the Air Tonight — *«Face Value»* (2×)
+- **Scooter** — How Much Is the Fish? — *«20 Years Of Hardcore»* (2×)
+- **Александр Серов** — Я люблю тебя до слёз — *«The Very Best Of»* (2×)
+- **Валерий Меладзе** — Ночь накануне Рождества — *«Сэра»* (2×)
+- **Валерий Меладзе** — Самба белого мотылька — *«Самба Белого Мотылька»* (2×)
+- **ДДТ** — Метель — *«Мир номер ноль»* (2×)
+- **Звери** — Напитки покрепче — *«Лучшие»* (2×)
+- **Игорь Николаев** — Выпьем за любовь — *«Выпьем за любовь»* (2×)
+- **Натали** — Ветер с моря дул — *«Ветер с моря»* (2×)
+- **Полина Гагарина** — Спектакль окончен — *«Спектакль окончен»* (2×)
+- **Родион Газманов** — Люси — *«Противофазы»* (2×)
+- **Слот** — Мёртвые звёзды — *«Тринити»* (2×)
+- **Сплин** — Романс — *«Черновики»* (2×)
+- **Arctic Monkeys** — Why'd You Only Call Me When You're High? — *«AM»*
+- **Ariana Grande** — Santa Tell Me — *«Christmas & Chill»*
+- **Army of Lovers** — Sexual Revolution — *«Big Battle of Egos»*
+- **Avicii** — Hey Brother — *«Avicii Forever»*
+- **Avicii** — Wake Me Up — *«Avicii Forever»*
+- **Bastille** — Pompeii — *«All This Bad Blood»*
+- **BIFFGUYZ** — Я тебя бум-бум-бум — *«Я тебя бум бум бум (feat. Bovie & Rox) [Love Me]»*
+- **Bring Me the Horizon** — Can You Feel My Heart — *«2004 - 2013»*
+- **Daft Punk** — Get Lucky — *«Random Access Memories»*
+- **Dress Code** — Персона VIP — *«Персона VIP»*
+- **Ed Sheeran** — I See Fire — *«Disc 2 Studio»*
+- **Eminem** — Rap God — *«Curtain Call 2»*
+- **Fergie** — A Little Party Never Killed Nobody — *«A Little Party Never Killed Nobody (All We Got) [Gatsby Remix Invasion]»*
+- **Fly Project** — Toca Toca — *«Toca Toca»*
+- **Idina Menzel** — Let It Go — *«idina: live»*
+- **Idina Menzel** — Let It Go (OST Холодное сердце) — *«idina: live»*
+- **Iggy Pop & Goran Bregović** — In the Deathcar — *«Arizona Dream (Original Motion Picture Soundtrack)»*
+- **John Legend** — All of Me — *«Love In the Future»*
+- **Kadebostany** — Castle in the Snow — *«The Wanderings of the Avener»*
+- **Katy Perry** — Roar — *«PRISM»*
+- **Lana Del Rey** — Young and Beautiful (OST Великий Гэтсби) — *«The Great Gatsby (Music From Baz Luhrmann's Film)»*
+- **MAGIC!** — Rude — *«Don't Kill the Magic»*
+- **Martin Garrix** — Animals — *«Animals»*
+- **Milky Chance** — Stolen Dance — *«Sadnecessary»*
+- **Mr. Probz** — Waves — *«Against the Stream»*
+- **Naughty Boy feat. Sam Smith** — La La La — *«Hotel Cabana»*
+- **Nirvana** — Heart-Shaped Box — *«In Utero»*
+- **One Direction** — Story of My Life — *«Midnight Memories»*
+- **Robin Thicke** — Blurred Lines — *«Blurred Lines»*
+- **Robin Thicke feat. Pharrell Williams** — Blurred Lines — *«Blurred Lines»*
+- **Robin Thicke feat. T.I. & Pharrell Williams** — Blurred Lines — *«Blurred Lines»*
+- **SEREBRO** — Мало тебя — *«СИЛА ТРЁХ»*
+- **Sia** — Elastic Heart — *«1000 Forms Of Fear»*
+- **Stromae** — Papaoutai — *«racine carrée»*
+- **Tobi King** — Loli Mou — *«Loli Mou (0)»*
+- **Ylvis** — The Fox (What Does the Fox Say?) — *«The Fox (What Does the Fox Say?)»*
+- **Александр Иванов** — Боже, какой пустяк — *«Грешной Души Печаль»*
+- **Александр Калягин** — Если добрый ты (OST Кот Леопольд) — *«Ребята, давайте жить дружно»*
+- **Александр Малинин** — Напрасные слова — *«50 Лучших Песен»*
+- **Александр Серов** — Сюзанна — *«The Very Best Of»*
+- **Алексей Чумаков** — Девочка, девушка, женщина — *«Тут и там»*
+- **Алёна Апина** — Ив Сен-Лоран — *«Танцевать до утра»*
+- **Алёна Апина** — Лёха — *«Танцевать до утра»*
+- **Ани Лорак** — Солнце — *«Солнце»*
+- **Антон Зацепин** — Книжки о любви — *«Тобой одной»*
+- **Антон Зацепин** — Ниже ростом только Губин — *«Тобой одной»*
+- **Ассорти** — Красивая любовь — *«Абракадабра»*
+- **Борис Моисеев и Николай Трубач** — Голубая луна — *«Лучшие песни»*
+- **Бумбокс** — Летний дождь — *«Все включено»*
+- **Бумбокс** — Поліна — *«III»*
+- **Бумбокс** — Хоттабыч — *«Family бізнес»*
+- **Валерий Меладзе** — Лимбо — *«Сэра»*
+- **Валерий Меладзе** — Не тревожь мне душу, скрипка — *«Сэра»*
+- **Валерий Меладзе** — Посредине лета — *«Сэра»*
+- **Вера Брежнева** — Хороший день — *«VERVERA»*
+- **Евгений Крылатов** — Крылатые качели (OST Приключения Электроника) — *«Музыка кино. Фантастика!»*
+- **Елена Терлеева** — Солнце — *«Солнце»*
+- **Звери** — Дожди-пистолеты — *«Лучшие»*
+- **Звери** — Просто такая сильная любовь — *«Лучшие»*
+- **Звери** — Районы-кварталы — *«Лучшие»*
+- **Звери** — Рома, извини — *«Лучшие»*
+- **Инь-Ян** — Oh, Yeah! — *«Лучшее»*
+- **Кай Метов** — Position № 2 — *«Синглы»*
+- **Катя Чехова** — Я робот — *«Я - Робот»*
+- **Кипелов** — Я свободен — *«Отражение»*
+- **Леонид Агутин** — Остров — *«Декамерон»*
+- **Леонид Агутин** — Парень чернокожий — *«Босоногий мальчик»*
+- **Леонид Агутин** — Половина сердца — *«Леонид Агутин»*
+- **Леонид Агутин** — Хоп хей лала лей — *«Босоногий мальчик»*
+- **Леонид Агутин и Отпетые мошенники** — Граница — *«Дежавю»*
+- **Лесоповал** — Я куплю тебе дом — *«Кормилец»*
+- **Макс Корж** — В темноте — *«Животный мир»*
+- **Макс Корж** — Небо поможет нам — *«Животный мир»*
+- **Машина времени** — Мой друг (лучше всех играет блюз) — *«Внештатный Командир Земли»*
+- **Машина времени** — Однажды мир прогнётся под нас — *«Отрываясь»*
+- **Михей и Джуманджи** — Сука любовь — *«Сука Любовь»*
+- **Михей и Джуманджи feat. Инна Стил** — Туда — *«Сука Любовь»*
+- **Многоточие** — В жизни так бывает — *«Жизнь и свобода»*
+- **Мурат Насыров** — Я это ты — *«Моя история»*
+- **Мурат Насыров** — Я — это ты — *«Моя история»*
+- **Натали** — Черепашка — *«Первая любовь»*
+- **Наталья Подольская** — Nobody Hurt No One — *«Сборник»*
+- **Несчастный случай** — Если б не было тебя — *«Zirkus»*
+- **Несчастный случай** — Что ты имела в виду? — *«Несчастный случай: 30 лет. Лучшее.»*
+- **Полина Гагарина** — Колыбельная — *«Попроси у облаков»*
+- **Поющие гитары** — Толстый Карлсон — *«Сумерки»*
+- **Премьер-министр** — Два бриллианта — *«Все включено»*
+- **Премьер-министр** — Простая арифметика — *«Золотая серия»*
+- **Руки Вверх!** — Он тебя целует — *«The Best»*
+- **Света** — Хватит, довольно — *«Вернись, моя любовь»*
+- **Сергей Минаев** — 22 притопа — *«Сергей Минаев: 1990-1993, Часть 2»*
+- **Слава** — Одиночество — *«Одиночество»*
+- **Сплин** — Дочь самурая — *«Обман зрения»*
+- **Юрий Лоза** — Плот — *«Для души»*
+
+### 2014 (65 уник. треков / 83 появлений)
+- **Calvin Harris** — Summer — *«Motion»* (3×)
+- **Kiesza** — Hideaway — *«Sound of a Woman»* (3×)
+- **Егор Крид** — Самая самая — *«Холостяк»* (3×)
+- **Нэнси** — Дым сигарет с ментолом — *«Дым сигарет с ментолом»* (3×)
+- **Mark Ronson feat. Bruno Mars** — Uptown Funk — *«Uptown Special»* (2×)
+- **Maroon 5** — Sugar — *«V»* (2×)
+- **MBAND** — Она вернётся — *«Без фильтров»* (2×)
+- **Nicki Minaj** — Anaconda — *«The Pinkprint»* (2×)
+- **Pharrell Williams** — Happy (OST Гадкий я 2) — *«G I R L»* (2×)
+- **Sam Smith** — I'm Not the Only One — *«In The Lonely Hour»* (2×)
+- **Taylor Swift** — Blank Space — *«1989»* (2×)
+- **Taylor Swift** — Shake It Off — *«1989»* (2×)
+- **Нина Бродская** — Звенит январская вьюга — *«Лучшие песни»* (2×)
+- **Татьяна Буланова** — Ясный мой свет — *«Большая коллекция»* (2×)
+- **Ariana Grande & The Weeknd** — Love Me Harder — *«My Everything»*
+- **Clean Bandit** — Rather Be — *«New Eyes»*
+- **Coldplay** — A Sky Full of Stars — *«Ghost Stories»*
+- **Coldplay** — Midnight — *«Ghost Stories»*
+- **Ed Sheeran** — Thinking Out Loud — *«Disc 2 Studio»*
+- **Fall Out Boy** — Centuries — *«American Beauty / American Psycho»*
+- **Fall Out Boy** — Immortals — *«American Beauty / American Psycho»*
+- **IOWA** — Маршрутка — *«Export»*
+- **Lenny Kravitz** — The Chamber — *«Strut»*
+- **Maroon 5** — Animals — *«V»*
+- **Monty Norman** — James Bond Theme (OST Джеймс Бонд) — *«Dr. No (Original Soundtrack) [1962]»*
+- **My Chemical Romance** — I'm Not Okay (I Promise) — *«May Death Never Stop You»*
+- **ONUKA** — Misto — *«ONUKA»*
+- **Pharrell Williams** — Happy — *«G I R L»*
+- **Quest Pistols** — Санта Лючия — *«Санта Лючия»*
+- **Robin Schulz feat. Jasmine Thompson** — Sun Goes Down — *«Extended Prayer»*
+- **Shakira** — La La La (Brazil 2014) — *«Shakira.»*
+- **Shakira feat. Rihanna** — Can't Remember to Forget You — *«Shakira.»*
+- **Sia** — Chandelier — *«1000 Forms Of Fear»*
+- **Stevie Wonder** — Another Star — *«Songs In The Key Of Life»*
+- **Taylor Swift** — Bad Blood — *«1989»*
+- **Tears for Fears** — Shout — *«Songs From The Big Chair»*
+- **The Weeknd** — Earned It (OST Пятьдесят оттенков серого) — *«The Highlights»*
+- **Walk the Moon** — Shut Up and Dance — *«TALKING IS HARD»*
+- **Éric Serra** — The Diva Dance (OST Пятый элемент) — *«Le cinquième élément (Original Motion Picture Soundtrack)»*
+- **Аида Ведищева** — Песенка о медведях (OST Кавказская пленница) — *«Шуточные песни. Часть I (Антология советской песни 1966-1967)»*
+- **Акула** — Мало — *«Кислотный DJ»*
+- **Алиса Фрейндлих** — Моей душе покоя нет — *«Поёт Алиса Фрейндлих»*
+- **АукцЫон** — Дорога — *«Птица»*
+- **Афродита** — Валера — *«Валера»*
+- **Валерий Меладзе и ВИА Гра** — Притяженья больше нет — *«The Best»*
+- **Гарик Сукачёв и Неприкасаемые** — Моя бабушка курит трубку — *«Ночной полёт»*
+- **Земфира** — Без шансов — *«ЖИТЬ В ТВОЕЙ ГОЛОВЕ»*
+- **Иван Дорн** — Мишка виновен — *«RANDORN»*
+- **Иван Дорн** — Невоспитанный — *«RANDORN»*
+- **Иван Дорн** — Танец пингвина — *«RANDORN»*
+- **Игорь Корнелюк** — Билет на балет — *«Избранное Vol. 1»*
+- **Игорь Корнелюк** — Дожди — *«Избранное Vol. 2»*
+- **Людмила Зыкина** — Течёт река Волга — *«Созвездье Гагарина (1958 - 1962)»*
+- **Ляпис Трубецкой** — Воины света — *«Матрёшка»*
+- **Михаил Боярский** — Спасибо, родная — *«Спасибо родная»*
+- **Многоточие** — Щемит в душе тоска — *«Атомы сознаниЯ»*
+- **Мот** — Мама, я в Дубае — *«Мама, я в Дубае»*
+- **Надежда Кадышева** — Напилася я пьяна — *«Очаровательные глазки»*
+- **Надежда Кадышева и Золотое кольцо** — Колдунья — *«Очаровательные глазки»*
+- **Нэнси** — Мойша — *«Новые и лучшие песни группы Нэнси»*
+- **Потап и Настя** — Чумачечая весна — *«Все пучком»*
+- **Пропаганда** — Мелом — *«Белым мелом»*
+- **Пропаганда** — Никто — *«Никто 2021»*
+- **Татьяна Буланова** — Мой сон — *«Большая коллекция»*
+- **Юрий Никулин** — Постой, паровоз — *«Лучшие песни»*
+
+### 2015 (67 уник. треков / 96 появлений)
+- **Adam Lambert** — Ghost Town — *«The Original High»* (4×)
+- **The Beatles** — Hey Jude — *«1»* (4×)
+- **DNCE** — Cake by the Ocean — *«DNCE»* (3×)
+- **Яна** — Одинокий голубь — *«Голубь»* (3×)
+- **Adele** — Hello — *«25»* (2×)
+- **Coldplay** — Adventure of a Lifetime — *«A Head Full of Dreams»* (2×)
+- **Drake** — Hotline Bling — *«Views»* (2×)
+- **Ellie Goulding** — Love Me Like You Do — *«Delirium»* (2×)
+- **Justin Bieber** — Sorry — *«Purpose»* (2×)
+- **The Beatles** — Come Together — *«1»* (2×)
+- **The Beatles** — Let It Be — *«1»* (2×)
+- **The Beatles** — Ob-La-Di, Ob-La-Da — *«The Beatles»* (2×)
+- **The Beatles** — Yellow Submarine — *«1»* (2×)
+- **The Weeknd** — Can't Feel My Face — *«Beauty Behind The Madness»* (2×)
+- **Twenty One Pilots** — Stressed Out — *«Blurryface»* (2×)
+- **Wiz Khalifa feat. Charlie Puth** — See You Again — *«See You Again (feat. Charlie Puth)»* (2×)
+- **Алексей Воробьёв** — Сумасшедшая — *«#Сумасшедшая»* (2×)
+- **Время и Стекло** — Имя 505 — *«Имя 505»* (2×)
+- **Егор Крид** — Невеста — *«Холостяк»* (2×)
+- **Ирина Дубцова** — О нём — *«Люба-любовь»* (2×)
+- **Найк Борзов** — Три слова — *«Молекула, Vol. 1»* (2×)
+- **Потап и Настя feat. Бьянка** — Стиль собачки — *«Щит»* (2×)
+- **Скриптонит** — Это любовь — *«Дом с нормальными явлениями»* (2×)
+- **Carly Rae Jepsen** — I Really Like You — *«Emotion»*
+- **David Hasselhoff** — True Survivor — *«True Survivor (From "Kung Fury")»*
+- **Duke Dumont** — Ocean Drive — *«Duality»*
+- **Ellie Goulding** — Love Me Like You Do (OST 50 оттенков серого) — *«Delirium»*
+- **Era Istrefi** — Bonbon — *«Bonbon EP»*
+- **Jain** — Makeba — *«Zanaka»*
+- **Jason Derulo** — Want to Want Me — *«Everything Is 4»*
+- **Kaleo** — Way Down We Go — *«A / B»*
+- **Major Lazer & DJ Snake feat. MØ** — Lean On — *«Peace Is the Mission (Extended)»*
+- **Marilyn Manson** — Killing Strangers — *«The Pale Emperor»*
+- **MC Doni feat. Натали** — Ты такой — *«Ты такой (feat. Натали)»*
+- **MONATIK** — Выходной — *«Звучит»*
+- **Naviband** — Бяжы — *«Сонцам сагрэтыя»*
+- **Nazareth** — Love Hurts — *«Love Hurts - Nazareth - Best»*
+- **Noize MC** — Иордан — *«Hard Reboot 3.0»*
+- **Oxxxymiron** — Там, где нас нет — *«Горгород»*
+- **Pharrell Williams** — Freedom — *«Freedom»*
+- **Rihanna** — Towards the Sun (OST Дом) — *«Home (Original Motion Picture Soundtrack)»*
+- **Rihanna, Kanye West & Paul McCartney** — FourFiveSeconds — *«FourFiveSeconds»*
+- **Rodrigo Amarante** — Tuyo (OST Narcos) — *«Tuyo (Narcos Theme) (A Netflix Original Series Soundtrack)»*
+- **S.P.O.R.T.** — Каникулы — *«Сделано по правилам»*
+- **SEREBRO** — Перепутала — *«СИЛА ТРЁХ»*
+- **Silentó** — Watch Me (Whip/Nae Nae) — *«Watch Me (Whip / Nae Nae)»*
+- **Tame Impala** — The Less I Know the Better — *«Currents»*
+- **The Beatles** — Eight Days a Week — *«1»*
+- **The Beatles** — Eleanor Rigby — *«1»*
+- **The Beatles** — Here Comes the Sun — *«Abbey Road»*
+- **The Beatles** — Lucy in the Sky with Diamonds — *«Sgt. Pepper's Lonely Hearts Club Band»*
+- **The Beatles** — Michelle — *«Rubber Soul»*
+- **The Beatles** — Strawberry Fields Forever — *«Magical Mystery Tour»*
+- **The Beatles** — Twist and Shout — *«Please Please Me»*
+- **The Beatles** — Yesterday — *«1»*
+- **The Chemical Brothers** — Wide Open — *«Born In The Echoes»*
+- **Wiz Khalifa feat. Charlie Puth** — See You Again (OST Форсаж 7) — *«See You Again (feat. Charlie Puth)»*
+- **Аида Ведищева** — Колыбельная Медведицы (OST Умка) — *«Лирические песни. Часть II (Антология советской песни 1969-1971)»*
+- **Александр Айвазов** — Бабочка-луна — *«Бабочка-луна»*
+- **Два самолёта** — Подруга подкинула проблем — *«Подруга подкинула проблем»*
+- **Доминик Джокер** — Если ты со мной — *«Дежавю»*
+- **Иракли** — Вова-чума — *«Лондон Париж»*
+- **Иракли** — Лондон-Париж — *«Лондон Париж»*
+- **Марк Бернес** — Любимый город — *«Золотая коллекция»*
+- **Олег Митяев** — Лето — это маленькая жизнь — *«С добрым утром, любимая!»*
+- **Пьер Нарцисс** — Шоколадный заяц — *«Разные песни»*
+- **Рекорд Оркестр** — Лада Седан — *«#лезгинобалкано»*
+
+### 2016 (76 уник. треков / 98 появлений)
+- **O-Zone** — Dragostea Din Tei — *«DiscO-Zone»* (3×)
+- **The Offspring** — Pretty Fly (for a White Guy) — *«Americana»* (3×)
+- **Дискотека Авария** — Новогодняя — *«Новогодняя»* (3×)
+- **Линда** — Ворона — *«Ворона»* (3×)
+- **Фактор-2** — Красавица — *«В нашем стиле (Переиздание)»* (3×)
+- **Desiigner** — Panda — *«Panda»* (2×)
+- **Justin Timberlake** — Can't Stop the Feeling! — *«TROLLS (Original Motion Picture Soundtrack)»* (2×)
+- **Little Big** — Big Dick — *«Funeral Rave»* (2×)
+- **MONATIK** — Кружит — *«Звучит»* (2×)
+- **Андрей Миронов** — Остров невезения — *«Достояние республики: Андрей Миронов»* (2×)
+- **Витас** — 7-й элемент — *«Философия чуда»* (2×)
+- **Витас** — Опера №2 — *«Философия чуда»* (2×)
+- **Время и Стекло** — Навернопотомучто — *«Навернопотомучто»* (2×)
+- **Мурат Насыров** — Мальчик хочет в Тамбов — *«Кто-то простит»* (2×)
+- **Пика** — Патимейкер — *«The Best of Summer Erotic Romantic Multi Remix Collection Pm Edition, Vol. 2039»* (2×)
+- **Слот** — Круги на воде — *«Septima»* (2×)
+- **Форум** — Улетели листья — *«Белая ночь»* (2×)
+- **a-ha** — Forever Not Yours — *«Time and Again: The Ultimate a-ha»*
+- **Billie Eilish** — Six Feet Under — *«Six Feet Under»*
+- **Bruno Mars** — 24K Magic — *«24K Magic»*
+- **Carla's Dreams** — Sub Pielea Mea — *«Ngoc»*
+- **Carla's Dreams** — Sub pielea mea — *«Ngoc»*
+- **Drake** — One Dance — *«Views»*
+- **Dwayne Johnson** — You're Welcome (OST Моана) — *«Disney Magical Musical Passport»*
+- **Estradarada** — Вите надо выйти — *«Дискотека Века»*
+- **Jerry Heil** — Охрана отмена — *«#Я_ЯНА»*
+- **Justin Timberlake** — Can't Stop the Feeling! (OST Тролли) — *«CAN'T STOP THE FEELING! (Original Song From DreamWorks Animation's "TROLLS")»*
+- **Kristina Si** — Хочу — *«Светом во тьме»*
+- **LP** — Other People — *«Other People (Swanky Tunes & Going Deeper Remix)»*
+- **Meghan Trainor** — Me Too — *«Thank You»*
+- **MONATIK** — УВЛИУВТ — *«Звучит»*
+- **Noize MC** — Грабли — *«Царь горы»*
+- **O-Zone** — Dragostea din tei — *«DiscO-Zone»*
+- **O-Zone** — Oriunde ai fi — *«DiscO-Zone»*
+- **Omega** — Gyöngyhajú lány — *«Das deutsche Album»*
+- **P!nk** — Just Like Fire (OST Alice Through the Looking Glass) — *«Just Like Fire (From the Original Motion Picture "Alice Through The Looking Glass")»*
+- **Panic! at the Disco** — House of Memories — *«Death of a Bachelor»*
+- **Rag'n'Bone Man** — Human — *«Human»*
+- **Red Hot Chili Peppers** — Dark Necessities — *«The Getaway»*
+- **Rihanna** — Work — *«ANTI»*
+- **Ryan Gosling & Emma Stone** — City of Stars (OST Ла-Ла Ленд) — *«City Of Stars (From La La Land Soundtrack)»*
+- **Sia** — Unstoppable — *«This Is Acting»*
+- **Stevie Wonder feat. Ariana Grande** — Faith (OST Зверопой) — *«Faith (From "Sing" Original Motion Picture Soundtrack)»*
+- **The Chainsmokers feat. Daya** — Don't Let Me Down — *«Collage EP»*
+- **The Offspring** — You're Gonna Go Far, Kid — *«Rise And Fall, Rage And Grace»*
+- **The Weeknd** — False Alarm — *«Starboy»*
+- **The Weeknd feat. Daft Punk** — Starboy — *«The Highlights»*
+- **Twenty One Pilots** — Heathens — *«Heathens»*
+- **Twenty One Pilots** — Heathens (OST Отряд самоубийц) — *«Heathens»*
+- **Аида Ведищева** — Помоги мне — *«Шуточные песни. Часть II (Антология советской песни 1968-1969)»*
+- **Айдамир Мугу** — Чёрные глаза — *«Чёрные глаза»*
+- **Вахтанг Кикабидзе** — Чито-гврито — *«В жизни всякое бывает»*
+- **Витас** — 7 элемент — *«Философия чуда»*
+- **Витас** — Мечты — *«Философия чуда»*
+- **Витас** — Опера № 2 — *«Философия чуда»*
+- **Витас** — Осенний лист — *«Возвращение домой: Криком журавлиным, Ч. 2»*
+- **Грибы** — Интро — *«Дом на колёсах, Ч. 1»*
+- **Григорий Лепс и Ирина Аллегрова** — Я тебе не верю — *«Водопад»*
+- **Жуки** — Йогурты — *«Разное»*
+- **Комбинация** — Вишнёвая девятка — *«2 кусочека колбаски»*
+- **Комбинация** — Два кусочека колбаски — *«2 кусочека колбаски»*
+- **Крис Кельми** — Замыкая круг — *«Замыкая круг»*
+- **Лариса Грибалёва** — Часики — *«Не обижай меня»*
+- **Ленинград** — Сиськи — *«Сиськи»*
+- **Ленинград** — Экспонат — *«Экспонат»*
+- **Леприконсы** — Хали-гали, паратрупер — *«Десятилетка»*
+- **Линда** — Северный ветер — *«Ворона»*
+- **Максим Фадеев** — Танцы на стёклах — *«Ножницы»*
+- **Моя Мишель** — Целовать нельзя — *«Отстой»*
+- **Натали и Николай Басков** — Николай — *«О, Боже, какой мужчина!»*
+- **Порнофильмы** — Прости. Прощай. Привет — *«Как в последний раз»*
+- **Профессор Лебединский** — Я убью тебя, лодочник — *«1995-2015: 20 лет»*
+- **Светлана Рерих** — Ладошки — *«Ладошки»*
+- **Эдуард Хиль** — Вокализ (Трололо) — *«Я возвращаюсь домой»*
+- **Эдуард Хиль** — Как провожают пароходы — *«Ах, море, море»*
+- **Юрий Никулин** — Песня про зайцев (OST Бриллиантовая рука) — *«Лучшие песни»*
+
+### 2017 (77 уник. треков / 100 появлений)
+- **Ed Sheeran** — Perfect — *«÷»* (3×)
+- **Green Day** — Boulevard of Broken Dreams — *«Greatest Hits: God's Favorite Band»* (3×)
+- **Sia** — Snowman — *«Everyday Is Christmas»* (3×)
+- **Игорь Тальков** — Чистые пруды — *«Отец и Сын»* (3×)
+- **Imagine Dragons** — Thunder — *«Evolve»* (2×)
+- **Luis Fonsi feat. Daddy Yankee** — Despacito — *«VIDA»* (2×)
+- **Pakito** — Living on Video — *«VIDEO 2017»* (2×)
+- **T-Fest & Скриптонит** — Ламбада — *«Ламбада»* (2×)
+- **Амега** — Лететь — *«Вверх, Ч. 1»* (2×)
+- **Анатолий Полотно** — Поцелуй меня, удача — *«50 лучших песен»* (2×)
+- **Би-2 feat. Oxxxymiron** — Пора возвращаться домой — *«Горизонт событий»* (2×)
+- **Блестящие** — А я всё летала — *«За четыре моря»* (2×)
+- **Блестящие** — Новогодняя песня — *«Восточные сказки»* (2×)
+- **Божья коровка** — Гранитный камушек — *«Владимир Воленко 6:0»* (2×)
+- **Владимир Маркин** — Сиреневый туман — *«Мои лучшие сбережения, Выпуск 1»* (2×)
+- **Жанна Фриске** — Где-то летом — *«Жанна»* (2×)
+- **Жанна Фриске** — Ла-ла-ла — *«Жанна»* (2×)
+- **Кристина Орбакайте и Авраам Руссо** — Любовь, которой больше нет — *«Виктор Дробыш - 50 (Юбилейный концерт)»* (2×)
+- **Макс Корж** — Горы по колено — *«Малый повзрослел, Ч. 2»* (2×)
+- **#2Маши** — Босая — *«Теперь нас много»*
+- **ATL** — Танцуйте — *«Лимб»*
+- **Big Shaq** — Man's Not Hot — *«Man's Not Hot»*
+- **BTS** — DNA — *«FACE YOURSELF»*
+- **Camila Cabello** — Havana — *«Camila»*
+- **Cecilia Krull** — My Life Is Going On (OST Money Heist) — *«My Life Is Going On (Música Original de la Serie de TV "La Casa de Papel")»*
+- **Charli XCX** — Boys — *«Boys»*
+- **Chuck Norris** — Eyes of the Ranger (OST Крутой Уокер) — *«Chuck»*
+- **Dua Lipa** — New Rules — *«Disc 6»*
+- **Ed Sheeran** — Shape of You — *«÷»*
+- **Elton John** — Hakuna Matata (OST Король Лев) — *«Disney Sing-Along: Animal Favourites»*
+- **FACE** — Бургер — *«Бургер»*
+- **FACE** — Я роняю Запад — *«Я роняю запад»*
+- **Imagine Dragons** — Believer — *«Evolve»*
+- **IOWA** — Плохо танцевать — *«Плохо танцевать»*
+- **J Balvin & Willy William** — Mi Gente — *«Vibras»*
+- **Katy Perry** — Chained to the Rhythm — *«The Ones That Got The Plays»*
+- **Keala Settle** — This Is Me (OST The Greatest Showman) — *«This Is Me (Alan Walker Relift) [From "The Greatest Showman"]»*
+- **Kendrick Lamar** — DNA. — *«DAMN.»*
+- **Kendrick Lamar** — LOYALTY. — *«DAMN.»*
+- **Kirin J Callinan** — Big Enough — *«Bravado»*
+- **Lana Del Rey** — Love — *«Lust for Life»*
+- **Lana Del Rey & The Weeknd** — Lust for Life — *«Lust For Life (The Avener Rework) [feat. The Weeknd]»*
+- **Lil Pump** — Gucci Gang — *«Gucci Gang»*
+- **Linkin Park** — One More Light — *«One More Light»*
+- **Luis Fonsi** — Despacito — *«VIDA»*
+- **MGMT** — Little Dark Age — *«Little Dark Age»*
+- **Naviband** — Гісторыя майго жыцця — *«Иллюминация»*
+- **Nizkiz** — Небяспечна — *«Синоптик»*
+- **Pharaoh** — Дико, например — *«Pink Phloyd»*
+- **Shouse** — Love Tonight — *«Love Tonight»*
+- **T-Fest** — Улети — *«Улети»*
+- **The Black Eyed Peas** — Where Is the Love? — *«Elephunk»*
+- **The Hardkiss** — Журавлі — *«Залізна ластівка»*
+- **The Rasmus** — Livin' in a World Without You — *«Black Roses»*
+- **Tyler Bates & Tree Adams** — Main Title (OST Californication) — *«The Punisher (Original Soundtrack)»*
+- **Александр Буйнов** — Падают листья — *«Я знал любовь»*
+- **Александр Буйнов** — Пустой бамбук — *«В облака»*
+- **Алла Пугачёва** — Осенний поцелуй — *«Избранное 4»*
+- **Баста** — Сансара — *«Сансара»*
+- **Блестящие** — Ча-ча-ча — *«Просто мечты»*
+- **Блестящие и Амега** — Новый год — *«О любви»*
+- **Валерия** — Часики — *«Виктор Дробыш - 50 (Юбилейный концерт)»*
+- **Грибы** — Тает лёд — *«Тает лёд»*
+- **Евгений Леонов** — Песенка Винни-Пуха (OST Винни-Пух) — *«Песни на музыку Моисея Вайнберга»*
+- **Егор и Опизденевшие** — Вечная весна — *«Боль и Красота»*
+- **Егор Крид & MOLLY** — Если ты меня не любишь — *«Если ты меня не любишь»*
+- **Егор Крид и MOLLY** — Если ты меня не любишь — *«Если ты меня не любишь»*
+- **Жасмин** — Дольче Вита — *«100% Любви»*
+- **Макс Корж** — Не выдумывай — *«Домашний (Полная версия)»*
+- **Макс Корж** — Слово пацана — *«Домашний (Полная версия)»*
+- **Николай Носков** — На меньшее я не согласен — *«По пояс в небе»*
+- **Ольга Бузова** — Мало половин — *«Под звуки поцелуев»*
+- **Скриптонит** — Цепи — *«Праздник на улице 36»*
+- **Скруджи** — Рукалицо — *«Рукалицо»*
+- **Сплин** — Моё сердце — *«25 кадр»*
+- **Хаски** — Детка-Голливуд — *«Любимые песни (воображаемых) людей»*
+- **Шпильки** — Сам ты Наташа — *«The Best & New»*
+
+### 2018 (58 уник. треков / 70 появлений)
+- **KAZKA** — Плакала — *«KARMA»* (3×)
+- **Lady Gaga & Bradley Cooper** — Shallow — *«A Star Is Born Soundtrack»* (3×)
+- **Childish Gambino** — This Is America — *«This Is America»* (2×)
+- **Feduk** — Хлопья летят наверх — *«Хлопья летят наверх»* (2×)
+- **Little Big** — Skibidi — *«Antipositive, Pt. 2»* (2×)
+- **XXXTENTACION** — Moonlight — *«?»* (2×)
+- **Кино** — Кончится лето — *«Легенда»* (2×)
+- **Кино** — Малыш — *«Легенда»* (2×)
+- **Монеточка** — Каждый раз — *«Раскраски для взрослых»* (2×)
+- **Найк Борзов** — Верхом на звезде — *«Молекула»* (2×)
+- **Ari Pulkkinen** — OST Angry Birds — *«Angry Birds Trilogy Theme (From Angry Birds Trilogy)»*
+- **Ariana Grande** — thank u, next — *«thank u, next»*
+- **BTS** — Fake Love — *«Love Yourself 結 'Answer'»*
+- **Childish Gambino** — Feels Like Summer — *«Feels Like Summer»*
+- **Constantine** — Стыдно — *«90»*
+- **Daddy Yankee feat. Snow** — Con Calma — *«Con Calma (feat. Snow)»*
+- **Drake** — God's Plan — *«Scorpion»*
+- **Dua Lipa** — IDGAF — *«Dua Lipa»*
+- **GAZIROVKA** — Black — *«Black 2.0»*
+- **GONE.Fludd** — Кубик льда — *«BOYS DON'T CRY»*
+- **Imagine Dragons** — Natural — *«Origins»*
+- **Johann Sebastian Bach** — Toccata and Fugue in D minor — *«Great Organ Works»*
+- **Joji** — Yeah Right — *«BALLADS 1»*
+- **JONY** — Френдзона — *«Список твоих мыслей»*
+- **Jungle** — Happy Man — *«For Ever»*
+- **Kanye West & Lil Pump** — I Love It — *«Harverd Dropout»*
+- **Kendrick Lamar & SZA** — OST Black Panther (Чёрная пантера) — *«Black Panther: The Album»*
+- **Lady Gaga & Bradley Cooper** — Shallow (OST Звезда родилась) — *«A Star Is Born Soundtrack»*
+- **Lil Nas X feat. Billy Ray Cyrus** — Old Town Road — *«7»*
+- **MARO** — Saudade, Saudade — *«Inside Meu Paradiso»*
+- **MARUV** — Focus On Me — *«Black Water»*
+- **Matrang** — Медуза — *«ЭЙА»*
+- **Nina Simone** — Feeling Good — *«I Put A Spell On You»*
+- **Papa Roach** — Last Resort — *«Infest»*
+- **Post Malone & Swae Lee** — Sunflower (OST Человек-паук: Через вселенные) — *«Hollywood's Bleeding»*
+- **Rhye** — Taste — *«Blood»*
+- **RSAC** — NBA — *«АРГУМЕНТЫ»*
+- **The Hardkiss** — Коханці — *«Залізна ластівка»*
+- **Tom Jones** — Delilah — *«The Best Of ... Tom Jones»*
+- **Total** — Бьёт по глазам — *«Total: 1»*
+- **Trevor Daniel** — Falling — *«Nicotine»*
+- **Бурановские бабушки** — Party for Everybody — *«Внучка»*
+- **Валентина Пономарёва** — А напоследок я скажу — *«Любимые песни.ru»*
+- **Гражданская оборона** — Моя оборона — *«Здорово и вечно»*
+- **Григорий Гладков** — А может быть, ворона... (OST Пластилиновая ворона) — *«Грустный клоун с гитарой или пластилиновая ворона. Forever»*
+- **Игорёк** — Автосервис — *«Любовь без денег»*
+- **Кино** — Закрой за мной дверь, я ухожу — *«Группа крови»*
+- **Конец фильма** — Юность в сапогах (OST Солдаты) — *«Греатест хитс»*
+- **ЛСП, Feduk & Егор Крид** — Холостяк — *«Холостяк»*
+- **Монеточка** — 90 — *«Раскраски для взрослых»*
+- **Ногу Свело!** — Хару Мамбуру — *«Материки моей планеты (live)»*
+- **Ольга Бузова** — Танцуй под Бузову — *«Вот она я»*
+- **Премьер-министр** — Northern Girl — *«Особо важные персоны»*
+- **Согдиана** — Сердце-магнит — *«Эдем»*
+- **Стас Экстаз** — Я крокодил — *«Золотые Хиты»*
+- **Тима Белорусских** — Мокрые кроссы — *«Мокрые кроссы»*
+- **Тима Белорусских** — Незабудка — *«Незабудка»*
+- **ХЛЕБ** — Шашлындос — *«Шашлындос»*
+
+### 2019 (57 уник. треков / 68 появлений)
+- **Harry Styles** — Watermelon Sugar — *«Fine Line»* (3×)
+- **Король и Шут** — Проклятый старый дом — *«Как в старой сказке»* (3×)
+- **Artik & Asti** — Грустный дэнс — *«7 (Part 1)»* (2×)
+- **Billie Eilish** — bury a friend — *«WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?»* (2×)
+- **Duncan Laurence** — Arcade — *«Small Town Boy»* (2×)
+- **MONATIK** — LOVE IT ритм — *«LOVE IT ритм»* (2×)
+- **Shawn Mendes & Camila Cabello** — Señorita — *«Shawn Mendes»* (2×)
+- **Tones and I** — Dance Monkey — *«Welcome To The Madhouse»* (2×)
+- **Игорь Саруханов** — Скрипка-лиса — *«Rеанимация 2»* (2×)
+- **Ariana Grande** — 7 rings — *«thank u, next»*
+- **Billie Eilish** — all the good girls go to hell — *«WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?»*
+- **Billie Eilish** — bad guy — *«WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?»*
+- **Black Eyed Peas & J Balvin** — RITMO (Bad Boys for Life) — *«TRANSLATION»*
+- **Black Pumas** — Colors — *«Black Pumas»*
+- **Childish Gambino** — Redbone — *«"Awaken, My Love!"»*
+- **Doja Cat** — Say So — *«Hot Pink»*
+- **Dua Lipa** — Don't Start Now — *«Disc 6»*
+- **Dua Lipa** — Future Nostalgia — *«Future Nostalgia»*
+- **Ed Sheeran & Justin Bieber** — I Don't Care — *«Disc 2 Studio»*
+- **GAYAZOV$ BROTHER$** — До встречи на танцполе — *«Кредо»*
+- **GAYAZOV$ BROTHER$** — Увезите меня на Дип-хаус — *«Увезите меня на Дип-хаус»*
+- **HammAli & Navai** — Девочка-война — *«Девочка-война»*
+- **Jonas Brothers** — Sucker — *«Happiness Begins»*
+- **JONY** — Комета — *«Комета»*
+- **Labrinth** — Formula — *«Euphoria (Original Score from the HBO Series)»*
+- **Lana Del Rey** — Season of the Witch — *«Season of the Witch (From the Motion Picture "Scary Stories to Tell in the Dark")»*
+- **Little Big** — Go Bananas — *«GO BANANAS»*
+- **Ludovico Einaudi** — OST 1+1 (Intouchables) — *«Seven Days Walking (Day 5)»*
+- **Mark Ronson feat. Miley Cyrus** — Nothing Breaks Like a Heart — *«Late Night Feelings»*
+- **Masked Wolf** — Astronaut in the Ocean — *«Astronaut In The Ocean»*
+- **Miley Cyrus** — Mother's Daughter — *«SHE IS COMING»*
+- **Niletto** — Любимка — *«Любимка»*
+- **OG Buda** — Бандит — *«ОПГ СИТИ»*
+- **Rammstein** — Deutschland — *«Rammstein»*
+- **RASA** — Пчеловод — *«Пчеловод»*
+- **Rolfe Kent** — Main Title (OST Декстер) — *«Stan & Ollie: Original Motion Picture Soundtrack»*
+- **Sam Smith & Normani** — Dancing with a Stranger — *«Love Goes»*
+- **The Pussycat Dolls** — Hush Hush — *«Doll Domination»*
+- **The Pussycat Dolls** — Hush Hush; Hush Hush — *«Doll Domination»*
+- **Tyga** — Ayy Macarena — *«Ayy Macarena»*
+- **Авраам Руссо** — Обручальная — *«Обручальная»*
+- **Авраам Руссо и Кристина Орбакайте** — Просто любить тебя — *«Просто любить»*
+- **Андрей Державин** — Не плачь, Алиса! — *«Песни о хорошем. Часть 1»*
+- **Бакей** — Я бунтарь — *«Я бунтарь»*
+- **Джаро & Ханза** — Королева танцпола — *«Королева танцпола»*
+- **Дима Билан** — Про белые розы — *«Перезагрузка»*
+- **Иосиф Кобзон** — Мгновения — *«23 февраля - С днём защитника Отечества!»*
+- **Король и Шут** — Воспоминания о былой любви — *«Как в старой сказке»*
+- **Король и Шут** — Похороны панка — *«Как в старой сказке»*
+- **Ленинград** — Кабриолет — *«Кабриолет»*
+- **Мэвл** — Патамушка — *«Всем привет!»*
+- **Наташа Королёва** — Жёлтые тюльпаны — *«Ягодка»*
+- **Олег Кензов** — По кайфу — *«По Кайфу»*
+- **Петля Пристрастия** — Цветок — *«Гул»*
+- **Полина Гагарина** — A Million Voices — *«Шоу «Обезоружена» (Live)»*
+- **Стас Костюшкин** — Женщина, я не танцую — *«Женщина, я не танцую»*
+- **Тима Белорусских** — Витаминка — *«Твой первый диск - моя кассета»*
+
+### 2020 (44 уник. треков / 51 появлений)
+- **BLACKPINK** — How You Like That — *«THE ALBUM»* (2×)
+- **DEAD BLONDE** — Мальчик на девятке — *«ПРОПАГАНДА»* (2×)
+- **Dua Lipa** — Levitating — *«Future Nostalgia»* (2×)
+- **MIA BOYKA & Егор Шип** — Пикачу — *«Пикачу»* (2×)
+- **The Weeknd** — Blinding Lights — *«After Hours»* (2×)
+- **Ласковый май** — Белые розы — *«Белые розы»* (2×)
+- **Наталья Ветлицкая** — Посмотри в глаза — *«Посмотри в глаза»* (2×)
+- **Billie Eilish** — Therefore I Am — *«Happier Than Ever»*
+- **Cream Soda & Хлеб** — Плачу на техно — *«Плачу на техно»*
+- **DJ Smash & Poët** — Беги — *«MIU MЯU»*
+- **Dua Lipa** — Physical — *«Future Nostalgia»*
+- **Fousheé** — Deep End — *«Deep End Freestyle»*
+- **Intelligency** — August — *«August»*
+- **Little Big** — Suck My Dick 2020 — *«Suck My Dick 2020»*
+- **Little Big** — Uno — *«UNO»*
+- **Ludwig van Beethoven** — Moonlight Sonata — *«Moonlight Sonata»*
+- **Miley Cyrus** — Midnight Sky — *«Plastic Hearts»*
+- **MONATIK & Вера Брежнева** — Вечериночка — *«V.»*
+- **Netta** — Toy — *«Goody Bag EP»*
+- **Palina** — Месяц — *«Месяц»*
+- **Ramil'** — Сияй — *«Сияй»*
+- **Salvador Sobral** — Amar pelos dois — *«Eurovision Song Contest: The Story of Fire Saga (Music from the Netflix Film)»*
+- **Salvatore Adamo** — Tombe la neige — *«1962-1975»*
+- **Slava Marlow** — Снова я напиваюсь — *«Снова я напиваюсь (Radio DFM Mix)»*
+- **Supergrass** — Alright — *«I Should Coco»*
+- **Tame Impala** — Lost in Yesterday — *«The Slow Rush»*
+- **Taylor Swift feat. The National** — Coney Island — *«evermore»*
+- **The Limba & Andro** — X.O — *«X.O»*
+- **The Solids** — Hey Beautiful (OST Как я встретил вашу маму) — *«How I Met Your Music (Original Songs from the Hit Series "How I Met Your Mother")»*
+- **The Weeknd** — After Hours — *«The Highlights»*
+- **Zivert** — ЯТЛ — *«Vinyl #2»*
+- **АИГЕЛ** — Пыяла — *«Tatar Rave»*
+- **Алиса Фрейндлих** — У природы нет плохой погоды (OST Служебный роман) — *«Песни для театра и кино»*
+- **Андрей Петров** — Песенка о морском дьяволе (OST Человек-амфибия) — *«Андрей Петров XXI века. Коктейль для композитора 2»*
+- **Баста & Zivert** — неболей — *«неболей»*
+- **Игорь Цыба и Ицык Цыпер** — Новый год — *«Новый год»*
+- **Клава Кока & NILETTO** — Краш — *«Краш»*
+- **Ласковый май** — Розовый вечер — *«Звездная серия»*
+- **Наташа Королёва** — Маленькая страна — *«Конфетти»*
+- **Наташа Королёва** — Мужичок с гармошкой — *«Конфетти»*
+- **Наташа Королёва** — Палочка-выручалочка — *«Поклонник»*
+- **Олег Митяев** — Крепитесь, люди, скоро лето — *«Спокойно и просто»*
+- **Рита Дакота** — Спички — *«Спички»*
+- **Хабиб** — Ягода малинка — *«Ягода малинка»*
+
+### 2021 (38 уник. треков / 40 появлений)
+- **Minelli** — Rampampam — *«Rampampam»* (2×)
+- **Султан Лагучев** — Горький вкус — *«Горький вкус»* (2×)
+- **Artik & Asti** — Истеричка — *«Миллениум Х»*
+- **Bruno Mars & Anderson .Paak** — Leave The Door Open — *«An Evening With Silk Sonic»*
+- **Constantine & Иван Дорн** — Мозоль — *«Симпатичен»*
+- **Doja Cat** — Woman — *«Planet Her»*
+- **Doja Cat feat. SZA** — Kiss Me More — *«Planet Her»*
+- **Ed Sheeran** — Bad Habits — *«=»*
+- **Fraank** — Биполярка — *«Биполярка»*
+- **Galibri & Mavik** — Федерико Феллини — *«Федерико Феллини»*
+- **GAYAZOV$ BROTHER$** — Малиновая Лада — *«МАЛИНОВАЯ ЛАДА»*
+- **Go_A** — Шум — *«Шум (Radio Edit)»*
+- **IC3PEAK** — VAMPIR — *«Kiss of Death»*
+- **Imagine Dragons** — Bones — *«Mercury - Acts 1 & 2»*
+- **Justin Bieber** — Peaches — *«Justice»*
+- **Lil Nas X** — MONTERO (Call Me by Your Name) — *«MONTERO»*
+- **Måneskin** — ZITTI E BUONI — *«ZITTI E BUONI»*
+- **Stromae** — Santé — *«Multitude»*
+- **The Kid LAROI & Justin Bieber** — Stay — *«F*CK LOVE 3+: OVER YOU»*
+- **The Weeknd** — Take My Breath — *«Dawn FM»*
+- **Аюб Вахарагов** — Индийский чай — *«Индийский чай»*
+- **Ваня Дмитриенко** — Венера-Юпитер — *«Венера-Юпитер»*
+- **Дима Билан** — Держи — *«Эгоист»*
+- **Жин-Жин** — Снегом стать — *«Танцевальная зима»*
+- **Иван Дорн** — Тебе нема сьогодні — *«тебе нема сьогодні»*
+- **Игорь Николаев** — Малиновое вино — *«Игорь Николаев. Лучшие песни»*
+- **Игорь Николаев** — Пять причин — *«Игорь Николаев. Лучшие песни»*
+- **Игорь Николаев** — Такси, такси — *«Игорь Николаев. Лучшие песни»*
+- **Игорь Николаев и Наташа Королёва** — Дельфин и русалка — *«Игорь Николаев. Лучшие песни»*
+- **Клава Кока** — ЛА ЛА ЛА — *«ЛА ЛА ЛА»*
+- **Лайма Вайкуле** — Ещё не вечер — *«Песни Раймонда Паулса и Ильи Резника поёт Лайма Вайкуле»*
+- **Майя Кристалинская** — А снег идёт — *«Два берега (Антология советской песни 1961)»*
+- **Майя Кристалинская** — А снег идёт (реклама Whiskas) — *«Два берега (Антология советской песни 1961)»*
+- **Олег Анофриев** — Песня разбойников (OST Бременские музыканты) — *«Ничего на свете лучше нету... Песни для детей»*
+- **Ольга Бузова** — Без дел — *«Вот она я»*
+- **Пропаганда** — Яблоки ела — *«Яблоки ела (Leo Burn Remix 2021)»*
+- **ХЛЕБ** — Новогодняя — *«Новогодняя»*
+- **ШЫША feat. Fruit Machine 777** — Сельдь с картошкой — *«Не больно»*
+
+### 2022 (25 уник. треков / 30 появлений)
+- **Sam Smith & Kim Petras** — Unholy — *«Gloria»* (2×)
+- **Аида Ведищева** — Лесной олень — *«Шуточные песни. Часть III (Антология советской песни 1969-1971)»* (2×)
+- **Игорь Скляр** — Комарово — *«Старый рояль (Лучшие Песни 1)»* (2×)
+- **Любовные истории** — Школа — *«Сборник песен»* (2×)
+- **Технология** — Нажми на кнопку — *«Всё, что ты хочешь»* (2×)
+- **Alex Ferrari** — Bara Bará Bere Berê — *«Bara Bere»*
+- **Antonio Vivaldi** — The Four Seasons: Summer (Storm) — *«Vivaldi: The Four Seasons»*
+- **AP$ENT** — Можно я с тобой — *«Можно я с тобой»*
+- **Beyoncé** — CUFF IT — *«RENAISSANCE»*
+- **David Guetta & Bebe Rexha** — I'm Good (Blue) — *«Bebe»*
+- **INSTASAMKA** — ЗА ДЕНЬГИ ДА — *«POPSTAR»*
+- **Kalush Orchestra** — Stefania — *«Stefania»*
+- **Meghan Trainor** — Made You Look — *«Takin' It Back»*
+- **Måneskin** — SUPERMODEL — *«SUPERMODEL»*
+- **Rosa Linn** — Snap — *«SNAP PACK»*
+- **SZA** — Kill Bill — *«SOS»*
+- **Игорь Корнелюк** — Клёво — *«Всё лучшее в одном»*
+- **Кипелов** — Вавилон — *«Легенды русского рока. КИПЕЛОВ»*
+- **Муслим Магомаев** — Королева красоты — *«Великие исполнители России ХХ века. Муслим Магомаев»*
+- **Натали** — О боже, какой мужчина! — *«Замуж за лето»*
+- **Олег Кензов** — Повелитель дискотек — *«Повелитель дискотек»*
+- **Ольга Бузова** — Не буди во мне зверя — *«Не буди во мне зверя»*
+- **Павел Луспекаев** — Ваше благородие, госпожа удача — *«Песни нашего двора СССР»*
+- **Пётр Чайковский** — Танец маленьких лебедей — *«Лебединое озеро Татьяна Навка»*
+- **Саша Project** — Белое платье — *«Говорила мама»*
+
+### 2023 (24 уник. треков / 32 появлений)
+- **Ласковый май** — Седая ночь — *«Седая ночь»* (3×)
+- **Alex Gaudino** — Destination Calabria — *«Destination Calabria»* (2×)
+- **Демо** — Дождик — *«2002-2010»* (2×)
+- **Дискотека Авария** — Если хочешь остаться — *«THE BEST, Part 1»* (2×)
+- **Дискотека Авария** — Х.Х.Х.И.Р.Н.Р. — *«THE BEST, Part 1»* (2×)
+- **Дискотека Авария и Жанна Фриске** — Малинки — *«THE BEST, Part 1»* (2×)
+- **Михаил Боярский** — Зеленоглазое такси — *«Зеленоглазое такси»* (2×)
+- **Dua Lipa** — Houdini — *«Disc 6»*
+- **Miley Cyrus** — Flowers — *«Flowers»*
+- **Palina** — Позови меня с собой — *«Позови меня с собой»*
+- **Paul Mauriat** — Alouette (OST В мире животных) — *«Calypsos»*
+- **Peggy Gou** — (It Goes Like) Nanana — *«(It Goes Like) Nanana»*
+- **Primus** — South Park Theme (OST Южный Парк) — *«Chef Aid: The South Park Album»*
+- **PSY** — Gentleman — *«Mega Hits 2013»*
+- **Scooter** — Shake That! — *«Shake That!»*
+- **Stray Kids** — LALALALA — *«ROCK-STAR»*
+- **Tyla** — Water — *«TYLA»*
+- **Вадим Мулерман** — Лада — *«Лада (Антология советской песни 1968)»*
+- **Демо** — Солнышко — *«2011-2017»*
+- **Людмил Огурченко** — Людмил Огурченко — *«Соло на воробушке»*
+- **Майя Кристалинская** — Нежность — *«Прощайте,голуби (Антология советской песни 1966)»*
+- **Фабрика звёзд** — Круто ты попал на TV — *«Круто ты попал на тв»*
+- **Фабрика звёзд** — Круто ты попал на TV (OST Фабрика звёзд) — *«Круто ты попал на тв»*
+- **Юлия Савичева** — Если в сердце живёт любовь (OST Не родись красивой) — *«Если в сердце живёт любовь»*
+
+### 2024 (24 уник. треков / 24 появлений)
+- **Alex Warren** — Ordinary — *«You'll Be Alright, Kid»*
+- **Beyoncé** — TEXAS HOLD 'EM — *«COWBOY CARTER»*
+- **Billie Eilish** — CHIHIRO — *«HIT ME HARD AND SOFT»*
+- **Djo** — End of Beginning — *«DECIDE»*
+- **Eminem** — Houdini — *«The Death of Slim Shady (Coup De Grâce)»*
+- **Hozier** — Too Sweet — *«Unreal Unearth: Unaired»*
+- **Lady Gaga & Bruno Mars** — Die With a Smile — *«MAYHEM»*
+- **Linkin Park** — Two Faced — *«From Zero»*
+- **Linkin Park feat. Kiiara** — Heavy — *«From Zero»*
+- **MC Вспышкин & Никифоровна** — Колбасный цех — *«Колбасный цех»*
+- **Misha Miller** — Bam Bam — *«Bam Bam»*
+- **ROSÉ & Bruno Mars** — APT. — *«rosie»*
+- **Sabrina Carpenter** — Espresso — *«Short n' Sweet»*
+- **Sevdaliza, Pabllo Vittar & Yseult** — Alibi — *«HEROINA»*
+- **Sophie Ellis-Bextor** — Murder on the Dancefloor (OST Saltburn) — *«Murder On The Dancefloor (David Guetta Remix)»*
+- **SunStroke Project & Olia Tira** — Run Away — *«Run Away»*
+- **Александр Маршал** — Белый пепел — *«Белый пепел»*
+- **Алёна Высотская** — Вижу тебя (OST Не родись красивой) — *«Время рождения»*
+- **Алёна Высоцкая** — Вижу тебя — *«Время рождения»*
+- **Монеточка** — Кис Кис Кис — *«Молитвы. Анекдоты. Тосты.»*
+- **Муслим Магомаев** — Луч солнца золотого — *«Луч Солнца золотого. Песни для детей»*
+- **Муслим Магомаев** — Луч солнца золотого (OST Бременские музыканты) — *«Луч Солнца золотого. Песни для детей»*
+- **Серёга feat. Макс Лоренс** — Возле дома твоего — *«Позитив корпоратив»*
+- **Электронный мальчик** — Дитер Болен не курит — *«Девушка с Урала»*
+
+### 2025 (30 уник. треков / 34 появлений)
+- **Pain** — Shut Your Mouth — *«Nothing Remains The Same»* (3×)
+- **Tame Impala** — Dracula — *«Deadbeat»* (2×)
+- **Никита Малинин** — Котёнок — *«Фабрика 3. Лучшее, Часть 2»* (2×)
+- **Betsy & Ded M** — Под Новый год — *«Под Новый Год»*
+- **BLACKPINK** — JUMP — *«DEADLINE»*
+- **Ed Sheeran** — Azizam — *«Play»*
+- **Lady Gaga** — Abracadabra — *«MAYHEM»*
+- **Lady Gaga** — The Dead Dance — *«MAYHEM»*
+- **MainstreaM One** — Секс и виски — *«Секс и виски (Brazilian Phonk Remix)»*
+- **Mark Mueller** — DuckTales Theme (OST Утиные истории) — *«DuckTales (Music from the Original TV Series)»*
+- **Russell Simins** — Comfortable Place — *«Public Places»*
+- **Sabrina Carpenter** — Tears — *«Man’s Best Friend»*
+- **t.A.T.u.** — Не верь, не бойся, не проси — *«в Поднебесной»*
+- **The Weeknd & Anitta** — São Paulo — *«Hurry Up Tomorrow»*
+- **Tyler, The Creator** — Sugar on My Tongue — *«DON'T TAP THE GLASS»*
+- **Анатолий Папанов и Клара Румянова** — Расскажи, Снегурочка (OST Ну, погоди!) — *«От улыбки станет всем светлей. Песни для детей»*
+- **Бонд с кнопкой** — Кухни — *«Кухни»*
+- **Валерия** — Метелица — *«Родники.Дети 2025, Часть 2»*
+- **Дискотека Авария** — Яйца — *«THE BEST, Ч. 2»*
+- **Женя Малахова** — Мама — *«Мама»*
+- **Запрещённые барабанщики** — Мама Зузу — *«Клуб Маяк»*
+- **Иван Дорн** — La Re — *«dorndom»*
+- **Лариса Долина** — Три белых коня (OST Чародеи) — *«Три белых коня»*
+- **МакSим** — Нежность — *«Нежность (Настроение 2025)»*
+- **Марьяна Локель, ГЛЕБАС и Вау Вероника** — ВАУ Новый Год — *«ВАУ Новый Год»*
+- **Николай Воронов** — Белая стрекоза любви — *«Белая стрекоза любви (2025, Orchestra ver.)»*
+- **Таня Терёшина** — Обломки чувств — *«Обломки чувств (Diamond remix)»*
+- **Юлия Михальчик** — Птица — *«Фабрика 3. Лучшее»*
+- **Ялла** — Учкудук — *«Учкудук»*
+- **Ялла** — Учкудук (Три колодца) — *«Учкудук»*
+
+### 2026 (20 уник. треков / 29 появлений)
+- **София Ротару** — Луна, луна — *«Я же его любила»* (4×)
+- **Валерия** — Самолёт — *«Белый самолет»* (3×)
+- **Митя Фомин** — Всё будет хорошо — *«Всё будет хорошо (2026)»* (3×)
+- **Слёзы Асфальта** — Школьный бал — *«Лучшие хиты»* (2×)
+- **София Ротару** — Только этого мало — *«Я же его любила»* (2×)
+- **MARUV & BOOSIN** — Drunk Groove — *«DRUNK GROOVE X HARDTEKK»*
+- **Quest Pistols Show feat. MONATIK** — Мокрая — *«Мокрая»*
+- **Uriah Heep** — July Morning — *«Look At Yourself»*
+- **Анжелика Варум** — Ля-ля-фа — *«50 песен радио ретро, Часть 2»*
+- **Ахи-Вздохи** — Малолетка — *«Малолетка (Дура-дурой)»*
+- **Евгений Осин** — Плачет девочка в автомате — *«50 песен радио ретро, Часть 2»*
+- **Евгений Осин** — Плачет девушка в автомате — *«50 песен радио ретро, Часть 2»*
+- **Инфинити** — Где ты — *«Где ты 2.0»*
+- **Константин Никольский** — Музыкант — *«Музыкант»*
+- **Марк Бернес** — Тёмная ночь — *«Тёмная Ночь»*
+- **Сектор Газа** — Песенка — *«Песенка»*
+- **София Ротару** — Было, но прошло — *«Я же его любила»*
+- **София Ротару** — Хуторянка — *«Хуторянка»*
+- **София Ротару** — Я ж его любила — *«Я же его любила»*
+- **Филипп Киркоров** — Я эту жизнь тебе отдам — *«UNO»*
+
+### Год не определён автоматически (338 треков)
+- **101 далматинец** — OST 101 далматинец
+- **38 попугаев** — Ужасно интересно всё то, что неизвестно (OST 38 попугаев)
+- **A-Dessa** — Женщина, я не танцую
+- **A-Dessa** — Нет вай-фая
+- **A-Dessa & Борис Моисеев** — Я бальник
+- **Alan Menken** — Арабская ночь (OST Аладдин)
+- **Always** — Этот день наш (реклама Always)
+- **Bon Iver & St. Vincent** — Roslyn (OST Twilight)
+- **Britney Spears** — OST Crossroads (Перекрёстки)
+- **Christopher Gunning** — OST Пуаро Агаты Кристи
+- **Chuck Lorre & Dennis C. Brown** — Teenage Mutant Ninja Turtles Theme (OST Черепашки-ниндзя)
+- **Coca-Cola** — Праздник к нам приходит (реклама Coca-Cola)
+- **Dua Lipa** — OST Barbie (Барби)
+- **Edvard Grieg** — Morning Mood
+- **FACE** — Бэйби
+- **Fruittella** — Фруктовый вкус соберёт друзей (реклама Fruittella)
+- **George Michael** — OST Рождество на двоих
+- **Green Grey** — Мазафака (2×)
+- **Hans Zimmer** — OST Interstellar
+- **J-Five** — Find a Way
+- **Jeremy Soule** — OST The Elder Scrolls V: Skyrim
+- **John Williams** — OST Один дома
+- **Junko Ozawa** — OST Battle City (Танчики)
+- **Lenor** — Свежий аромат природы на весь день (реклама Lenor)
+- **Linkin Park** — OST Трансформеры
+- **Lumen** — Сид и Нэнси
+- **Mark Snow** — La Femme Nikita Theme (OST Её звали Никита)
+- **Maroon 5** — This Summer's Gonna Hurt Like a Motherfucker
+- **Maryla Rodowicz** — Kolorowe jarmarki
+- **Masato Nakamura** — OST Sonic the Hedgehog
+- **MC Вспышкин & Никифоровна** — Меня прёт
+- **MC Вспышкин и Никифоровна** — Новогодняя
+- **Michael Giacchino** — OST Рататуй
+- **Mr. Credo** — Медляк (2×)
+- **N.R.M.** — Тры чарапахі (2×)
+- **Naviband** — Всё оказалось мечтами
+- **Naviband** — Сумнае мора
+- **Nerf Herder** — Buffy the Vampire Slayer Theme (OST Баффи — истребительница вампиров)
+- **Nino Rota** — Speak Softly Love (OST Крёстный отец)
+- **P!nk** — Just Give Me a Reason
+- **Paul Romero & Rob King** — OST Heroes of Might and Magic III
+- **Promuse** — OST Интерны
+- **Puff Daddy feat. Jimmy Page** — Come with Me (OST Годзилла)
+- **September** — La La La (Never Give It Up)
+- **Serj Tankian** — Elasticity
+- **Shaman King** — OST Шаман Кинг
+- **Shuki Levy & Haim Saban** — Inspector Gadget Theme (OST Инспектор Гаджет)
+- **Sin With Sebastian** — Shut Up (And Sleep with Me)
+- **Smash!!** — Freeway
+- **Sophie Ellis-Bextor** — Палмолив — мой нежный гель (реклама Palmolive)
+- **t.A.T.u.** — Покажи мне любовь
+- **T9** — Ода нашей любви (Вдох-выдох)
+- **The Kenosha Kickers** — OST Один дома
+- **Tomas N'evergreen & Polina Griffith** — Just Another Love Song
+- **Traditional** — Silent Night (OST Реальная любовь)
+- **Trio** — Da Da Da
+- **VAL** — Да відна
+- **Village People** — Y.M.C.A. (3×)
+- **Years & Years** — King
+- **Zdob și Zdub** — Видели ночь
+- **А-Студио** — Джулия (2×)
+- **А-Студио** — Нелюбимая (2×)
+- **А-Студио** — Солдат любви
+- **А-Студио** — Стоп, ночь
+- **А-Студио** — Улетаю (3×)
+- **Аида Ведищева и Геннадий Нилов** — Пусть говорят
+- **Аквариум** — Город золотой
+- **Аквариум** — Город золотой (OST Асса)
+- **Аквариум** — Стаканы
+- **Алекса** — Где же ты (2×)
+- **Алекса** — Лунная тропа
+- **Александр Абдулов и Семён Фарада** — Уно моменто
+- **Александр Помидоров** — Цуд на Каляды
+- **Алексеев** — Пьяное солнце
+- **Алексей Шелыгин** — OST Бригада
+- **Алексин** — Страшная
+- **Алла Пугачёва** — Примадонна (2×)
+- **Алла Пугачёва и Максим Галкин** — Кафешка
+- **Анатолий Папанов** — Песня Водяного (OST Летучий корабль)
+- **Ангина** — Кому какое дело
+- **Анна Герман** — Один раз в год сады цветут
+- **Антитела** — Смотри в меня
+- **Аня Шаркунова** — Белый флаг
+- **Ариана** — Под испанским небом (2×)
+- **Ария** — Беспечный ангел
+- **Аркадий Укупник** — Я на тебе никогда не женюсь
+- **Артур Пирожков** — Алкоголичка
+- **Артур Пирожков** — Зацепила
+- **Артур Пирожков** — Чика (2×)
+- **Артём Пивоваров** — Кислород
+- **Банда** — Новые люди
+- **Банда** — Плачут небеса (2×)
+- **Белый орёл** — Потому что нельзя быть на свете красивой такой
+- **Битва экстрасенсов** — OST Битва экстрасенсов
+- **Блестящие** — Апельсиновый рай
+- **Братья Грим** — Ресницы
+- **Бутырка** — Какая осень в лагерях
+- **Валентина Толкунова** — Кабы не было зимы (OST Зима в Простоквашино) (2×)
+- **Валерий Леонтьев** — Казанова
+- **Валерий Леонтьев** — Кончайте, девочки
+- **Валерий Леонтьев и Лайма Вайкуле** — Вернисаж
+- **Валерий Меладзе и Валерия** — Не теряй меня
+- **Валерия** — Рига-Москва
+- **Валерия** — Таю
+- **Валерия Зверева** — Она
+- **Валерия Зверева** — Я взлетаю
+- **Верасы** — Любви прощальный бал
+- **Верасы** — Малиновка (2×)
+- **Верка Сердючка** — Dancing Lasha Tumbai
+- **Верка Сердючка** — Всё будет хорошо (3×)
+- **Верка Сердючка** — Горилка (OST Вечера на хуторе близ Диканьки)
+- **Верка Сердючка** — Новогодняя (3×)
+- **Верка Сердючка** — Новый год
+- **ВИА Гра** — Л.М.Л.
+- **ВИА Добры молодцы и Ольга Рождественская** — Песенка о снежинке
+- **Виктор Павлик** — Город зелёного цвета
+- **Виктория Дайнеко** — Я буду лучше
+- **Витя АК** — Азино три топора
+- **Влад Дарвин** — Три сестры
+- **Владимир Быстряков** — Деньги-деньги, дребеденьги (OST Остров сокровищ)
+- **Владимир Высоцкий** — Песня о друге
+- **Владимир Высоцкий** — Утренняя гимнастика
+- **Владимир Шаинский** — Мы начинаем КВН (OST КВН)
+- **Владимир Шаинский** — Песенка мамонтёнка (OST Мама для мамонтёнка)
+- **Владимир Шаинский** — Песенка Чебурашки (OST Чебурашка)
+- **Владимир Шаинский** — Песня Шапокляк (OST Крокодил Гена)
+- **Владимир Шаинский** — Улыбка (OST Крошка Енот)
+- **Владимир Шаинский** — Чунга-Чанга (OST Катерок)
+- **Владимир Юровский** — Песня паровозика (OST Паровозик из Ромашкова)
+- **Вопли Видоплясова** — Весна (2×)
+- **Вопли Видоплясова** — Танцы
+- **Вуншпунш** — OST Вуншпунш
+- **Гарик Кричевский** — Парикмахер
+- **Геннадий Гладков** — Я на солнышке лежу (OST Как Львёнок и Черепаха пели песню)
+- **Геркулес** — OST Геркулес
+- **Глюкоза** — Снег идёт (2×)
+- **Горячие головы** — Бананы лопала бомба
+- **Гостья из будущего (OST)** — Прекрасное далёко
+- **Группа Скриптонит** — 3x3
+- **Губка Боб Квадратные Штаны** — OST Губка Боб Квадратные Штаны
+- **Данко** — Малыш
+- **Данко** — Московская ночь
+- **Двенадцать месяцев** — Гори, гори ясно (OST Двенадцать месяцев)
+- **Девчата (OST)** — Хорошие девчата
+- **Децл** — Вечеринка (2×)
+- **Децл** — Мои слёзы, моя печаль
+- **Децл** — Слёзы
+- **Джарахов & Markul** — Я в моменте
+- **Джиган** — Надо подкачаться
+- **Дима Билан** — На берегу неба
+- **Дима Билан** — Я ночной хулиган
+- **Дима Билан** — Я так люблю тебя
+- **Динамит** — Я не забуду
+- **Дмитрий Колдун** — Work Your Magic
+- **Дмитрий Колдун** — Несерьёзно
+- **Дог-шоу** — OST Дог-шоу (Я и моя собака)
+- **Дюна** — Наш Борька — бабник
+- **Егор Крид** — Сердцеедка
+- **Жанна Рождественская** — Позвони мне, позвони (OST Карнавал)
+- **Жди меня** — OST Жди меня
+- **Женя Отрадная** — Уходи и дверь закрой
+- **Жил-был пёс** — OST Жил-был пёс
+- **Жить здорово!** — OST Жить здорово!
+- **Земфира** — Пьяный мачо
+- **Злата Огневич** — Gravity
+- **Золушка (OST)** — Добрый жук
+- **Иван Дорн** — Чики (OST Чики)
+- **Иван Дорн** — Ёлочка, ёлка — лесной аромат (OST Новогодняя сказка)
+- **Иван Канаев** — OST Кухня
+- **Ирина Аллегрова** — Войди в меня
+- **Ирина Аллегрова** — Младший лейтенант
+- **Ирина Аллегрова** — Привет, Андрей
+- **Ирина Аллегрова** — Угонщица
+- **Ирина Аллегрова** — Фотография 9×12 (2×)
+- **Кабаре-дуэт «Академия»** — Тома
+- **Кабаре-дуэт «Академия»** — Ту-ту-ту (2×)
+- **Карапузики** — Любовь повернулась ко мне задом
+- **Каста** — Вокруг шум (3×)
+- **Клара Румянова** — Какой чудесный день (OST Песенка мышонка)
+- **Клементия** — Сделай мне секс
+- **Константин Меладзе** — OST Вечера на хуторе близ Диканьки
+- **Корни** — С днём рождения, Вика
+- **Король и Шут** — Лесник (2×)
+- **Король и Шут** — Охотник
+- **Король и Шут** — Ром
+- **Котопёс** — OST Котопёс
+- **Кто хочет стать миллионером?** — OST Кто хочет стать миллионером?
+- **Кука** — По маленькой
+- **Лайма Вайкуле** — Акапулько
+- **Лариса Черникова** — Я люблю тебя, Дима
+- **Ласковый бык** — Пацаны, вы держите штаны
+- **Лолита** — Ориентация север
+- **Лолита** — Пошлю его на...
+- **ЛСП** — Бейби
+- **ЛСП** — Монетка
+- **ЛСП** — ОК
+- **ЛСП** — Тело
+- **Людмила Гурченко** — Хорошее настроение
+- **Ляпис Трубецкой** — Зорачкі
+- **МакSим** — Знаешь ли ты (2×)
+- **МакSим** — Мой рай (2×)
+- **Макс Барских** — Берега
+- **Макс Барских** — Моя любовь
+- **Макс Барских** — Туманы (2×)
+- **Максим Дунаевский** — Ветер перемен (OST Мэри Поппинс, до свидания)
+- **Максим Дунаевский** — Частушки Бабок-Ёжек (OST Летучий корабль)
+- **Малыш и Карлсон** — OST Малыш и Карлсон
+- **Марина Ланда и Сергей Васильев** — OST Смешарики
+- **Маша и Медведи** — Любочка (2×)
+- **Мигель** — Песня настоящего фаната Кайли Миноуг
+- **Микаэл Таривердиев** — OST Ирония судьбы, или С лёгким паром!
+- **Михаил Боярский** — Пора-пора-порадуемся (OST Д'Артаньян и три мушкетёра)
+- **Михаил Водяной** — На морском песочке
+- **Михаил Круг** — Владимирский централ (3×)
+- **Михаил Круг** — Жиган-лимон
+- **Модный приговор** — OST Модный приговор
+- **Молчат Дома** — Судно (Борис Рыжий)
+- **Моргенштерн** — Cristal & МОЁТ
+- **Моргенштерн & Элджей** — Cadillac
+- **Мумий Тролль** — Владивосток 2000
+- **Мумий Тролль** — Дельфины
+- **Мумий Тролль** — Доброе утро, планета!
+- **Мумий Тролль** — Морская капуста
+- **Мумий Тролль** — Невеста? (2×)
+- **Мумий Тролль** — С Новым годом, крошка! (2×)
+- **Мумий Тролль** — Утекай
+- **Мумий Тролль** — Фантастика
+- **Мурат Насыров** — Чёрный плащ (OST Чёрный плащ)
+- **Мэджикул** — Марфа
+- **Народная** — Два весёлых гуся
+- **Настя Каменских** — Elefante (2×)
+- **Наталья Ветлицкая** — Но только не говори мне
+- **Наталья Штурм** — Школьный роман
+- **Наутилус Помпилиус** — Гудбай, Америка (OST Брат 2)
+- **Наутилус Помпилиус** — Прощальное письмо
+- **Николай Басков** — Кармелита (OST Кармелита)
+- **Николай Караченцов** — Песня Пса (OST Пёс в сапогах)
+- **Николай Караченцов и Елена Шанина** — Я тебя никогда не забуду (OST Юнона и Авось)
+- **Новые приключения Винни-Пуха** — OST Новые приключения Винни-Пуха
+- **Ну, погоди!** — У попа была собака (OST Ну, погоди!)
+- **Нюша** — Воспоминание
+- **Нюша** — Вою на луну
+- **Нюша** — Цунами (2×)
+- **Нюша** — Это Новый год
+- **Океан Ельзи** — Без бою (2×)
+- **Океан Ельзи** — Обійми
+- **Океан Ельзи** — Там, де нас нема
+- **Океан Ельзи** — Я не здамся без бою
+- **Океан Ельзи** — Я так хочу (2×)
+- **Окна** — OST Окна
+- **Олег Табаков** — А я всё чаще замечаю (OST Зима в Простоквашино)
+- **Ольга Рождественская** — Песенка Красной Шапочки (OST Про Красную Шапочку)
+- **Ольга Рождественская и ВИА Добры молодцы** — Снежинка
+- **Ольга Серябкина** — Дядя Гена
+- **Орёл и решка** — OST Орёл и решка
+- **Оскар** — Мажь вазелином
+- **Оскар Фельцман / Большой детский хор** — Ёлочка, ёлка — лесной аромат (OST Новогодняя сказка)
+- **Отпетые мошенники** — Девушки бывают разные
+- **Павел Смеян** — 33 коровы
+- **Пара Нормальных** — Happy End
+- **Парк Горького** — Moscow Calling
+- **Пающие трусы feat. Сергей Зверев** — Девочки-сосульки
+- **Песняры** — Коляда
+- **Песняры** — Лявониха
+- **Песняры** — Молитва
+- **Подъём и Карина М** — Белые кораблики
+- **Покемон** — OST Покемон
+- **Поле чудес** — OST Поле чудес
+- **Попугай** — Зелёные лосины
+- **Потап и Настя** — У нас на районе
+- **Президент и Амазонка** — По морде чайником
+- **Приключения Буратино (OST)** — Бу-ра-ти-но!
+- **Прожекторперисхилтон** — OST Прожекторперисхилтон
+- **Прохор Шаляпин** — Проказница
+- **Пётр Чайковский** — Танец феи Драже (реклама M&M's)
+- **Пётр Чайковский** — Что наша жизнь? Игра! (OST Что? Где? Когда?)
+- **Рефлекс** — Танцы
+- **Руки Вверх!** — На 10 лет назад
+- **Руслана** — Дикие танцы
+- **Сам себе режиссёр** — Я всегда с собой беру видеокамеру (OST Сам себе режиссёр)
+- **Света** — А может нет, а может да
+- **Светлана Крючкова** — Чёрное и белое
+- **Сектор Газа** — 30 лет
+- **Сектор Газа** — Лирика
+- **Сектор Газа** — Новогодняя песня
+- **Сектор Газа** — Пора домой
+- **Сектор Газа** — Туман (2×)
+- **Сергей Бабкин** — Де би я
+- **Сергей Зверев** — Dolce & Gabbana
+- **Сергей Ковальский и Елена Кузьмина** — Кто в доме хозяин? (OST Кто в доме хозяин?)
+- **Сергей Лазарев** — Scream
+- **Сергей Пенкин** — Летом
+- **Сергей Прокофьев** — Танец рыцарей
+- **Слабое звено** — OST Слабое звено
+- **Слава Марлоу** — Ты горишь как огонь
+- **Сладкий сон** — На белом покрывале января
+- **София Ротару** — Белая зима (3×)
+- **Спокойной ночи, малыши!** — Спят усталые игрушки
+- **Стас Ярушин** — Zombie
+- **СТДК** — Вот лето пролетело
+- **Сто к одному** — OST Сто к одному
+- **Танцы Минус** — Город
+- **Танцы Минус** — Половинка
+- **Танцы Минус** — Цветы
+- **Танцы на ТНТ** — OST Танцы на ТНТ
+- **Тимати** — Не сходи с ума
+- **Тимати feat. DJ Dlee** — В клубе
+- **Тимати feat. Рекорд Оркестр** — Баклажан
+- **Тимон и Пумба** — Акуна Матата (OST Тимон и Пумба)
+- **Тос** — По стёклам хрущёвок
+- **Трофим** — Снегири
+- **ТТ** — Потерянный рай
+- **Уматурман** — Ночной дозор
+- **Уматурман** — Папины дочки (OST Папины дочки)
+- **Уматурман** — Прасковья
+- **Уматурман** — Проститься
+- **Фабрика звёзд** — С Новым годом!
+- **Филипп Киркоров** — Марина
+- **Филипп Киркоров** — Мышь
+- **Филипп Киркоров** — Огонь и вода
+- **Филипп Киркоров** — Снег
+- **Филипп Киркоров** — Цвет настроения синий
+- **Филипп Киркоров и Анастасия Стоцкая** — И ты скажешь
+- **Филипп Киркоров и Маша Распутина** — Роза чайная
+- **Филипп Киркоров и Николай Басков** — Ibiza
+- **Фэнтези** — Ты беременна (2×)
+- **Чип и Дейл спешат на помощь** — OST Чип и Дейл спешат на помощь
+- **Чёрный кофе** — Листья
+- **Штар** — Красное платье
+- **Эдуард Хиль** — Трус не играет в хоккей
+- **Элджей & Feduk** — Розовое вино (4×)
+- **Юлия Кова** — Бип-бип
+- **Юрий Антонов** — Мечта сбывается
+- **Юрий Антонов** — Под крышей дома твоего
+- **Юрий Титов** — Понарошку (2×)
+- **Юрий Чернавский** — Здравствуй, мальчик Бананан (OST Асса)
+- **Юрий Шатунов** — Детство
+- **Юрий Шатунов** — Забудь

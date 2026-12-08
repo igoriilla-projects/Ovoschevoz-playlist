@@ -1,0 +1,1724 @@
+[
+  {
+    "batch_num": 6,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_06.json",
+    "total_chars": 149787,
+    "videos": [
+      {
+        "index": 51,
+        "id": "Z2Sdk89UeKk",
+        "title": "Угадай песню из сериала / Очень странные дела и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/51_Z2Sdk89UeKk.txt"
+      },
+      {
+        "index": 52,
+        "id": "lnLiLH3LXro",
+        "title": "Хиты 2016 / УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/52_lnLiLH3LXro.txt"
+      },
+      {
+        "index": 54,
+        "id": "3SKQfwNtq14",
+        "title": "УГАДАЙ ПЕСНИ популярные в 2025 году за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/54_3SKQfwNtq14.txt"
+      },
+      {
+        "index": 56,
+        "id": "RU0T73pujHA",
+        "title": "Новогодний выпуск / УГАДАЙ ПЕСНЮ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/56_RU0T73pujHA.txt"
+      },
+      {
+        "index": 57,
+        "id": "92YK0mR6b-k",
+        "title": "Продолжи странную НОВОГОДНЮЮ ПЕСНЮ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/57_92YK0mR6b-k.txt"
+      },
+      {
+        "index": 58,
+        "id": "pcu8MldsTic",
+        "title": "УГАДАЙ ПЕСНЮ по ТЕКСТУ про зиму!",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/58_pcu8MldsTic.txt"
+      },
+      {
+        "index": 59,
+        "id": "XM6lnxziiPo",
+        "title": "РОК песни по КАВЕРУ / УГАДАЙ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/59_XM6lnxziiPo.txt"
+      },
+      {
+        "index": 61,
+        "id": "rMibtomXZHY",
+        "title": "Песни, которым стыдно подпевать / Угадай за 1 секунду / Rammstein и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/61_rMibtomXZHY.txt"
+      },
+      {
+        "index": 62,
+        "id": "WGzFI8B4QIs",
+        "title": "Хиты 80х / УГАДАЙ ПЕСНЮ НАОБОРОТ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/62_WGzFI8B4QIs.txt"
+      },
+      {
+        "index": 63,
+        "id": "nnYnRX0QWbA",
+        "title": "Медляки 2000х / УГАДАЙ ПЕСНЮ за 1 секунду / Бритни Спирс и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/63_nnYnRX0QWbA.txt"
+      },
+      {
+        "index": 64,
+        "id": "PZwChUIv4FQ",
+        "title": "УГАДАЙ ПЕСНЮ с аббревиатурой в названии за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/64_PZwChUIv4FQ.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 7,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_07.json",
+    "total_chars": 137457,
+    "videos": [
+      {
+        "index": 66,
+        "id": "5QirepxWQaw",
+        "title": "УГАДАЙ ПЕСНЮ по жуткому ТЕКСТУ!",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/66_5QirepxWQaw.txt"
+      },
+      {
+        "index": 67,
+        "id": "16bj0uQ44fU",
+        "title": "УГАДАЙ ПЕСНЮ по концовке / ХИТЫ 90х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/67_16bj0uQ44fU.txt"
+      },
+      {
+        "index": 68,
+        "id": "86qdGTCOCZY",
+        "title": "РОК 2000х \\ УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/68_86qdGTCOCZY.txt"
+      },
+      {
+        "index": 70,
+        "id": "IM4t2WZGdaw",
+        "title": "ПРОДОЛЖИ странную ПЕСНЮ / Овощевоз",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/70_IM4t2WZGdaw.txt"
+      },
+      {
+        "index": 72,
+        "id": "f4P0Qd91c_c",
+        "title": "ПЕСНИ на 10 разных ЯЗЫКАХ / УГАДАЙ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/72_f4P0Qd91c_c.txt"
+      },
+      {
+        "index": 73,
+        "id": "eUMvi1kQjPU",
+        "title": "УГАДАЙ ПЕСНЮ по одной букве / Miley Cyrus и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/73_eUMvi1kQjPU.txt"
+      },
+      {
+        "index": 74,
+        "id": "c2txYWL2IgU",
+        "title": "Угадай РОК ПЕСНЮ по ВСТУПЛЕНИЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/74_c2txYWL2IgU.txt"
+      },
+      {
+        "index": 76,
+        "id": "yLjeJ-Nqt9w",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / Зарубежные хиты 80-х / Мадонна и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/76_yLjeJ-Nqt9w.txt"
+      },
+      {
+        "index": 77,
+        "id": "rA7UbNwRSVw",
+        "title": "Угадай исполнителя по плохому рисунку",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/77_rA7UbNwRSVw.txt"
+      },
+      {
+        "index": 78,
+        "id": "jkAvoxouDYM",
+        "title": "Медляки 90х / УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/78_jkAvoxouDYM.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 8,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_08.json",
+    "total_chars": 141816,
+    "videos": [
+      {
+        "index": 79,
+        "id": "5VTcUZrZUwI",
+        "title": "УГАДАЙ ПЕСНЮ про танец",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/79_5VTcUZrZUwI.txt"
+      },
+      {
+        "index": 80,
+        "id": "6mBJy-xxwfc",
+        "title": "УГАДАЙ ПЕСНЮ по ТЕКСТУ о лете!",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/80_6mBJy-xxwfc.txt"
+      },
+      {
+        "index": 82,
+        "id": "YXiFWhw_JKk",
+        "title": "УГАДАЙ РОК песню по концовке",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/82_YXiFWhw_JKk.txt"
+      },
+      {
+        "index": 84,
+        "id": "-HBzgaffZZ8",
+        "title": "УГАДАЙ песню 2005 года за 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/84_-HBzgaffZZ8.txt"
+      },
+      {
+        "index": 85,
+        "id": "6suvjOodDLA",
+        "title": "УГАДАЙ ПЕСНЮ по звуку \"АГА\"",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/85_6suvjOodDLA.txt"
+      },
+      {
+        "index": 87,
+        "id": "WkpnyKQkn-o",
+        "title": "УГАДАЙ ПЕСНЮ 2000х по ТЕКСТУ!",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/87_WkpnyKQkn-o.txt"
+      },
+      {
+        "index": 88,
+        "id": "me3alex_uJQ",
+        "title": "УГАДАЙ МУЛЬТФИЛЬМ 2010х по песне за 1 секунду.",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/88_me3alex_uJQ.txt"
+      },
+      {
+        "index": 89,
+        "id": "tMT8kBMgHbo",
+        "title": "УГАДАЙ ПЕСНЮ по МЕТАЛ каверу",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/89_tMT8kBMgHbo.txt"
+      },
+      {
+        "index": 91,
+        "id": "h5cDothY5WU",
+        "title": "ПРОДОЛЖИ странную ПЕСНЮ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/91_h5cDothY5WU.txt"
+      },
+      {
+        "index": 93,
+        "id": "XKknjH812ME",
+        "title": "Хиты 70х / УГАДАЙ ПЕСНЮ по ВСТУПЛЕНИЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/93_XKknjH812ME.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 9,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_09.json",
+    "total_chars": 148431,
+    "videos": [
+      {
+        "index": 94,
+        "id": "1cS1TFQR_Nw",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / 1985",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/94_1cS1TFQR_Nw.txt"
+      },
+      {
+        "index": 95,
+        "id": "DLvowvXLXYU",
+        "title": "УГАДАЙ РОК ПЕСНЮ НАОБОРОТ / Король и Шут и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/95_DLvowvXLXYU.txt"
+      },
+      {
+        "index": 96,
+        "id": "kpmzbd9_HZ4",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / Румынские хиты / INNA и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/96_kpmzbd9_HZ4.txt"
+      },
+      {
+        "index": 98,
+        "id": "WGkt8Nob5oc",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / 2015 / Джастин Бибер и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/98_WGkt8Nob5oc.txt"
+      },
+      {
+        "index": 100,
+        "id": "pIcjxpsL6R8",
+        "title": "УГАДАЙ музыканта в кино!",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/100_pIcjxpsL6R8.txt"
+      },
+      {
+        "index": 101,
+        "id": "imroysO8Hh0",
+        "title": "Песни, которым стыдно подпевать / Угадай за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/101_imroysO8Hh0.txt"
+      },
+      {
+        "index": 103,
+        "id": "8kLFGfJE7ZU",
+        "title": "Хиты 80х / УГАДАЙ ПЕСНЮ по ВСТУПЛЕНИЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/103_8kLFGfJE7ZU.txt"
+      },
+      {
+        "index": 104,
+        "id": "1k7TxpnkSSo",
+        "title": "ПЕСНИ на 10 разных ЯЗЫКАХ / УГАДАЙ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/104_1k7TxpnkSSo.txt"
+      },
+      {
+        "index": 105,
+        "id": "1bqIoGtw578",
+        "title": "Медляки 2000х / УГАДАЙ ПЕСНЮ за 1 секунду / Юрий Шатунов и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/105_1bqIoGtw578.txt"
+      },
+      {
+        "index": 106,
+        "id": "SdKugj217Cs",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / 1995 / Леонид Агутин и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/106_SdKugj217Cs.txt"
+      },
+      {
+        "index": 107,
+        "id": "Wc_UH_bh8H4",
+        "title": "Угадай песню ПО ЭМОДЗИ / Песни про женщин",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/107_Wc_UH_bh8H4.txt"
+      },
+      {
+        "index": 110,
+        "id": "E5R_FI-t-cE",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / ДУЭТЫ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/110_E5R_FI-t-cE.txt"
+      },
+      {
+        "index": 111,
+        "id": "j0iemrNPmB0",
+        "title": "Угадай песню за 1 секунду – кошачий выпуск 🐱",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/111_j0iemrNPmB0.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 10,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_10.json",
+    "total_chars": 147432,
+    "videos": [
+      {
+        "index": 112,
+        "id": "q3aGhzs_QAc",
+        "title": "УГАДАЙ ПЕСНЮ по 1 слову \"ЛЮБОВЬ\" / 14 февраля",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/112_q3aGhzs_QAc.txt"
+      },
+      {
+        "index": 113,
+        "id": "RIpLehTN540",
+        "title": "Музыканты в кино. УГАДАЙ ИСПОЛНИТЕЛЯ.",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/113_RIpLehTN540.txt"
+      },
+      {
+        "index": 114,
+        "id": "dzX4Ncgjivs",
+        "title": "УГАДАЙ РОК песню по концовке",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/114_dzX4Ncgjivs.txt"
+      },
+      {
+        "index": 115,
+        "id": "Gkb27I-xkgw",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / 2005 / Moby и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/115_Gkb27I-xkgw.txt"
+      },
+      {
+        "index": 116,
+        "id": "DrSygpt2btQ",
+        "title": "УГАДАЙ ПЕСНЮ из НОВОГОДНЕГО фильма",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/116_DrSygpt2btQ.txt"
+      },
+      {
+        "index": 117,
+        "id": "xPdKJDt38VY",
+        "title": "Новогодний Овощевоз / УГАДАЙ ПЕСНЮ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/117_xPdKJDt38VY.txt"
+      },
+      {
+        "index": 118,
+        "id": "7pgKnsqHV2Q",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / Караоке хиты",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/118_7pgKnsqHV2Q.txt"
+      },
+      {
+        "index": 119,
+        "id": "ovkCUr5shAw",
+        "title": "Песни, которым стыдно подпевать",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/119_ovkCUr5shAw.txt"
+      },
+      {
+        "index": 120,
+        "id": "FbHWC6-iiSo",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду хиты 2024",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/120_FbHWC6-iiSo.txt"
+      },
+      {
+        "index": 121,
+        "id": "fRvqKZcjlL4",
+        "title": "УГАДАЙ РОК ПЕСНЮ за 1 секунду (1970 - 2020х)",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/121_fRvqKZcjlL4.txt"
+      },
+      {
+        "index": 122,
+        "id": "LuajXzHP7DY",
+        "title": "УГАДАЙ ПЕСНЮ по соло на саксофоне",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/122_LuajXzHP7DY.txt"
+      },
+      {
+        "index": 123,
+        "id": "Q9ExjPIJcyg",
+        "title": "УГАДАЙ СЕРИАЛ 2000х по саундтреку за 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/123_Q9ExjPIJcyg.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 11,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_11.json",
+    "total_chars": 144831,
+    "videos": [
+      {
+        "index": 124,
+        "id": "DgtQRwPUi28",
+        "title": "УГАДАЙ ПЕСНЮ по МЕТАЛ каверу на зарубежные хиты",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/124_DgtQRwPUi28.txt"
+      },
+      {
+        "index": 125,
+        "id": "72xBvqQj3Aw",
+        "title": "УГАДАЙ ПЕСНЮ по 1 слову / плейлист на хэллоуин / Король и Шут и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/125_72xBvqQj3Aw.txt"
+      },
+      {
+        "index": 126,
+        "id": "19Undkw-BI0",
+        "title": "УГАДАЙ ПЕСНЮ 1984 за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/126_19Undkw-BI0.txt"
+      },
+      {
+        "index": 127,
+        "id": "xr2x2yhcZ28",
+        "title": "Саша Лонгплей против Лизы Овощевоз. Песни от подписчиков.",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/127_xr2x2yhcZ28.txt"
+      },
+      {
+        "index": 128,
+        "id": "4J6CsSkYo8Q",
+        "title": "Хиты 90х / УГАДАЙ ПЕСНЮ по ВСТУПЛЕНИЮ за 1 секунду / Oasis и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/128_4J6CsSkYo8Q.txt"
+      },
+      {
+        "index": 129,
+        "id": "Rox8-70e3ME",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / исполнители на букву Д",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/129_Rox8-70e3ME.txt"
+      },
+      {
+        "index": 130,
+        "id": "Jj8VRRE5cuk",
+        "title": "УГАДАЙ РОК ПЕСНЮ ПО ЭМОДЗИ / Linkin Park и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/130_Jj8VRRE5cuk.txt"
+      },
+      {
+        "index": 131,
+        "id": "yMUaimUJayw",
+        "title": "УГАДАЙ ПЕСНЮ на \"ТРИ буквы\" / Rihanna и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/131_yMUaimUJayw.txt"
+      },
+      {
+        "index": 132,
+        "id": "Fo68IIyzPBc",
+        "title": "УГАДАЙ ПЕСНЮ по гитарному соло / Red Hot Chili Peppers и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/132_Fo68IIyzPBc.txt"
+      },
+      {
+        "index": 133,
+        "id": "JJs23CT39YA",
+        "title": "\"Плохие\" песни / УГАДАЙ за 1 секунду / Билли Айлиш и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/133_JJs23CT39YA.txt"
+      },
+      {
+        "index": 134,
+        "id": "iCBPUpIvx8Q",
+        "title": "Хиты 80х в 8-бит / УГАДАЙ ПЕСНЮ за 1 секунду / Bon Jovi и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/134_iCBPUpIvx8Q.txt"
+      },
+      {
+        "index": 135,
+        "id": "i8tiAfM3jZo",
+        "title": "Рок-баллады / УГАДАЙ ПЕСНЮ за 1 секунду / Metallica и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/135_i8tiAfM3jZo.txt"
+      },
+      {
+        "index": 136,
+        "id": "mYPue8xZj2Q",
+        "title": "УГАДАЙ ПЕСНЮ ПО КЛИПУ / Хиты 2010х / Rammstein и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/136_mYPue8xZj2Q.txt"
+      },
+      {
+        "index": 137,
+        "id": "lLrE23dfkjA",
+        "title": "УГАДАЙ ПЕСНЮ 2000х по ВСТУПЛЕНИЮ за 1 секунду / Linkin Park  и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/137_lLrE23dfkjA.txt"
+      },
+      {
+        "index": 138,
+        "id": "QCAMoxp0tw0",
+        "title": "ПРОДОЛЖИ странную ПЕСНЮ / Овощевоз",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/138_QCAMoxp0tw0.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 12,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_12.json",
+    "total_chars": 137889,
+    "videos": [
+      {
+        "index": 139,
+        "id": "Z5S995Pf3Hc",
+        "title": "УГАДАЙ ПЕСНЮ из фильма",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/139_Z5S995Pf3Hc.txt"
+      },
+      {
+        "index": 140,
+        "id": "ci_bA_plDtQ",
+        "title": "Зарубежные хиты 2000х / УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/140_ci_bA_plDtQ.txt"
+      },
+      {
+        "index": 141,
+        "id": "MR-yLer8Zrs",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / исполнители на букву В",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/141_MR-yLer8Zrs.txt"
+      },
+      {
+        "index": 142,
+        "id": "qCxkC7651q8",
+        "title": "УГАДАЙ ПЕСНЮ по диалогу из нее / Егор Крид и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/142_qCxkC7651q8.txt"
+      },
+      {
+        "index": 143,
+        "id": "W5_-07ugUH0",
+        "title": "ПЕСНИ 2014 года / УГАДАЙ за 1 секунду / Нюша и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/143_W5_-07ugUH0.txt"
+      },
+      {
+        "index": 144,
+        "id": "amE-ualfbes",
+        "title": "ПЕСНИ группы КИНО / Угадай ЗА 1 СЕКУНДУ по каверу / Виктор Цой",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/144_amE-ualfbes.txt"
+      },
+      {
+        "index": 145,
+        "id": "sCP_KXqVmfo",
+        "title": "\"Хорошие\" ПЕСНИ / УГАДАЙ за 1 секунду / David Guetta и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/145_sCP_KXqVmfo.txt"
+      },
+      {
+        "index": 146,
+        "id": "HFZzEUBFh7o",
+        "title": "Песни БЕЗ припева / УГАДАЙ за 1 секунду / Queen и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/146_HFZzEUBFh7o.txt"
+      },
+      {
+        "index": 147,
+        "id": "fac5oOBfMYs",
+        "title": "УГАДАЙ СЕРИАЛ 2010х по саундтреку за 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/147_fac5oOBfMYs.txt"
+      },
+      {
+        "index": 148,
+        "id": "YsGzDudy_48",
+        "title": "УГАДАЙ ПЕСНЮ ПО ЭМОДЗИ / Хиты 80х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/148_YsGzDudy_48.txt"
+      },
+      {
+        "index": 149,
+        "id": "23TtvNRJ6Vw",
+        "title": "Кавер популярнее оригинала / УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/149_23TtvNRJ6Vw.txt"
+      },
+      {
+        "index": 150,
+        "id": "BxVjBFfVWkE",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / 2004 / Eminem и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/150_BxVjBFfVWkE.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 13,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_13.json",
+    "total_chars": 147447,
+    "videos": [
+      {
+        "index": 151,
+        "id": "ooYQVbC5bks",
+        "title": "ПРОДОЛЖИ странную ПЕСНЮ / Овощевоз",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/151_ooYQVbC5bks.txt"
+      },
+      {
+        "index": 152,
+        "id": "oZ-Oq_I83-0",
+        "title": "УГАДАЙ ПЕСНЮ по СМЕХУ / Metallica и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/152_oZ-Oq_I83-0.txt"
+      },
+      {
+        "index": 153,
+        "id": "Zm5FaWSB11I",
+        "title": "РОК песни по КАВЕРУ / УГАДАЙ за 1 секунду / Nirvana и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/153_Zm5FaWSB11I.txt"
+      },
+      {
+        "index": 154,
+        "id": "DLTAZcZWyeE",
+        "title": "Исполнители одного хита / УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/154_DLTAZcZWyeE.txt"
+      },
+      {
+        "index": 155,
+        "id": "KiraV4SBeMA",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / 8 марта! / песни про женщин",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/155_KiraV4SBeMA.txt"
+      },
+      {
+        "index": 156,
+        "id": "79TysSVTQgc",
+        "title": "УГАДАЙ ПЕСНЮ по 1 слову \"ВЕСНА\" / Михаил Круг и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/156_79TysSVTQgc.txt"
+      },
+      {
+        "index": 157,
+        "id": "_c43VLGiAEw",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду /1994 / The Prodigy и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/157__c43VLGiAEw.txt"
+      },
+      {
+        "index": 158,
+        "id": "Ot_Fqa3qtto",
+        "title": "УГАДАЙ ФИЛЬМЫ 2000х по саундтреку за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/158_Ot_Fqa3qtto.txt"
+      },
+      {
+        "index": 159,
+        "id": "npPi3sGGQV8",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / песни о любви / 14 февраля",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/159_npPi3sGGQV8.txt"
+      },
+      {
+        "index": 160,
+        "id": "Wu8dBdADrn4",
+        "title": "УГАДАЙ ПЕСНЮ по одной букве / Бритни Спирс и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/160_Wu8dBdADrn4.txt"
+      },
+      {
+        "index": 161,
+        "id": "Mqug77aeek0",
+        "title": "Зарубежный рок 2000х \\ УГАДАЙ ПЕСНЮ за 1 секунду \\ Radiohead и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/161_Mqug77aeek0.txt"
+      },
+      {
+        "index": 162,
+        "id": "ia4izH9Yw0c",
+        "title": "Семен против участников Овощевоз / УГАДАЙ ПЕСНЮ за 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/162_ia4izH9Yw0c.txt"
+      },
+      {
+        "index": 163,
+        "id": "x7_x9EqYzeQ",
+        "title": "УГАДАЙ ПЕСНЮ по концовке / хиты 80х / Юрий Шатунов и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/163_x7_x9EqYzeQ.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 14,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_14.json",
+    "total_chars": 149164,
+    "videos": [
+      {
+        "index": 164,
+        "id": "QzsrA6Ay4-g",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / исполнители на букву Б / 2000е",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/164_QzsrA6Ay4-g.txt"
+      },
+      {
+        "index": 165,
+        "id": "9isI3IIaPGk",
+        "title": "УГАДАЙ музыканта по детской фотографии / Бритни Спирс и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/165_9isI3IIaPGk.txt"
+      },
+      {
+        "index": 166,
+        "id": "R9xAUk1ribU",
+        "title": "Новогодний Овощевоз / УГАДАЙ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/166_R9xAUk1ribU.txt"
+      },
+      {
+        "index": 167,
+        "id": "hmf9-2HB8nc",
+        "title": "УГАДАЙ ПЕСНЮ ПО ЭМОДЗИ \\ новогодние и зимние песни",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/167_hmf9-2HB8nc.txt"
+      },
+      {
+        "index": 168,
+        "id": "_B_n1e1pAiI",
+        "title": "УГАДАЙ ПЕСНЮ по звуку \"ЛА-ЛА-ЛА\"",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/168__B_n1e1pAiI.txt"
+      },
+      {
+        "index": 169,
+        "id": "q8pPd1wMDww",
+        "title": "УГАДАЙ ПЕСНЮ по пению Ксюши - Мужские группы 2000х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/169_q8pPd1wMDww.txt"
+      },
+      {
+        "index": 170,
+        "id": "4_IwzQiX-Pc",
+        "title": "УГАДАЙ ПЕСНЮ / Овощевозу 5 лет!",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/170_4_IwzQiX-Pc.txt"
+      },
+      {
+        "index": 171,
+        "id": "0czcZtHHUZg",
+        "title": "Песни, которым стыдно подпевать/ зашквар 90х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/171_0czcZtHHUZg.txt"
+      },
+      {
+        "index": 172,
+        "id": "_3Fwh8dQJe8",
+        "title": "Влад против участников Овощевоз / УГАДАЙ ПЕСНЮ за 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/172__3Fwh8dQJe8.txt"
+      },
+      {
+        "index": 173,
+        "id": "A01p3-BPWkk",
+        "title": "УГАДАЙ МУЛЬТФИЛЬМ по песне за 1 секунду.",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/173_A01p3-BPWkk.txt"
+      },
+      {
+        "index": 174,
+        "id": "-PAdTwAZ8KA",
+        "title": "УГАДАЙ за 1 секунду / Песни с бессмысленными названиями",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/174_-PAdTwAZ8KA.txt"
+      },
+      {
+        "index": 175,
+        "id": "VOnKp-P3mx4",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду  /1983 / Пол Маккартни и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/175_VOnKp-P3mx4.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 15,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_15.json",
+    "total_chars": 146358,
+    "videos": [
+      {
+        "index": 176,
+        "id": "jXxlNB-IPWA",
+        "title": "ПРОДОЛЖИ дурацкую ПЕСНЮ / Овощевоз",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/176_jXxlNB-IPWA.txt"
+      },
+      {
+        "index": 177,
+        "id": "QrDwUy9MZ2Q",
+        "title": "УГАДАЙ ПЕСНЮ по страшному клипу / плейлист на Хэллоуин",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/177_QrDwUy9MZ2Q.txt"
+      },
+      {
+        "index": 178,
+        "id": "CHBkD4_nQDg",
+        "title": "УГАДАЙ ПЕСНЮ по звуку \"АГА\"",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/178_CHBkD4_nQDg.txt"
+      },
+      {
+        "index": 179,
+        "id": "9bwfAKDWPes",
+        "title": "УГАДАЙ ПЕСНЮ по 1 слову / Саша Лонгплей",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/179_9bwfAKDWPes.txt"
+      },
+      {
+        "index": 180,
+        "id": "8KufgONthWs",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / исполнители на букву А / 2000е",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/180_8KufgONthWs.txt"
+      },
+      {
+        "index": 181,
+        "id": "zE39xyTAPWs",
+        "title": "УГАДАЙ за 1 секунду / Песни, популярные в Тик Ток и Instagram / Taylor Swift и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/181_zE39xyTAPWs.txt"
+      },
+      {
+        "index": 182,
+        "id": "OgQEjdxGaXQ",
+        "title": "Хиты 80х / УГАДАЙ ПЕСНЮ НАОБОРОТ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/182_OgQEjdxGaXQ.txt"
+      },
+      {
+        "index": 183,
+        "id": "wZqr3WDS9Gc",
+        "title": "УГАДАЙ СЕРИАЛ 2000 по саундтреку за 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/183_wZqr3WDS9Gc.txt"
+      },
+      {
+        "index": 184,
+        "id": "xmVKsq3_kb0",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду /кто поет кавер и оригинал / Muse и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/184_xmVKsq3_kb0.txt"
+      },
+      {
+        "index": 185,
+        "id": "tyW15KCvPoM",
+        "title": "УГАДАЙ ПЕСНЮ ПО КЛИПУ / Хиты 2000х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/185_tyW15KCvPoM.txt"
+      },
+      {
+        "index": 186,
+        "id": "mTgTNQKh8sg",
+        "title": "УГАДАЙ ПЕСНЮ по концовке / зарубежные хиты 90х / Red Hot Chili Peppers и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/186_mTgTNQKh8sg.txt"
+      },
+      {
+        "index": 187,
+        "id": "G1eeNOD-suw",
+        "title": "ПРОДОЛЖИ странную ПЕСНЮ / Овощевоз",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/187_G1eeNOD-suw.txt"
+      },
+      {
+        "index": 188,
+        "id": "k671djNQO54",
+        "title": "РОК на русском языке 2010х / УГАДАЙ ПЕСНЮ за 1 секунду  / Король и Шут и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/188_k671djNQO54.txt"
+      },
+      {
+        "index": 189,
+        "id": "WLFcO0Gaat4",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / самые популярные песни в мире / Майкл Джексон и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/189_WLFcO0Gaat4.txt"
+      },
+      {
+        "index": 190,
+        "id": "tEouS8BJ7Mw",
+        "title": "Песни, которым стыдно подпевать/ зашквар 2000х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/190_tEouS8BJ7Mw.txt"
+      },
+      {
+        "index": 191,
+        "id": "7jbRQW4MRRo",
+        "title": "УГАДАЙ ПЕСНЮ по концовке / зарубежные хиты 2010х / Дуа Липа и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/191_7jbRQW4MRRo.txt"
+      },
+      {
+        "index": 192,
+        "id": "PNZnq39B9vQ",
+        "title": "Саша Лонгплей против Влада Овощевоз / Угадай за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/192_PNZnq39B9vQ.txt"
+      },
+      {
+        "index": 193,
+        "id": "tF7CMNy_yQk",
+        "title": "УГАДАЙ ПЕСНЮ по звуку \"НА-НА-НА\"",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/193_tF7CMNy_yQk.txt"
+      },
+      {
+        "index": 194,
+        "id": "hkQRw25086Y",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / плейлист Влада / Летов и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/194_hkQRw25086Y.txt"
+      },
+      {
+        "index": 195,
+        "id": "i_2yPZdzpjo",
+        "title": "УГАДАЙ ПЕСНЮ по одной букве / Lady Gaga и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/195_i_2yPZdzpjo.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 16,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_16.json",
+    "total_chars": 121101,
+    "videos": [
+      {
+        "index": 196,
+        "id": "fc9NEk8AQUU",
+        "title": "Песни, которые НИКТО НЕ УГАДАЛ / угадай за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/196_fc9NEk8AQUU.txt"
+      },
+      {
+        "index": 197,
+        "id": "zZB8g64C-Q0",
+        "title": "Хиты 90х / УГАДАЙ ПЕСНЮ НАОБОРОТ / Цой и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/197_zZB8g64C-Q0.txt"
+      },
+      {
+        "index": 198,
+        "id": "jYb_eBwaURE",
+        "title": "УГАДАЙ ПЕСНЮ по звуку \"ЛА-ЛА-ЛА\"",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/198_jYb_eBwaURE.txt"
+      },
+      {
+        "index": 199,
+        "id": "MBl6wUqQasE",
+        "title": "Зарубежные хиты 70-х \\ УГАДАЙ ПЕСНЮ за 1 секунду \\ The Doors  и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/199_MBl6wUqQasE.txt"
+      },
+      {
+        "index": 200,
+        "id": "4DkXE26NO5c",
+        "title": "УГАДАЙ ФИЛЬМ по саундтреку за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/200_4DkXE26NO5c.txt"
+      },
+      {
+        "index": 201,
+        "id": "aMDx8iJwuaA",
+        "title": "Песни, которым стыдно подпевать/ зашквар 90х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/201_aMDx8iJwuaA.txt"
+      },
+      {
+        "index": 202,
+        "id": "JDSgJJkunyY",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду  \\2003 \\ Linkin Park и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/202_JDSgJJkunyY.txt"
+      },
+      {
+        "index": 203,
+        "id": "h-POlnnTIU0",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду  \\ зарубежные хиты 2022-2023",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/203_h-POlnnTIU0.txt"
+      },
+      {
+        "index": 204,
+        "id": "ZLNbo3Qe1Fo",
+        "title": "УГАДАЙ ПЕСНЮ по концовке / зарубежные хиты 2000х / Gorillaz и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/204_ZLNbo3Qe1Fo.txt"
+      },
+      {
+        "index": 205,
+        "id": "8gYBPCVuMP4",
+        "title": "УГАДАЙ ПЕСНЮ с ЕВРОВИДЕНИЯ по каверу за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/205_8gYBPCVuMP4.txt"
+      },
+      {
+        "index": 206,
+        "id": "M5uOCMqeN98",
+        "title": "УГАДАЙ ПЕСНЮ ПО ЭМОДЗИ \\ Король и Шут",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/206_M5uOCMqeN98.txt"
+      },
+      {
+        "index": 207,
+        "id": "1wFigMrITz8",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду  \\1993 \\ Леонтьев и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/207_1wFigMrITz8.txt"
+      },
+      {
+        "index": 208,
+        "id": "Fdu7hCw_FtI",
+        "title": "Песни с женскими именами \\ УГАДАЙ ПЕСНЮ за 1 секунду \\ Меладзе и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/208_Fdu7hCw_FtI.txt"
+      },
+      {
+        "index": 209,
+        "id": "Aw9YS-7rENI",
+        "title": "Рок 80х \\ УГАДАЙ ПЕСНЮ за 1 секунду \\ Bon Jovi и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/209_Aw9YS-7rENI.txt"
+      },
+      {
+        "index": 210,
+        "id": "iOeNY8RhCyU",
+        "title": "Саша Лонгплей против Лизы Овощевоз / Угадай за 1 секунду песни от зрителей",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/210_iOeNY8RhCyU.txt"
+      },
+      {
+        "index": 211,
+        "id": "BKblx9_SlPI",
+        "title": "УГАДАЙ ПЕСНЮ ПО СЛОВУ/ песни о любви / Beyonce и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/211_BKblx9_SlPI.txt"
+      },
+      {
+        "index": 212,
+        "id": "xgmvSJhfgmk",
+        "title": "УГАДАЙ МУЛЬТФИЛЬМ по песне за 1 секунду / саундтреки",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/212_xgmvSJhfgmk.txt"
+      },
+      {
+        "index": 213,
+        "id": "oaZ2ITYtwmc",
+        "title": "Популярные рингтоны 2000х / УГАДАЙ ЗА 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/213_oaZ2ITYtwmc.txt"
+      },
+      {
+        "index": 214,
+        "id": "TfoB4CSAUbY",
+        "title": "Хиты в 8-бит / УГАДАЙ ПЕСНЮ за 1 секунду / Queen и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/214_TfoB4CSAUbY.txt"
+      },
+      {
+        "index": 215,
+        "id": "9GJRWcIwMww",
+        "title": "УГАДАЙ советский ФИЛЬМ по песне за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/215_9GJRWcIwMww.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 17,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_17.json",
+    "total_chars": 147871,
+    "videos": [
+      {
+        "index": 216,
+        "id": "VfKcr7_cgwc",
+        "title": "УГАДАЙ ПЕСНЮ / Зимние хиты / новогодний выпуск",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/216_VfKcr7_cgwc.txt"
+      },
+      {
+        "index": 217,
+        "id": "5vx2hjzwPoE",
+        "title": "Дискотека 80х / УГАДАЙ ПЕСНЮ / Modern Talking и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/217_5vx2hjzwPoE.txt"
+      },
+      {
+        "index": 218,
+        "id": "huqiXnMGEkU",
+        "title": "УГАДАЙ ПЕСНЮ / Дети поют / Мировые хиты",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/218_huqiXnMGEkU.txt"
+      },
+      {
+        "index": 219,
+        "id": "_DOrzb-kHDE",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / МЕТАЛ / Slipknot и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/219__DOrzb-kHDE.txt"
+      },
+      {
+        "index": 220,
+        "id": "oaEBaR8XBCM",
+        "title": "УГАДАЙ КЛИП по кадру / Ярик против зрителей",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/220_oaEBaR8XBCM.txt"
+      },
+      {
+        "index": 221,
+        "id": "hMcJlSACePw",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / Исполнитель с цветом в названии / Pink Floyd и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/221_hMcJlSACePw.txt"
+      },
+      {
+        "index": 222,
+        "id": "Ufx6pv99LLA",
+        "title": "Хиты 90х / УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/222_Ufx6pv99LLA.txt"
+      },
+      {
+        "index": 223,
+        "id": "yEPcVU8mfKE",
+        "title": "Лиза Овощевоз против участников / УГАДАЙ ПЕСНЮ за 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/223_yEPcVU8mfKE.txt"
+      },
+      {
+        "index": 224,
+        "id": "GtC_4T7Bclg",
+        "title": "Мировые хиты в 8-бит / УГАДАЙ ПЕСНЮ за 1 секунду / Rammstein и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/224_GtC_4T7Bclg.txt"
+      },
+      {
+        "index": 225,
+        "id": "tC9tdwexZRQ",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду /кто поет кавер и оригинал / Мэрилин Мэнсон и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/225_tC9tdwexZRQ.txt"
+      },
+      {
+        "index": 226,
+        "id": "X0h83oosmr0",
+        "title": "УГАДАЙ ПЕСНЮ НАОБОРОТ / хиты 2010х / XXXTentacion и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/226_X0h83oosmr0.txt"
+      },
+      {
+        "index": 227,
+        "id": "mG3y4NkOkAE",
+        "title": "Вспомни песню по слову за 10 секунд. Влад vs Яна.",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/227_mG3y4NkOkAE.txt"
+      },
+      {
+        "index": 228,
+        "id": "iRJh1V2_gKo",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / цвета в названии / Ласковый май и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/228_iRJh1V2_gKo.txt"
+      },
+      {
+        "index": 229,
+        "id": "Wa-ACAv0V9s",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / плейлист на хэллоуин / Король и Шут и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/229_Wa-ACAv0V9s.txt"
+      },
+      {
+        "index": 230,
+        "id": "rPFcnlNWOQA",
+        "title": "Латиноамериканские исполнители / УГАДАЙ ПЕСНЮ за 1 секунду / Рики Мартин и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/230_rPFcnlNWOQA.txt"
+      },
+      {
+        "index": 231,
+        "id": "5KviXFo1hsQ",
+        "title": "УГАДАЙ ПЕСНЮ по соло на саксофоне / Pink Floyd и другие / зарубежные хиты",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/231_5KviXFo1hsQ.txt"
+      },
+      {
+        "index": 232,
+        "id": "Xfi4LB_y32Y",
+        "title": "Песни, которые все слышали, но не знают названия / УГАДАЙ ПЕСНЮ за 1 секунду исполнители одного хита",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/232_Xfi4LB_y32Y.txt"
+      },
+      {
+        "index": 233,
+        "id": "9MO04vCGDmo",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / песни с числами в названии",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/233_9MO04vCGDmo.txt"
+      },
+      {
+        "index": 234,
+        "id": "tw5VsWggra0",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду \\ Зарубежные хиты 80-х \\ Дэвид Боуи и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/234_tw5VsWggra0.txt"
+      },
+      {
+        "index": 235,
+        "id": "NmNmiatIsxk",
+        "title": "УГАДАЙ ПЕСНЮ по одной букве / Queen и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/235_NmNmiatIsxk.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 18,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_18.json",
+    "total_chars": 145131,
+    "videos": [
+      {
+        "index": 236,
+        "id": "wxB8n5don6A",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду \\ песни про осень\\ ДДТ и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/236_wxB8n5don6A.txt"
+      },
+      {
+        "index": 237,
+        "id": "6i3ARSzfOVY",
+        "title": "УГАДАЙ ПЕСНЮ по МЕТАЛ каверу / зарубежные хиты",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/237_6i3ARSzfOVY.txt"
+      },
+      {
+        "index": 238,
+        "id": "X2p0gkuIQtU",
+        "title": "Популярные рингтоны / УГАДАЙ ЗА 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/238_X2p0gkuIQtU.txt"
+      },
+      {
+        "index": 239,
+        "id": "InsmJVyj2qY",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду \\ 2012 \\ Lana del Rey и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/239_InsmJVyj2qY.txt"
+      },
+      {
+        "index": 240,
+        "id": "PIyTFxzv6lc",
+        "title": "Угадай ПЕСНЮ по каверу и ФИЛЬМ на Чешском!",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/240_PIyTFxzv6lc.txt"
+      },
+      {
+        "index": 241,
+        "id": "9LYUqkhpy-U",
+        "title": "УГАДАЙ ПЕСНЮ по гитарному соло / Metallica и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/241_9LYUqkhpy-U.txt"
+      },
+      {
+        "index": 242,
+        "id": "P989rqYsUUA",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / плодово-ягодный выпуск / Цой и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/242_P989rqYsUUA.txt"
+      },
+      {
+        "index": 243,
+        "id": "gBsBWsLbKak",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / географический выпуск",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/243_gBsBWsLbKak.txt"
+      },
+      {
+        "index": 244,
+        "id": "B0UVAyTBtzE",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / ПАНК / Король и Шут и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/244_B0UVAyTBtzE.txt"
+      },
+      {
+        "index": 245,
+        "id": "nmdZPwivH7M",
+        "title": "Угадай песню по Google переводу",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/245_nmdZPwivH7M.txt"
+      },
+      {
+        "index": 246,
+        "id": "ZtAPERTp9X8",
+        "title": "Саша Лонгплей против зрителей 2 / УГАДАЙ ПЕСНЮ за 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/246_ZtAPERTp9X8.txt"
+      },
+      {
+        "index": 247,
+        "id": "iEnboBWK6kI",
+        "title": "УГАДАЙ ПЕСНЮ ПО СЛОВУ/ Летние хиты / Гарри Стайлс и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/247_iEnboBWK6kI.txt"
+      },
+      {
+        "index": 248,
+        "id": "FCFi33SEpFs",
+        "title": "Хиты 2000х / УГАДАЙ ПЕСНЮ за 1 секунду / Бритни Спирс и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/248_FCFi33SEpFs.txt"
+      },
+      {
+        "index": 249,
+        "id": "JePTCbsJI-A",
+        "title": "УГАДАЙ ПЕСНЮ ПО КЛИПУ / Хиты 80х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/249_JePTCbsJI-A.txt"
+      },
+      {
+        "index": 250,
+        "id": "_WQNSkFOIRI",
+        "title": "Популярные рингтоны 2000х / УГАДАЙ ЗА 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/250__WQNSkFOIRI.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 19,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_19.json",
+    "total_chars": 144433,
+    "videos": [
+      {
+        "index": 251,
+        "id": "SsPab7sqjYY",
+        "title": "Исполнители одного хита / УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/251_SsPab7sqjYY.txt"
+      },
+      {
+        "index": 252,
+        "id": "8UPUKQ3gw9g",
+        "title": "Актеры, которые поют / УГАДАЙ ЗА 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/252_8UPUKQ3gw9g.txt"
+      },
+      {
+        "index": 253,
+        "id": "mJtLwRXth0E",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду. Зарубежные хиты 90х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/253_mJtLwRXth0E.txt"
+      },
+      {
+        "index": 254,
+        "id": "368bia-8AiU",
+        "title": "УГАДАЙ ПЕСНЮ по пению Жени - Зарубежные хиты",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/254_368bia-8AiU.txt"
+      },
+      {
+        "index": 255,
+        "id": "D_4AnRQgfB4",
+        "title": "УГАДАЙ ПЕСНЮ по свисту",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/255_D_4AnRQgfB4.txt"
+      },
+      {
+        "index": 256,
+        "id": "Bn1FENTRuHc",
+        "title": "Песни на украинском языке УГАДАЙ ПЕСНЮ за 1 секунду / Бумбокс и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/256_Bn1FENTRuHc.txt"
+      },
+      {
+        "index": 257,
+        "id": "93EfAtEqTDY",
+        "title": "ПЕСНИ, которые стыдно знать / УГАДАЙ ПЕСНЮ за 1 секунду / Хабиб и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/257_93EfAtEqTDY.txt"
+      },
+      {
+        "index": 258,
+        "id": "PcTkX6Q8b4o",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / антивоенные песни / Pink Floyd и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/258_PcTkX6Q8b4o.txt"
+      },
+      {
+        "index": 259,
+        "id": "XqbnMJrOvCc",
+        "title": "Зарубежные хиты 70-х \\ УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/259_XqbnMJrOvCc.txt"
+      },
+      {
+        "index": 260,
+        "id": "rBENhHCOFO4",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / русские песни с мужскими именами в названиях",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/260_rBENhHCOFO4.txt"
+      },
+      {
+        "index": 261,
+        "id": "cLon9WcDu7g",
+        "title": "УГАДАЙ ПЕСНЮ по одной букве / зарубежные хиты / Linkin Park и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/261_cLon9WcDu7g.txt"
+      },
+      {
+        "index": 262,
+        "id": "JuD4GUHlr1M",
+        "title": "УГАДАЙ ПЕСНЮ по описанию клипа от Ярика",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/262_JuD4GUHlr1M.txt"
+      },
+      {
+        "index": 263,
+        "id": "ODlkk1jvE_s",
+        "title": "Саша Лонгплей против зрителей / УГАДАЙ ПЕСНЮ за 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/263_ODlkk1jvE_s.txt"
+      },
+      {
+        "index": 264,
+        "id": "a8WLDfFcicI",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду \\ песни о любви \\  Дима Билан и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/264_a8WLDfFcicI.txt"
+      },
+      {
+        "index": 265,
+        "id": "lD1yfmp56u0",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду  \\1992 \\ Шатунов и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/265_lD1yfmp56u0.txt"
+      },
+      {
+        "index": 266,
+        "id": "78tciopMm3M",
+        "title": "Зарубежный рок 2000х \\ УГАДАЙ ПЕСНЮ за 1 секунду \\ Red Hot Chili Peppers и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/266_78tciopMm3M.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 20,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_20.json",
+    "total_chars": 147137,
+    "videos": [
+      {
+        "index": 267,
+        "id": "K9BL1Vd142Q",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду \\ песни про зиму \\ ДДТ и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/267_K9BL1Vd142Q.txt"
+      },
+      {
+        "index": 268,
+        "id": "orTB9IAi-cs",
+        "title": "ПЕСНИ популярные в 2021 году / УГАДАЙ ЗА 1 СЕКУНДУ / Моргенштерн и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/268_orTB9IAi-cs.txt"
+      },
+      {
+        "index": 269,
+        "id": "9ZqiAChsdvU",
+        "title": "Актеры, которые поют / УГАДАЙ ЗА 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/269_9ZqiAChsdvU.txt"
+      },
+      {
+        "index": 270,
+        "id": "ocHd6LXpmWk",
+        "title": "Старые песни о главном / УГАДАЙ ИСПОЛНИТЕЛЯ оригинала / родители против детей",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/270_ocHd6LXpmWk.txt"
+      },
+      {
+        "index": 271,
+        "id": "sievO9r57UI",
+        "title": "УГАДАЙ ПЕСНЮ ПО новогоднему КЛИПУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/271_sievO9r57UI.txt"
+      },
+      {
+        "index": 272,
+        "id": "9VTTf655Oo4",
+        "title": "Новогодние и рождественские песни / УГАДАЙ ПЕСНЮ за 1 секунду / Queen и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/272_9VTTf655Oo4.txt"
+      },
+      {
+        "index": 273,
+        "id": "ZCGX0UprPa8",
+        "title": "Родители угадывают / УГАДАЙ СОВЕТСКИЙ ФИЛЬМ по песне за 1 секунду / сделано в СССР",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/273_ZCGX0UprPa8.txt"
+      },
+      {
+        "index": 275,
+        "id": "ZgIllspze9k",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / исполнители из Канады / Джастин Бибер и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/275_ZgIllspze9k.txt"
+      },
+      {
+        "index": 276,
+        "id": "YtwMDh8mM7E",
+        "title": "ПЕСНИ, которые стыдно подпевать / УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/276_YtwMDh8mM7E.txt"
+      },
+      {
+        "index": 277,
+        "id": "uCmPU8cEHVM",
+        "title": "УГАДАЙ ДЕТСКИЕ телепередачи 90-х и 00-х за 1 секунду по заставке",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/277_uCmPU8cEHVM.txt"
+      },
+      {
+        "index": 278,
+        "id": "ouGzCSldX-s",
+        "title": "УГАДАЙ исполнителя ПЕСНИ по каверу / зарубежные хиты",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/278_ouGzCSldX-s.txt"
+      },
+      {
+        "index": 279,
+        "id": "e6jHPgw_rQk",
+        "title": "Угадай песню 2000х голосом Google / Максим и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/279_e6jHPgw_rQk.txt"
+      },
+      {
+        "index": 280,
+        "id": "yEHpHWN2Ihc",
+        "title": "Русские хиты 90-х \\ УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/280_yEHpHWN2Ihc.txt"
+      },
+      {
+        "index": 281,
+        "id": "wcb5y4_4c3k",
+        "title": "Русский рок 00-х \\ УГАДАЙ ПЕСНЮ за 1 секунд \\ Земфира и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/281_wcb5y4_4c3k.txt"
+      },
+      {
+        "index": 282,
+        "id": "2YwrpzDxDI0",
+        "title": "УГАДАЙ ПЕСНЮ по каверу / зарубежные хиты / Nirvana и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/282_2YwrpzDxDI0.txt"
+      },
+      {
+        "index": 283,
+        "id": "MucNtz_pX_A",
+        "title": "ПЕСНИ, которые стыдно знать / УГАДАЙ ПЕСНЮ за 1 секунду / Киркоров и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/283_MucNtz_pX_A.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 21,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_21.json",
+    "total_chars": 143520,
+    "videos": [
+      {
+        "index": 284,
+        "id": "IvV7U1crsg0",
+        "title": "УГАДАЙ ПЕСНЮ по одной букве / русские хиты / Цой и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/284_IvV7U1crsg0.txt"
+      },
+      {
+        "index": 285,
+        "id": "DYjO81GmrLg",
+        "title": "УГАДАЙ ПЕСНЮ по каверу / зарубежные хиты",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/285_DYjO81GmrLg.txt"
+      },
+      {
+        "index": 286,
+        "id": "bE7_31tBEOM",
+        "title": "Фабрика звезд / УГАДАЙ ПЕСНЮ за 1 секунду / Полина Гагарина и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/286_bE7_31tBEOM.txt"
+      },
+      {
+        "index": 287,
+        "id": "knBUrAQEKiE",
+        "title": "Jukebox Trio. Вспомни песню по слову за 10 секунд. Илья vs Вова",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/287_knBUrAQEKiE.txt"
+      },
+      {
+        "index": 288,
+        "id": "nZh0SfYbzQ8",
+        "title": "УГАДАЙ ПЕСНЮ по одной букве",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/288_nZh0SfYbzQ8.txt"
+      },
+      {
+        "index": 289,
+        "id": "3zV5sCdwvyo",
+        "title": "Электронная танцевальная музыка / УГАДАЙ ПЕСНЮ за 1 секунду / Девид Гетта и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/289_3zV5sCdwvyo.txt"
+      },
+      {
+        "index": 290,
+        "id": "liwhA4PXzUM",
+        "title": "УГАДАЙ СЕРИАЛ по саундтреку / музыка из старых сериалов",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/290_liwhA4PXzUM.txt"
+      },
+      {
+        "index": 291,
+        "id": "dCmMY6wvmqc",
+        "title": "УГАДАЙ ПЕСНЮ ПО КЛИПУ / Хиты 90х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/291_dCmMY6wvmqc.txt"
+      },
+      {
+        "index": 292,
+        "id": "n39U2UnLLLY",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду /  дуэты / Егор Крид и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/292_n39U2UnLLLY.txt"
+      },
+      {
+        "index": 293,
+        "id": "PI94I7pPrLI",
+        "title": "Зарубежные хиты 2000-х \\ УГАДАЙ ПЕСНЮ за 1 секунду \\ Робби Уильямс",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/293_PI94I7pPrLI.txt"
+      },
+      {
+        "index": 294,
+        "id": "pNOCSly93K0",
+        "title": "Вспомни песню по слову на английском за 10 секунд. Саша Лонгплей vs Ваня Лирикс",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/294_pNOCSly93K0.txt"
+      },
+      {
+        "index": 295,
+        "id": "1x8yPNLRzGQ",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / зарубежные дуэты",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/295_1x8yPNLRzGQ.txt"
+      },
+      {
+        "index": 296,
+        "id": "vym5AxK_aSs",
+        "title": "УГАДАЙ мюзикл по песне ЗА 1 СЕКУНДУ",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/296_vym5AxK_aSs.txt"
+      },
+      {
+        "index": 297,
+        "id": "OrYQ9ZqsGzE",
+        "title": "ПЕСНИ, которые стыдно знать / УГАДАЙ ПЕСНЮ за 1 секунду / Бузова и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/297_OrYQ9ZqsGzE.txt"
+      },
+      {
+        "index": 298,
+        "id": "o8577ReQ8Yw",
+        "title": "УГАДАЙ исполнителя оригинала по каверу / Билли Айлиш и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/298_o8577ReQ8Yw.txt"
+      },
+      {
+        "index": 299,
+        "id": "S2ZMVjv8IBA",
+        "title": "Советские хиты 70х / УГАДАЙ ПЕСНЮ за 1 секунду / Алла Пугачева и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/299_S2ZMVjv8IBA.txt"
+      },
+      {
+        "index": 300,
+        "id": "iolm7pE3fhI",
+        "title": "Вспомни песню по слову за 10 секунд. Саша vs Семён.",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/300_iolm7pE3fhI.txt"
+      },
+      {
+        "index": 303,
+        "id": "Z_LKQz5L6P0",
+        "title": "Хиты 2010х / УГАДАЙ ПЕСНЮ за 1 секунду / Леди Гага и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/303_Z_LKQz5L6P0.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 22,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_22.json",
+    "total_chars": 146168,
+    "videos": [
+      {
+        "index": 304,
+        "id": "DdhvwTkZe6c",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / рэп и хип-хоп 2010х / Скриптонит и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/304_DdhvwTkZe6c.txt"
+      },
+      {
+        "index": 305,
+        "id": "4pdUTTJ0nic",
+        "title": "УГАДАЙ ПЕСНЮ по одной букве / Taylor Swift и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/305_4pdUTTJ0nic.txt"
+      },
+      {
+        "index": 306,
+        "id": "yTEWYs6te6c",
+        "title": "УГАДАЙ ПЕСНЮ НАОБОРОТ / хиты от 1970х до 2020х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/306_yTEWYs6te6c.txt"
+      },
+      {
+        "index": 307,
+        "id": "dOZgb2ohkEw",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду \\ песни про лето",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/307_dOZgb2ohkEw.txt"
+      },
+      {
+        "index": 308,
+        "id": "h3pQYb_fqs8",
+        "title": "Зарубежный рок 90х / УГАДАЙ ПЕСНЮ за 1 секунду / Metallica и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/308_h3pQYb_fqs8.txt"
+      },
+      {
+        "index": 309,
+        "id": "tzPTvtq8i8c",
+        "title": "УГАДАЙ ПЕСНЮ ПО КЛИПУ / Хиты 2010х",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/309_tzPTvtq8i8c.txt"
+      },
+      {
+        "index": 310,
+        "id": "wYBRBm-51o4",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / исполнители из Германии / Раммштайн и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/310_wYBRBm-51o4.txt"
+      },
+      {
+        "index": 311,
+        "id": "C8qI2HMvjSY",
+        "title": "УГАДАЙ за 1 секунду / песни под гитару / Сектор Газа и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/311_C8qI2HMvjSY.txt"
+      },
+      {
+        "index": 312,
+        "id": "quhZlhKlD0w",
+        "title": "УГАДАЙ тв-шоу за 1 секунду по заставке",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/312_quhZlhKlD0w.txt"
+      },
+      {
+        "index": 313,
+        "id": "7CoppAZ63IU",
+        "title": "Популярные песни 2020-х \\ УГАДАЙ ПЕСНЮ за 1 секунду \\ Билли Айлиш",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/313_7CoppAZ63IU.txt"
+      },
+      {
+        "index": 314,
+        "id": "fxnTOHLMg8o",
+        "title": "УГАДАЙ ПЕСНЮ ПО ЭМОДЗИ \\ русский рок",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/314_fxnTOHLMg8o.txt"
+      },
+      {
+        "index": 315,
+        "id": "LzsP1a48bjU",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду \\ зарубежные R&B 2000х \\ Рианна и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/315_LzsP1a48bjU.txt"
+      },
+      {
+        "index": 316,
+        "id": "FTbp3hrLgWA",
+        "title": "Верните мой 2007 / УГАДАЙ ПЕСНЮ за 1 секунду / Tokio Hotel и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/316_FTbp3hrLgWA.txt"
+      },
+      {
+        "index": 317,
+        "id": "tjUR4a66tN4",
+        "title": "УГАДАЙ МУЛЬТСЕРИАЛ по песне за 1 секунду / саундтреки из мультфильмов",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/317_tjUR4a66tN4.txt"
+      },
+      {
+        "index": 318,
+        "id": "sNmnPydtaG0",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / Джаз, Соул, Ритм-энд-блюз",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/318_sNmnPydtaG0.txt"
+      },
+      {
+        "index": 319,
+        "id": "1lysuQIsekM",
+        "title": "УГАДАЙ русскую ПЕСНЮ по игре на цимбалах",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/319_1lysuQIsekM.txt"
+      },
+      {
+        "index": 320,
+        "id": "cpT7YfLHX6U",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду \\ Французские исполнители \\ Милен Фармер и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/320_cpT7YfLHX6U.txt"
+      }
+    ]
+  },
+  {
+    "batch_num": 23,
+    "out_path": "C:/Users/igor/ovoschevoz_music/batches/batch_23.json",
+    "total_chars": 151829,
+    "videos": [
+      {
+        "index": 321,
+        "id": "UBaAjaNB0Q8",
+        "title": "УГАДАЙ ПЕСНЮ ПО ЭМОДЗИ \\ Фабрика звезд",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/321_UBaAjaNB0Q8.txt"
+      },
+      {
+        "index": 322,
+        "id": "WZO6z2qsi5U",
+        "title": "Россия на Евровидении  / УГАДАЙ за 1 секунду / Сергей Лазарев и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/322_WZO6z2qsi5U.txt"
+      },
+      {
+        "index": 323,
+        "id": "GZs9eQ8_DxQ",
+        "title": "Русский рок 80х \\ УГАДАЙ ПЕСНЮ за 1 секунду \\ Кино и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/323_GZs9eQ8_DxQ.txt"
+      },
+      {
+        "index": 324,
+        "id": "XcpwIgU9X2Y",
+        "title": "УГАДАЙ СЕРИАЛ 90- 2000 / саундтреки / Сваты и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/324_XcpwIgU9X2Y.txt"
+      },
+      {
+        "index": 326,
+        "id": "6Q9HXzQ1SKM",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду\\ песни про профессии \\ Lady Gaga и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/326_6Q9HXzQ1SKM.txt"
+      },
+      {
+        "index": 327,
+        "id": "CBY7bKoYcpo",
+        "title": "Русские хиты 90-х \\ УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/327_CBY7bKoYcpo.txt"
+      },
+      {
+        "index": 328,
+        "id": "t-pPASEEJnc",
+        "title": "Угадай песню 2000х голосом Google / русские хиты / Тимати и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/328_t-pPASEEJnc.txt"
+      },
+      {
+        "index": 329,
+        "id": "oywP2UBmrVc",
+        "title": "Русские исполнители одного хита / УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/329_oywP2UBmrVc.txt"
+      },
+      {
+        "index": 330,
+        "id": "Ok2E2feKrJI",
+        "title": "Инди-музыка 2000-2015 \\ УГАДАЙ ПЕСНЮ за 1 секунду \\ Arctic Monkeys и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/330_Ok2E2feKrJI.txt"
+      },
+      {
+        "index": 331,
+        "id": "fbTRJHbSHqA",
+        "title": "Зарубежные хиты 60-х \\ УГАДАЙ ПЕСНЮ за 1 секунду \\  The Doors и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/331_fbTRJHbSHqA.txt"
+      },
+      {
+        "index": 332,
+        "id": "NQ2iQMp_MIA",
+        "title": "Король и Шут / УГАДАЙ ПЕСНЮ за 1 секунду",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/332_NQ2iQMp_MIA.txt"
+      },
+      {
+        "index": 333,
+        "id": "2i76NaAq2dY",
+        "title": "Русский шансон \\ УГАДАЙ ПЕСНЮ за 1 секунду \\ Михаил Круг и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/333_2i76NaAq2dY.txt"
+      },
+      {
+        "index": 334,
+        "id": "P3ehnzVvCbg",
+        "title": "УГАДАЙ МЕЛОДИЮ. Старые и современные песни. Моргенштерн и другие.",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/334_P3ehnzVvCbg.txt"
+      },
+      {
+        "index": 335,
+        "id": "QPY8NEq1NpY",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду \\ популярные хиты 2000-х \\ Evanescence и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/335_QPY8NEq1NpY.txt"
+      },
+      {
+        "index": 337,
+        "id": "zJu0c417PtQ",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / исполнители из Швеции / ABBA и другие",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/337_zJu0c417PtQ.txt"
+      },
+      {
+        "index": 338,
+        "id": "uTaeOe-MPEE",
+        "title": "УГАДАЙ ПЕСНЮ за 1 секунду / любимые песни женщин / 8 марта",
+        "path": "C:/Users/igor/ovoschevoz_music/transcripts/338_uTaeOe-MPEE.txt"
+      }
+    ]
+  }
+]
